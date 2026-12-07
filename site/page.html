@@ -1,0 +1,508 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+  .t2k { font-family: var(--font-anthropic-sans); color: var(--color-fg); max-width: 1100px; margin: 0 auto; }
+  .t2k h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-sm); }
+  .t2k h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+  .t2k .lede { font-size: var(--cds-font-size-body); color: var(--color-fg); margin: 0 0 var(--cds-gap-lg); max-width: 60ch; }
+  .t2k .sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0 0 var(--cds-gap-md); max-width: 70ch; }
+  .t2k .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); margin-bottom: var(--cds-gap-lg); position: relative; }
+  .t2k .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--cds-gap-md); margin-bottom: var(--cds-gap-lg); }
+  .t2k .tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md) var(--cds-pad-lg); }
+  .t2k .tile .lbl { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .t2k .tile .num { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; display: block; min-height: 1.2em; }
+  .t2k .ones { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: var(--cds-gap-sm); min-height: 80px; }
+  .t2k .one { border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-sm); border-top-width: 4px; }
+  .t2k .one .yr { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+  .t2k .one .ti { font-weight: var(--cds-font-weight-medium); display: block; }
+  .t2k .one .ar { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); display: block; }
+  .t2k .chart { min-height: 340px; position: relative; }
+  .t2k .chart svg { display: block; width: 100%; overflow: visible; }
+  .t2k .chart text { font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); }
+  .t2k .chart .lab { fill: var(--color-fg); }
+  .t2k .axis path, .t2k .axis line { stroke: var(--cds-chart-axis); }
+  .t2k .grid line { stroke: var(--cds-chart-grid); }
+  .t2k .grid path { display: none; }
+  .t2k .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); max-width: 260px; z-index: 5; }
+  .t2k .tip b { font-weight: var(--cds-font-weight-medium); }
+  .t2k .tip .m { color: var(--cds-text-secondary); }
+  .t2k .controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; margin-bottom: var(--cds-gap-sm); }
+  .t2k .controls input { font: inherit; padding: 6px 10px; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); background: var(--color-bg); color: var(--color-fg); min-width: 0; flex: 1 1 220px; max-width: 360px; }
+  .t2k .chips { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); margin-bottom: var(--cds-gap-sm); }
+  .t2k .chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--color-border-line); border-radius: 999px; padding: 2px 4px 2px 10px; font-size: var(--cds-font-size-caption); background: var(--color-bg); }
+  .t2k .chip i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+  .t2k .chip button, .t2k .presets button { font: inherit; border: 0; background: none; color: var(--color-fg-muted); cursor: pointer; padding: 0 6px; }
+  .t2k .presets button { border: 1px solid var(--color-border-line); border-radius: 999px; padding: 4px 10px; font-size: var(--cds-font-size-caption); color: var(--color-fg); background: var(--color-bg); }
+  .t2k .results { list-style: none; margin: 0 0 var(--cds-gap-sm); padding: 0; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); max-width: 460px; }
+  .t2k .results:empty { display: none; }
+  .t2k .results li button { all: unset; display: block; width: 100%; box-sizing: border-box; padding: 6px 10px; cursor: pointer; font-size: var(--cds-font-size-caption); }
+  .t2k .results li button:hover, .t2k .results li button:focus { background: var(--color-panel); }
+  .t2k .legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: var(--cds-gap-sm); }
+  .t2k .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .t2k .legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+  .t2k .twocol { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--cds-gap-lg); }
+  .t2k .twocol .card { margin-bottom: 0; }
+  .t2k table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .t2k th { text-align: left; color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); border-bottom: 1px solid var(--color-border-line); padding: 6px 8px 6px 0; }
+  .t2k td { border-bottom: 1px solid var(--color-border-line); padding: 6px 8px 6px 0; vertical-align: top; }
+  .t2k td.n, .t2k th.n { text-align: right; }
+  .t2k .up { color: var(--color-ok); }
+  .t2k .foot { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-lg); }
+  .t2k .err { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  @media (max-width: 520px) { .t2k .chart { min-height: 280px; } }
+</style>
+
+<div class="t2k">
+  <h1 id="title">Fifteen years of the NPO Radio 2 Top 2000</h1>
+  <p class="lede" id="takeaway">
+    Across the 2011–2025 editions, <span data-draw="topsong" data-source="stats" data-field="top_song" data-row="0">—</span> was number one
+    <b data-draw="topwins" data-source="stats" data-field="top_wins" data-row="0">—</b> of 15 times, and
+    <b data-draw="evergreens" data-source="stats" data-field="evergreens" data-row="0">—</b> songs made every single list.
+  </p>
+
+  <div class="tiles" id="tiles">
+    <div class="tile"><span class="lbl">Editions covered</span><span class="num" data-draw="editions" data-source="stats" data-field="editions" data-row="0">—</span></div>
+    <div class="tile"><span class="lbl">Different songs charted</span><span class="num" data-draw="songs" data-source="stats" data-field="songs" data-row="0">—</span></div>
+    <div class="tile"><span class="lbl">Songs in all 15 lists</span><span class="num" data-draw="evergreens2" data-source="stats" data-field="evergreens" data-row="0">—</span></div>
+    <div class="tile"><span class="lbl">New entries in 2025</span><span class="num" data-draw="new2025" data-source="stats" data-field="new_2025" data-row="0">—</span></div>
+  </div>
+
+  <section class="card" id="number-ones">
+    <h2>Who was number one</h2>
+    <p class="sub">The song at the top of each edition. Queen held it in all but three years.</p>
+    <div class="ones" data-draw="ones" data-source="number_ones"></div>
+  </section>
+
+  <section class="card" id="trajectories">
+    <h2>Rank over time</h2>
+    <p class="sub">Position in each edition (log scale, so the top of the list gets more room). A gap means the song was not in that year's list. Search to add up to 8 songs.</p>
+    <div data-draw="traj" data-source="top2000" class="chart"></div>
+  </section>
+
+  <section class="card" id="decades">
+    <h2>Which decades the songs come from</h2>
+    <p class="sub">Songs in each edition by release decade. The 1970s and 80s still dominate, but newer music keeps taking a bigger share.</p>
+    <div data-draw="decades" data-source="decades" class="chart"></div>
+  </section>
+
+  <section class="card" id="artists">
+    <h2>The artists with the most songs</h2>
+    <p class="sub">Number of songs per edition for the 15 artists with the most entries over all 15 years.</p>
+    <div data-draw="artists" data-source="artists" class="chart"></div>
+  </section>
+
+  <div class="twocol">
+    <section class="card" id="climbers">
+      <h2>Biggest climbers in 2025</h2>
+      <p class="sub">Songs in both the 2024 and 2025 lists, by places gained.</p>
+      <table data-source="climbers_2025" data-row-key="title,artist">
+        <thead><tr><th data-field="title">Song</th><th data-field="artist">Artist</th><th class="n" data-field="pos_2024">2024</th><th class="n" data-field="pos_2025">2025</th><th class="n" data-field="gain">Gain</th></tr></thead>
+        <tbody data-draw="climbers"></tbody>
+      </table>
+    </section>
+    <section class="card" id="new-entries">
+      <h2>Highest new entries in 2025</h2>
+      <p class="sub">Songs that were not in the 2024 list.</p>
+      <table data-source="new_2025" data-row-key="title,artist">
+        <thead><tr><th class="n" data-field="pos_2025">Pos</th><th data-field="title">Song</th><th data-field="artist">Artist</th><th class="n" data-field="release_year">Year</th></tr></thead>
+        <tbody data-draw="newentries"></tbody>
+      </table>
+    </section>
+  </div>
+
+  <p class="foot" id="notes">Data: official NPO Radio 2 Top 2000 lists for 2011–2025, combined from public archives of the NPO API responses and a linked song database, and checked against each other (over 99.7% of positions agree for every overlapping year). The 2026 edition airs 25–31 December and is not included yet.</p>
+</div>
+
+<script>
+(() => {
+  const YEARS = d3.range(2011, 2026);
+  const num = (v) => (v === null || v === undefined || v === '' ? 0 : +v);
+  window.T2K = { YEARS, num };
+
+  dash.calc('stats', {
+    title: 'Headline numbers',
+    description: 'Counts worked out from the full chart history.',
+    inputs: ['top2000'],
+    fn: (songs) => {
+      const ys = d3.range(2011, 2026);
+      const n = (v) => (v === null || v === undefined || v === '' ? 0 : +v);
+      const wins = new Map();
+      for (const s of songs) {
+        const w = ys.filter((y) => n(s[y]) === 1).length;
+        if (w) wins.set(s.artist + ' – ' + s.title, w);
+      }
+      const top = [...wins].sort((a, b) => b[1] - a[1])[0] || ['', 0];
+      return [{
+        editions: ys.length,
+        songs: songs.length,
+        evergreens: songs.filter((s) => ys.every((y) => n(s[y]) > 0)).length,
+        new_2025: songs.filter((s) => n(s['2025']) > 0 && !n(s['2024'])).length,
+        top_song: top[0],
+        top_wins: top[1],
+      }];
+    },
+  });
+
+  dash.calc('number_ones', {
+    title: 'Number one per edition',
+    description: 'The song at position 1 in each edition.',
+    inputs: ['top2000'],
+    fn: (songs) => d3.range(2011, 2026).map((y) => {
+      const s = songs.find((r) => +r[y] === 1) || {};
+      return { edition: y, title: s.title, artist: s.artist };
+    }),
+  });
+
+  dash.calc('decades', {
+    title: 'Songs per release decade',
+    description: 'For each edition, how many of its 2,000 songs were released in each decade (1950s and 60s combined).',
+    inputs: ['top2000'],
+    fn: (songs) => {
+      const out = [];
+      const dec = (yr) => { const d = Math.floor(+yr / 10) * 10; return d <= 1960 ? '1950s–60s' : d + 's'; };
+      for (const y of d3.range(2011, 2026)) {
+        const c = d3.rollup(songs.filter((s) => +s[y] > 0), (v) => v.length, (s) => dec(s.release_year));
+        for (const [decade, n] of c) out.push({ edition: y, decade, songs: n });
+      }
+      return out;
+    },
+  });
+
+  dash.calc('artists', {
+    title: 'Songs per artist per edition',
+    description: 'The 15 artists with the most entries summed over all editions, and how many songs each had in every edition.',
+    inputs: ['top2000'],
+    fn: (songs) => {
+      const ys = d3.range(2011, 2026);
+      const total = d3.rollup(songs, (v) => d3.sum(v, (s) => ys.filter((y) => +s[y] > 0).length), (s) => s.artist);
+      const top = [...total].sort((a, b) => b[1] - a[1] || d3.ascending(a[0], b[0])).slice(0, 15).map((d) => d[0]);
+      const out = [];
+      top.forEach((artist, rank) => {
+        const mine = songs.filter((s) => s.artist === artist);
+        for (const y of ys) out.push({ artist, rank, edition: y, songs: mine.filter((s) => +s[y] > 0).length });
+      });
+      return out;
+    },
+  });
+
+  dash.calc('climbers_2025', {
+    title: 'Biggest climbers 2024 → 2025',
+    description: 'Songs in both lists, sorted by places gained.',
+    inputs: ['top2000'],
+    fn: (songs) => songs
+      .filter((s) => +s['2024'] > 0 && +s['2025'] > 0)
+      .map((s) => ({ title: s.title, artist: s.artist, pos_2024: +s['2024'], pos_2025: +s['2025'], gain: +s['2024'] - +s['2025'] }))
+      .sort((a, b) => b.gain - a.gain).slice(0, 10),
+  });
+
+  dash.calc('new_2025', {
+    title: 'New entries 2025',
+    description: 'Songs in the 2025 list that were not in the 2024 list, highest first.',
+    inputs: ['top2000'],
+    fn: (songs) => songs
+      .filter((s) => +s['2025'] > 0 && !(+s['2024'] > 0))
+      .map((s) => ({ pos_2025: +s['2025'], title: s.title, artist: s.artist, release_year: s.release_year }))
+      .sort((a, b) => a.pos_2025 - b.pos_2025).slice(0, 10),
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const fmt = d3.format(',');
+  const stat = (field, f = (v) => v) => (el) => {
+    const r = dash.data('stats');
+    el.classList.toggle('dash-skeleton', r.status === 'loading');
+    el.textContent = r.status === 'ok' && r.data[0] ? f(r.data[0][field]) : '—';
+  };
+  dash.draw('topsong', stat('top_song'));
+  dash.draw('topwins', stat('top_wins'));
+  dash.draw('evergreens', stat('evergreens', fmt));
+  dash.draw('evergreens2', stat('evergreens', fmt));
+  dash.draw('editions', stat('editions'));
+  dash.draw('songs', stat('songs', fmt));
+  dash.draw('new2025', stat('new_2025', fmt));
+
+  const failed = (el, r) => {
+    el.classList.toggle('dash-skeleton', r.status === 'loading');
+    if (r.status === 'ok') return false;
+    el.replaceChildren();
+    if (r.status === 'error') { const p = document.createElement('p'); p.className = 'err'; p.textContent = 'This part could not load its data.'; el.append(p); }
+    return true;
+  };
+
+  // Number ones
+  dash.draw('ones', (el) => {
+    const r = dash.data('number_ones');
+    if (failed(el, r)) return;
+    const artists = [...new Set(r.data.map((d) => d.artist))];
+    el.replaceChildren(...r.data.map((d) => {
+      const c = document.createElement('div');
+      c.className = 'one';
+      c.style.borderTopColor = dash.colors[artists.indexOf(d.artist) % dash.colors.length];
+      const where = 'edition=' + d.edition;
+      const yr = document.createElement('span'); yr.className = 'yr'; yr.textContent = d.edition;
+      const ti = document.createElement('span'); ti.className = 'ti'; ti.textContent = d.title;
+      ti.dataset.source = 'number_ones'; ti.dataset.field = 'title'; ti.dataset.where = where;
+      const ar = document.createElement('span'); ar.className = 'ar'; ar.textContent = d.artist;
+      ar.dataset.source = 'number_ones'; ar.dataset.field = 'artist'; ar.dataset.where = where;
+      c.append(yr, ti, ar);
+      return c;
+    }));
+  });
+
+  // Tables
+  const table = (id, cols) => (el) => {
+    const r = dash.data(id);
+    el.classList.toggle('dash-skeleton', r.status === 'loading');
+    if (r.status !== 'ok') { el.replaceChildren(); return; }
+    el.replaceChildren(...r.data.map((d) => {
+      const tr = document.createElement('tr');
+      tr.dataset.key = encodeURIComponent(d.title) + ',' + encodeURIComponent(d.artist);
+      for (const [k, cls, f] of cols) {
+        const td = document.createElement('td');
+        if (cls) td.className = cls;
+        td.textContent = f ? f(d[k]) : d[k];
+        tr.append(td);
+      }
+      return tr;
+    }));
+  };
+  dash.draw('climbers', table('climbers_2025', [['title'], ['artist'], ['pos_2024', 'n', fmt], ['pos_2025', 'n', fmt], ['gain', 'n up', (v) => '+' + fmt(v)]]));
+  dash.draw('newentries', table('new_2025', [['pos_2025', 'n', fmt], ['title'], ['artist'], ['release_year', 'n']]));
+
+  // Shared tooltip helper (lives inside each chart's drawing)
+  window.T2K.tip = (box) => {
+    const t = document.createElement('div'); t.className = 'tip'; t.hidden = true; box.append(t);
+    return {
+      show(ev, lines) {
+        t.replaceChildren(...lines.map(([txt, cls]) => { const s = document.createElement(cls === 'b' ? 'b' : 'div'); if (cls === 'm') s.className = 'm'; s.textContent = txt; return s; }));
+        t.hidden = false;
+        const b = box.getBoundingClientRect();
+        let x = ev.clientX - b.left + 12, y = ev.clientY - b.top + 12;
+        if (x + t.offsetWidth > b.width) x = ev.clientX - b.left - t.offsetWidth - 12;
+        if (x < 0) x = 0;
+        t.style.left = x + 'px'; t.style.top = y + 'px';
+      },
+      hide() { t.hidden = true; },
+    };
+  };
+})();
+</script>
+
+<script>
+// Rank trajectories (bump chart with search)
+(() => {
+  const fmt = d3.format(',');
+  const MAX = 8;
+  const state = { picked: null };
+  const key = (s) => s.artist + ' – ' + s.title;
+
+  dash.draw('traj', {
+    mount(el) {
+      const controls = document.createElement('div'); controls.className = 'controls';
+      const input = document.createElement('input'); input.type = 'search'; input.placeholder = 'Search a song or artist…'; input.setAttribute('aria-label', 'Search a song or artist');
+      const presets = document.createElement('div'); presets.className = 'presets';
+      controls.append(input, presets);
+      const results = document.createElement('ul'); results.className = 'results';
+      const chips = document.createElement('div'); chips.className = 'chips';
+      const box = document.createElement('div'); box.style.position = 'relative';
+      el.append(controls, results, chips, box);
+      const tip = window.T2K.tip(box);
+      return { input, presets, results, chips, box, tip };
+    },
+    update(el, m) {
+      const r = dash.data('top2000');
+      el.classList.toggle('dash-skeleton', r.status === 'loading');
+      if (r.status !== 'ok') { m.box.replaceChildren(); return; }
+      const YEARS = window.T2K.YEARS, n = window.T2K.num;
+      const songs = r.data;
+      const byKey = new Map(songs.map((s) => [key(s), s]));
+      const top2025 = songs.filter((s) => n(s['2025']) > 0).sort((a, b) => n(a['2025']) - n(b['2025']));
+      const sets = {
+        'Top 8 of 2025': () => top2025.slice(0, 8).map(key),
+        'Dutch classics': () => ['Boudewijn de Groot – Avond', 'Claudia de Breij – Mag Ik Dan Bij Jou', 'Danny Vera – Roller Coaster', 'Golden Earring – Radar Love (Albumversie)', 'Doe Maar – Is Dit Alles', 'Racoon – Oceaan', 'Marco Borsato – Afscheid Nemen Bestaat Niet', 'Snollebollekes – Links Rechts', 'Ramses Shaffy – Laat Me'].filter((k) => byKey.has(k)),
+        'Biggest risers': () => songs.filter((s) => n(s['2011']) > 0 && n(s['2025']) > 0).sort((a, b) => (n(b['2011']) / n(b['2025'])) - (n(a['2011']) / n(a['2025']))).slice(0, 6).map(key),
+      };
+      if (!state.picked) state.picked = sets['Top 8 of 2025']();
+      const rerender = () => dash.draw('traj');
+
+      m.presets.replaceChildren(...Object.keys(sets).map((name) => {
+        const b = document.createElement('button'); b.type = 'button'; b.textContent = name;
+        b.onclick = () => { state.picked = sets[name]().slice(0, MAX); m.input.value = ''; m.results.replaceChildren(); rerender(); };
+        return b;
+      }));
+      m.input.oninput = () => {
+        const q = m.input.value.trim().toLowerCase();
+        if (q.length < 2) { m.results.replaceChildren(); return; }
+        const hits = songs.filter((s) => key(s).toLowerCase().includes(q)).sort((a, b) => (n(a['2025']) || 9999) - (n(b['2025']) || 9999)).slice(0, 8);
+        m.results.replaceChildren(...hits.map((s) => {
+          const li = document.createElement('li'); const b = document.createElement('button'); b.type = 'button';
+          b.textContent = key(s) + ' (' + (s.release_year || '?') + ')';
+          b.onclick = () => {
+            const k = key(s);
+            if (!state.picked.includes(k)) { state.picked = [...state.picked, k].slice(-MAX); }
+            m.input.value = ''; m.results.replaceChildren(); rerender();
+          };
+          li.append(b); return li;
+        }));
+      };
+
+      const picked = state.picked.map((k) => byKey.get(k)).filter(Boolean);
+      // Stable colors: each picked song keeps its slot while it stays picked.
+      const color = (i) => dash.colors[i % dash.colors.length];
+      m.chips.replaceChildren(...picked.map((s, i) => {
+        const c = document.createElement('span'); c.className = 'chip';
+        const dot = document.createElement('i'); dot.style.background = color(i);
+        const t = document.createElement('span'); t.textContent = key(s);
+        const x = document.createElement('button'); x.type = 'button'; x.textContent = '×'; x.setAttribute('aria-label', 'Remove ' + key(s));
+        x.onclick = () => { state.picked = state.picked.filter((k) => k !== key(s)); rerender(); };
+        c.append(dot, t, x); return c;
+      }));
+
+      const W = Math.max(280, el.clientWidth);
+      const narrow = W < 560;
+      const H = narrow ? 300 : 380;
+      const mg = { t: 10, r: narrow ? 12 : 170, b: 26, l: 40 };
+      const x = d3.scalePoint(YEARS, [mg.l, W - mg.r]);
+      const y = d3.scaleLog([1, 2000], [mg.t, H - mg.b]).clamp(true);
+      const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img')
+        .attr('aria-label', 'Line chart of Top 2000 positions per edition for: ' + picked.map(key).join('; '));
+      const ticks = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000];
+      svg.append('g').attr('class', 'grid').attr('transform', `translate(${mg.l},0)`).call(d3.axisLeft(y).tickValues(ticks).tickSize(-(W - mg.l - mg.r)).tickFormat(''));
+      svg.append('g').attr('class', 'axis').attr('transform', `translate(${mg.l},0)`).call(d3.axisLeft(y).tickValues(ticks).tickFormat(d3.format(',')).tickSizeOuter(0)).call((g) => g.select('.domain').remove());
+      const xt = narrow ? YEARS.filter((yr, i) => i % 2 === 0) : YEARS;
+      svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - mg.b})`).call(d3.axisBottom(x).tickValues(xt).tickFormat((d) => narrow ? "'" + String(d).slice(2) : d).tickSizeOuter(0));
+
+      const line = d3.line().defined((d) => d.p > 0).x((d) => x(d.y)).y((d) => y(d.p));
+      picked.forEach((s, i) => {
+        const pts = YEARS.map((yr) => ({ y: yr, p: n(s[yr]) }));
+        svg.append('path').attr('d', line(pts)).attr('fill', 'none').style('stroke', color(i)).attr('stroke-width', 2).attr('stroke-linejoin', 'round');
+        svg.append('g').selectAll('circle').data(pts.filter((d) => d.p > 0)).join('circle')
+          .attr('cx', (d) => x(d.y)).attr('cy', (d) => y(d.p)).attr('r', 3.5).style('fill', color(i))
+          .style('stroke', 'var(--color-panel)').attr('stroke-width', 1.5);
+      });
+      // Direct labels at the last point, nudged apart
+      if (!narrow) {
+        const labs = picked.map((s, i) => {
+          const last = [...YEARS].reverse().find((yr) => n(s[yr]) > 0);
+          return { i, s, yr: last, y0: y(n(s[last])), y: y(n(s[last])) };
+        }).filter((d) => d.yr === 2025).sort((a, b) => a.y0 - b.y0);
+        for (let k = 1; k < labs.length; k++) labs[k].y = Math.max(labs[k].y, labs[k - 1].y + 13);
+        const g = svg.append('g');
+        labs.forEach((d) => {
+          const t = g.append('text').attr('class', 'lab').attr('x', x(2025) + 8).attr('y', d.y).attr('dy', '0.32em').text(d.s.title);
+          const maxW = mg.r - 12;
+          let txt = d.s.title;
+          while (t.node().getComputedTextLength && t.node().getComputedTextLength() > maxW && txt.length > 4) { txt = txt.slice(0, -2); t.text(txt + '…'); }
+        });
+      }
+      // Hover layer: nearest year column
+      const overlay = svg.append('rect').attr('x', mg.l).attr('y', mg.t).attr('width', W - mg.l - mg.r).attr('height', H - mg.t - mg.b).attr('fill', 'transparent');
+      const rule = svg.append('line').attr('y1', mg.t).attr('y2', H - mg.b).style('stroke', 'var(--cds-chart-reference)').attr('hidden', true);
+      overlay.on('pointermove', (ev) => {
+        const [px] = d3.pointer(ev);
+        const yr = YEARS.reduce((a, b) => (Math.abs(x(b) - px) < Math.abs(x(a) - px) ? b : a));
+        rule.attr('x1', x(yr)).attr('x2', x(yr)).attr('hidden', null);
+        const rows = picked.map((s) => [s, n(s[yr])]).sort((a, b) => (a[1] || 9999) - (b[1] || 9999));
+        m.tip.show(ev, [[String(yr), 'b'], ...rows.map(([s, p]) => [(p ? '#' + fmt(p) : 'not listed') + '  ' + s.title + ' – ' + s.artist, p ? '' : 'm'])]);
+      }).on('pointerleave', () => { rule.attr('hidden', true); m.tip.hide(); });
+
+      m.box.querySelectorAll('svg').forEach((s) => s.remove());
+      m.box.prepend(svg.node());
+    },
+  });
+})();
+</script>
+
+<script>
+// Decades stacked bars + artist heatmap
+(() => {
+  const fmt = d3.format(',');
+  const DECADES = ['1950s–60s', '1970s', '1980s', '1990s', '2000s', '2010s', '2020s'];
+  const shade = (i, k) => `color-mix(in oklab, ${dash.colors[0]} ${Math.round(22 + (78 * i) / (k - 1))}%, var(--color-panel))`;
+
+  dash.draw('decades', {
+    mount(el) {
+      const box = document.createElement('div'); box.style.position = 'relative';
+      const legend = document.createElement('div'); legend.className = 'legend';
+      el.append(box, legend);
+      return { box, legend, tip: window.T2K.tip(box) };
+    },
+    update(el, m) {
+      const r = dash.data('decades');
+      el.classList.toggle('dash-skeleton', r.status === 'loading');
+      if (r.status !== 'ok') { m.box.querySelectorAll('svg').forEach((s) => s.remove()); return; }
+      const YEARS = window.T2K.YEARS;
+      const get = new Map(r.data.map((d) => [d.edition + '|' + d.decade, d.songs]));
+      const W = Math.max(280, el.clientWidth), narrow = W < 560, H = narrow ? 280 : 340;
+      const mg = { t: 8, r: 8, b: 26, l: 44 };
+      const x = d3.scaleBand(YEARS, [mg.l, W - mg.r]).padding(0.18);
+      const y = d3.scaleLinear([0, 2000], [H - mg.b, mg.t]);
+      const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img')
+        .attr('aria-label', 'Stacked bar chart: songs per release decade in each Top 2000 edition, 2011 to 2025');
+      svg.append('g').attr('class', 'grid').attr('transform', `translate(${mg.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - mg.l - mg.r)).tickFormat(''));
+      svg.append('g').attr('class', 'axis').attr('transform', `translate(${mg.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(fmt)).call((g) => g.select('.domain').remove());
+      svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - mg.b})`).call(d3.axisBottom(x).tickValues(narrow ? YEARS.filter((d, i) => i % 2 === 0) : YEARS).tickFormat((d) => narrow ? "'" + String(d).slice(2) : d).tickSizeOuter(0));
+      for (const yr of YEARS) {
+        let acc = 0;
+        const g = svg.append('g');
+        DECADES.forEach((dec, i) => {
+          const v = get.get(yr + '|' + dec) || 0;
+          if (!v) return;
+          g.append('rect').attr('x', x(yr)).attr('width', x.bandwidth()).attr('y', y(acc + v)).attr('height', Math.max(0, y(acc) - y(acc + v) - 1))
+            .style('fill', shade(i, DECADES.length));
+          acc += v;
+        });
+        g.append('rect').attr('x', x(yr) - x.step() * x.paddingInner() / 2).attr('width', x.step()).attr('y', mg.t).attr('height', H - mg.t - mg.b).attr('fill', 'transparent')
+          .on('pointermove', (ev) => m.tip.show(ev, [[yr + ' edition', 'b'], ...[...DECADES].reverse().map((dec) => [dec + ': ' + fmt(get.get(yr + '|' + dec) || 0) + ' songs'])]))
+          .on('pointerleave', () => m.tip.hide());
+      }
+      m.box.querySelectorAll('svg').forEach((s) => s.remove());
+      m.box.prepend(svg.node());
+      m.legend.replaceChildren(...DECADES.map((dec, i) => { const s = document.createElement('span'); const sw = document.createElement('i'); sw.style.background = shade(i, DECADES.length); s.append(sw, dec); return s; }));
+    },
+  });
+
+  dash.draw('artists', {
+    mount(el) {
+      const box = document.createElement('div'); box.style.position = 'relative'; el.append(box);
+      return { box, tip: window.T2K.tip(box) };
+    },
+    update(el, m) {
+      const r = dash.data('artists');
+      el.classList.toggle('dash-skeleton', r.status === 'loading');
+      if (r.status !== 'ok') { m.box.querySelectorAll('svg').forEach((s) => s.remove()); return; }
+      const YEARS = window.T2K.YEARS;
+      const artists = [...new Set(r.data.slice().sort((a, b) => a.rank - b.rank).map((d) => d.artist))];
+      const max = d3.max(r.data, (d) => d.songs) || 1;
+      const W = Math.max(280, el.clientWidth), narrow = W < 560;
+      const tmp = d3.create('svg');
+      const labW = narrow ? 104 : 150;
+      const mg = { t: 4, r: 4, b: 24, l: labW };
+      const rowH = narrow ? 20 : 24, H = mg.t + mg.b + rowH * artists.length;
+      const x = d3.scaleBand(YEARS, [mg.l, W - mg.r]).padding(0.08);
+      const yb = d3.scaleBand(artists, [mg.t, H - mg.b]).padding(0.08);
+      const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img')
+        .attr('aria-label', 'Heatmap: number of songs per edition for the 15 artists with the most Top 2000 entries');
+      svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - mg.b})`).call(d3.axisBottom(x).tickValues(narrow ? YEARS.filter((d, i) => i % 2 === 0) : YEARS).tickFormat((d) => narrow ? "'" + String(d).slice(2) : d).tickSize(0)).call((g) => g.select('.domain').remove());
+      artists.forEach((a) => {
+        const t = svg.append('text').attr('class', 'lab').attr('x', mg.l - 8).attr('y', yb(a) + yb.bandwidth() / 2).attr('dy', '0.32em').attr('text-anchor', 'end').text(a);
+        let txt = a;
+        while (t.node().getComputedTextLength && t.node().getComputedTextLength() > labW - 12 && txt.length > 4) { txt = txt.slice(0, -2); t.text(txt + '…'); }
+      });
+      const cells = svg.append('g');
+      for (const d of r.data) {
+        const g = cells.append('g');
+        g.append('rect').attr('x', x(d.edition)).attr('y', yb(d.artist)).attr('width', x.bandwidth()).attr('height', yb.bandwidth()).attr('rx', 3)
+          .style('fill', d.songs ? `color-mix(in oklab, ${dash.colors[0]} ${Math.round(15 + 85 * d.songs / max)}%, var(--color-panel))` : 'var(--color-bg)');
+        if (x.bandwidth() > 18) g.append('text').attr('x', x(d.edition) + x.bandwidth() / 2).attr('y', yb(d.artist) + yb.bandwidth() / 2).attr('dy', '0.32em').attr('text-anchor', 'middle')
+          .style('fill', d.songs / max > 0.55 ? 'var(--color-bg)' : 'var(--color-fg)').text(d.songs || '');
+        g.on('pointermove', (ev) => m.tip.show(ev, [[d.artist, 'b'], [d.edition + ': ' + d.songs + ' song' + (d.songs === 1 ? '' : 's')]])).on('pointerleave', () => m.tip.hide());
+      }
+      m.box.querySelectorAll('svg').forEach((s) => s.remove());
+      m.box.prepend(svg.node());
+    },
+  });
+})();
+</script>
