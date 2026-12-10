@@ -22,7 +22,7 @@ Songs are numbered by their best-ever position. Artist and title use the most re
 
 For every overlapping year (2014–2023) the two sources were compared position by position: at least 1,992 of 2,000 positions agree each year (the differences are spelling variants). 2024 and 2025 are taken from the NPO responses and linked to earlier songs through the official "previous position" field, with a normalized artist + title match as fallback (2024: 1,894 by previous position, 43 by name, 63 new; 2025: 1,873 / 51 / 76).
 
-The 2026 edition is broadcast 25–31 December 2026 and is not included yet.
+For 2026 only the top 10 is known so far (`top2000_2026_top10.csv`, announced 7 December 2026). NPO publishes the full list on 14 December 2026.
 
 ### Rebuild
 

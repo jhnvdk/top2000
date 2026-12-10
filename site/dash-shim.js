@@ -34,6 +34,7 @@
   window.addEventListener('DOMContentLoaded', () => {
     const rows = d3.csvParse(window.T2K_CSV, (r) => { for (const k in r) if (r[k] === '') r[k] = null; return r; });
     sources.top2000 = { status: 'ok', data: rows };
+    if (window.T2K_TOP10) sources.top10_2026 = { status: 'ok', data: d3.csvParse(window.T2K_TOP10) };
     for (const [id, spec] of calcs) sources[id] = { status: 'ok', data: spec.fn(...spec.inputs.map((i) => sources[i].data)) };
     all();
     let w = innerWidth;

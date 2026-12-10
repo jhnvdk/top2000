@@ -67,6 +67,15 @@
     <div class="tile"><span class="lbl">New entries in 2025</span><span class="num" data-draw="new2025" data-source="stats" data-field="new_2025" data-row="0">—</span></div>
   </div>
 
+  <section class="card" id="top10-2026">
+    <h2>2026 so far: the top 10</h2>
+    <p class="sub">NPO Radio 2 announced the 2026 top 10 on 7 December. The full list of 2,000 comes out on Monday 14 December and will be added to every chart here then.</p>
+    <table data-source="top10_2026" data-row-key="position">
+      <thead><tr><th class="n" data-field="position">2026</th><th data-field="title">Song</th><th data-field="artist">Artist</th><th class="n" data-field="position_2025">2025</th></tr></thead>
+      <tbody data-draw="top10"></tbody>
+    </table>
+  </section>
+
   <section class="card" id="number-ones">
     <h2>Who was number one</h2>
     <p class="sub">The song at the top of each edition. Queen held it in all but three years.</p>
@@ -110,7 +119,7 @@
     </section>
   </div>
 
-  <p class="foot" id="notes">Data: official NPO Radio 2 Top 2000 lists for 2011–2025, combined from public archives of the NPO API responses and a linked song database, and checked against each other (over 99.7% of positions agree for every overlapping year). The 2026 edition airs 25–31 December and is not included yet.</p>
+  <p class="foot" id="notes">Data: official NPO Radio 2 Top 2000 lists for 2011–2025, combined from public archives of the NPO API responses and a linked song database, and checked against each other (over 99.7% of positions agree for every overlapping year). For 2026 only the top 10 is known so far (NPO Radio 2, 7 December 2026); the full list is published on 14 December.</p>
 </div>
 
 <script>
@@ -270,6 +279,22 @@
   };
   dash.draw('climbers', table('climbers_2025', [['title'], ['artist'], ['pos_2024', 'n', fmt], ['pos_2025', 'n', fmt], ['gain', 'n up', (v) => '+' + fmt(v)]]));
   dash.draw('newentries', table('new_2025', [['pos_2025', 'n', fmt], ['title'], ['artist'], ['release_year', 'n']]));
+  dash.draw('top10', (el) => {
+    const r = dash.data('top10_2026');
+    el.classList.toggle('dash-skeleton', r.status === 'loading');
+    if (r.status !== 'ok') { el.replaceChildren(); return; }
+    el.replaceChildren(...r.data.map((d) => {
+      const tr = document.createElement('tr');
+      tr.dataset.key = encodeURIComponent(d.position);
+      for (const [k, cls] of [['position', 'n'], ['title'], ['artist'], ['position_2025', 'n']]) {
+        const td = document.createElement('td');
+        if (cls) td.className = cls;
+        td.textContent = d[k];
+        tr.append(td);
+      }
+      return tr;
+    }));
+  });
 
   // Shared tooltip helper (lives inside each chart's drawing)
   window.T2K.tip = (box) => {
