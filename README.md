@@ -40,3 +40,15 @@ python3 site/build_standalone.py
 `site/page.html` is the page (d3 v7). It runs as a Claude Data dashboard and, through `site/dash-shim.js`, as the standalone `docs/index.html`. It shows the number one per edition, rank trajectories for any song (searchable), release decades per edition, the artists with the most songs, and 2025's biggest climbers and new entries.
 
 The underlying chart lists are © NPO; this repo holds derived position data for analysis.
+
+## Prediction for 2027 (`scripts/predict.py`)
+
+A gradient boosting model (scikit-learn) predicts each known song's movement from one edition to the next, using its positions in the four previous editions, number of lists, best rank, song age and how the artist's other songs moved. The 2000 songs with the best predicted position form the predicted list, with an 80% range per song from quantile models.
+
+```sh
+pip install scikit-learn pandas scipy
+python3 scripts/predict.py        # data/prediction_2027.csv, data/backtest_2026.csv, data/model_report.json
+python3 site/build_prediction.py  # docs/voorspelling-2027.html (Dutch page)
+```
+
+Backtest: trained on editions up to 2025, it predicts 2026 with a median error of 75 places (taking 2025 unchanged: 79) and gets 1,873 of the 2,000 songs right (2025 unchanged: 1,870; at most 1,918 possible, because 82 songs had never been in a list). Across 2020–2026 it explains on average about 11% of the year-on-year movement of songs that stay in the list; the rest is not predictable from chart history alone.

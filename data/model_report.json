@@ -1,0 +1,124 @@
+{
+  "backtest_target": 2026,
+  "train_targets": [
+    2015,
+    2025
+  ],
+  "unpredictable_new_songs": 82,
+  "max_possible_overlap": 1918,
+  "model": {
+    "overlap_2000": 1873,
+    "spearman": 0.9352,
+    "median_abs_error": 75.0,
+    "mean_abs_error": 129.9,
+    "within_10pct": 0.509,
+    "top100_overlap": 87,
+    "top10_overlap": 9,
+    "number_one_right": true,
+    "range80_coverage": 0.824
+  },
+  "baseline_last_year": {
+    "overlap_2000": 1870,
+    "spearman": 0.9277,
+    "median_abs_error": 79.0,
+    "mean_abs_error": 135.1,
+    "within_10pct": 0.496,
+    "top100_overlap": 84,
+    "top10_overlap": 9,
+    "number_one_right": true
+  },
+  "baseline_avg3": {
+    "overlap_2000": 1841,
+    "spearman": 0.9017,
+    "median_abs_error": 96.0,
+    "mean_abs_error": 162.4,
+    "within_10pct": 0.413,
+    "top100_overlap": 84,
+    "top10_overlap": 8,
+    "number_one_right": true
+  },
+  "unpredictable": {
+    "new_songs_pct": 4.1,
+    "reentries_pct": 2.4,
+    "dropouts_pct": 6.5,
+    "model_wrong_set_pct": 6.3
+  },
+  "rolling_movement_explained": {
+    "2020": 0.023,
+    "2021": 0.01,
+    "2022": 0.188,
+    "2023": 0.118,
+    "2024": 0.17,
+    "2025": 0.083,
+    "2026": 0.179
+  },
+  "rolling_churn": [
+    {
+      "edition": 2020,
+      "new_songs": 77,
+      "reentries": 30,
+      "dropouts": 107
+    },
+    {
+      "edition": 2021,
+      "new_songs": 67,
+      "reentries": 25,
+      "dropouts": 92
+    },
+    {
+      "edition": 2022,
+      "new_songs": 86,
+      "reentries": 18,
+      "dropouts": 104
+    },
+    {
+      "edition": 2023,
+      "new_songs": 73,
+      "reentries": 22,
+      "dropouts": 95
+    },
+    {
+      "edition": 2024,
+      "new_songs": 64,
+      "reentries": 41,
+      "dropouts": 105
+    },
+    {
+      "edition": 2025,
+      "new_songs": 76,
+      "reentries": 51,
+      "dropouts": 127
+    },
+    {
+      "edition": 2026,
+      "new_songs": 82,
+      "reentries": 48,
+      "dropouts": 130
+    }
+  ],
+  "forecast": {
+    "target": 2027,
+    "dropouts_from_last": 11,
+    "reentries": 11
+  },
+  "feature_importance": {
+    "lr1": 0.0532,
+    "age": 0.0067,
+    "move1": 0.0056,
+    "artist_move1": 0.0018,
+    "n_lists": 0.0016,
+    "artist_n1": 0.0012,
+    "artist_best1": 0.0011,
+    "best": 0.001,
+    "streak": 0.001,
+    "lr4": 0.0004,
+    "lr2": 0.0003,
+    "lr3": 0.0002,
+    "new1": 0.0,
+    "in1": 0.0,
+    "reentry1": 0.0,
+    "in4": 0.0,
+    "in2": 0.0,
+    "in3": 0.0
+  }
+}
