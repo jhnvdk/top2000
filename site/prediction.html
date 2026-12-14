@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voorspelling Top 2000 van 2027</title>
+<meta name="claude:search" content="Voorspelling van de Top 2000 van 2027 met een gradient-boostingmodel, getest op de lijst van 2026. Toont hoeveel van de lijst onvoorspelbaar is, een spreidingsdiagram van voorspelde tegen echte posities, een vergelijking met simpele methodes en de doorzoekbare voorspelde lijst met stijgers en dalers.">
+<style>
+  :root {
+    color-scheme: light;
+    --surface: #ffffff; --panel: #fafaf8; --line: #e4e4e0; --grid: #ececea; --axis: #c8c8c4;
+    --text: #191919; --text-2: #666666;
+    --model: #257de0; --base: #9a9a94; --new: #f47230; --miss: #f2a600; --ok: #0a7d24; --bad: #c62828;
+    --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --serif: Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --surface: #191919; --panel: #222222; --line: #383838; --grid: #2e2e2e; --axis: #4a4a4a;
+    --text: #efefef; --text-2: #9c9c9c;
+    --model: #338ced; --base: #77776f; --new: #e76624; --miss: #d28e05; --ok: #4cc26a; --bad: #eb6263;
+  } }
+  body { margin: 0; padding: 24px 16px 48px; background: var(--surface); color: var(--text); font-family: var(--font); }
+  main { max-width: 1060px; margin: 0 auto; }
+  h1 { font-family: var(--serif); font-weight: 400; font-size: 32px; margin: 0 0 8px; }
+  h2 { font-size: 18px; font-weight: 600; margin: 0 0 4px; }
+  .lede { font-size: 16px; line-height: 1.5; max-width: 68ch; margin: 0 0 20px; }
+  .sub { color: var(--text-2); font-size: 13px; line-height: 1.45; margin: 0 0 12px; max-width: 75ch; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 18px; margin-bottom: 20px; position: relative; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-bottom: 20px; }
+  .tile { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 18px; }
+  .tile .lbl { color: var(--text-2); font-size: 12px; display: block; }
+  .tile .num { font-family: var(--serif); font-size: 30px; font-variant-numeric: tabular-nums; display: block; }
+  .tile .cmp { color: var(--text-2); font-size: 12px; }
+  .twocol { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 20px; margin-bottom: 20px; }
+  .twocol .card { margin-bottom: 0; }
+  svg { display: block; width: 100%; overflow: visible; }
+  svg text { font-size: 12px; fill: var(--text-2); font-family: var(--font); }
+  svg .lab { fill: var(--text); }
+  .grid line { stroke: var(--grid); }
+  .axis line, .axis path { stroke: var(--axis); }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: var(--text-2); font-weight: 600; border-bottom: 1px solid var(--line); padding: 6px 8px 6px 0; }
+  td { border-bottom: 1px solid var(--line); padding: 6px 8px 6px 0; vertical-align: top; }
+  td.n, th.n { text-align: right; }
+  td .ar { color: var(--text-2); display: block; font-size: 12px; }
+  .up { color: var(--ok); } .down { color: var(--bad); } .muted { color: var(--text-2); }
+  .better { font-weight: 600; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 12px; color: var(--text-2); margin-top: 8px; }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+  .tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 4px 16px rgba(0,0,0,.14); border-radius: 8px; padding: 6px 10px; font-size: 12px; max-width: 260px; z-index: 5; display: none; }
+  .tip b { font-weight: 600; } .tip .m { color: var(--text-2); }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+  .controls input { font: inherit; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--text); flex: 1 1 220px; max-width: 360px; }
+  .controls button { font: inherit; font-size: 12px; border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; background: var(--surface); color: var(--text); cursor: pointer; }
+  .scroll { max-height: 560px; overflow: auto; }
+  .stack { display: flex; height: 28px; gap: 2px; margin: 8px 0 4px; }
+  .stack div { height: 100%; }
+  .stack div:first-child { border-radius: 4px 0 0 4px; } .stack div:last-child { border-radius: 0 4px 4px 0; }
+  .foot { color: var(--text-2); font-size: 12px; line-height: 1.5; margin-top: 20px; max-width: 80ch; }
+  .foot code { font-size: 11px; }
+</style>
+<script>window.PRED = __DATA__;</script>
+</head>
+<body>
+<main>
+  <h1>Wat staat er in de Top 2000 van 2027?</h1>
+  <p class="lede" id="lede"></p>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section class="card">
+    <h2>Hoeveel valt er niet te voorspellen?</h2>
+    <p class="sub" id="unpred-sub"></p>
+    <div class="stack" id="stack" role="img"></div>
+    <div class="legend" id="stack-legend"></div>
+    <p class="sub" style="margin-top:14px" id="move-sub"></p>
+    <div id="move-chart"></div>
+  </section>
+
+  <section class="card">
+    <h2>Test: 2026 voorspellen met de lijsten tot en met 2025</h2>
+    <p class="sub">Elke stip is een nummer dat zowel in de voorspelde als in de echte lijst van 2026 stond. Op de diagonaal was de voorspelling precies goed; beide assen logaritmisch, zodat de top meer ruimte krijgt.</p>
+    <div id="scatter"></div>
+    <div class="legend"><span><i style="background:var(--model)"></i>Nummer (voorspeld en echt in 2026)</span><span><i style="background:var(--axis)"></i>Precies goed</span></div>
+  </section>
+
+  <section class="card">
+    <h2>Model tegen de simpele aanpak</h2>
+    <p class="sub">Dezelfde test, drie manieren. "Vorig jaar" neemt de lijst van 2025 ongewijzigd over; "gemiddelde 3 jaar" rangschikt op de gemiddelde positie van 2023–2025. Vetgedrukt is de beste per regel.</p>
+    <table id="cmp"></table>
+  </section>
+
+  <section class="card">
+    <h2>De voorspelde lijst van 2027</h2>
+    <p class="sub">Met per nummer een bandbreedte waarin het in 80% van de gevallen zou moeten landen (in de test van 2026 klopte die voor <span id="cov"></span> van de nummers). "Kan wegvallen" betekent dat de bovenkant van de band buiten de lijst ligt.</p>
+    <div class="controls"><input id="q" type="search" placeholder="Zoek artiest of titel" aria-label="Zoek artiest of titel"><button id="more">Toon alle 2000</button></div>
+    <div class="scroll"><table id="list"></table></div>
+  </section>
+
+  <div class="twocol">
+    <section class="card"><h2>Verwachte stijgers</h2><p class="sub">Grootste verwachte winst ten opzichte van 2026, of terugkeer in de lijst.</p><table id="ups"></table></section>
+    <section class="card"><h2>Verwachte dalers</h2><p class="sub">Grootste verwachte verlies ten opzichte van 2026.</p><table id="downs"></table></section>
+  </div>
+
+  <p class="foot" id="foot"></p>
+  <div class="tip" id="tip"></div>
+</main>
+<script>
+(function () {
+  const D = window.PRED, R = D.report, M = R.model, B = R.baseline_last_year, A = R.baseline_avg3, U = R.unpredictable;
+  const fmt = n => n.toLocaleString("nl-NL");
+  const pct = x => (x).toLocaleString("nl-NL", { maximumFractionDigits: 1 }) + "%";
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const tip = document.getElementById("tip");
+  function showTip(ev, html) {
+    tip.innerHTML = html; tip.style.display = "block";
+    const box = tip.parentElement.getBoundingClientRect();
+    let x = ev.clientX - box.left + 14, y = ev.clientY - box.top + 14;
+    if (x + 270 > box.width) x -= 290;
+    tip.style.left = x + "px"; tip.style.top = y + "px";
+  }
+  const hideTip = () => { tip.style.display = "none"; };
+  const NS = "http://www.w3.org/2000/svg";
+  const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+
+  const top = D.forecast[0];
+  const moved = D.forecast.filter(r => r.prev != null);
+  document.getElementById("lede").innerHTML =
+    `Een gradient-boostingmodel, getraind op de lijsten van 2011 tot en met 2026, verwacht dat <b>${esc(top.title)}</b> van ${esc(top.artist)} ook in 2027 op 1 staat. ` +
+    `De lijst is grotendeels voorspelbaar, omdat nummers vooral blijven waar ze stonden. Het lastige deel zijn de nieuwe nummers en de verschuivingen: daarvan verklaart het model maar een klein stukje.`;
+
+  const tiles = [
+    ["Mediane fout per nummer (test 2026)", fmt(M.median_abs_error) + " plaatsen", `vorig jaar overnemen: ${fmt(B.median_abs_error)}`],
+    ["Rangcorrelatie met de echte lijst", M.spearman.toLocaleString("nl-NL"), `vorig jaar overnemen: ${B.spearman.toLocaleString("nl-NL")}`],
+    ["Juiste nummers in de lijst", fmt(M.overlap_2000) + " / 2000", `maximaal haalbaar: ${fmt(R.max_possible_overlap)}`],
+    ["Niet te voorspellen nieuwkomers", pct(U.new_songs_pct), `${R.unpredictable_new_songs} nummers die nooit eerder in de lijst stonden`],
+  ];
+  document.getElementById("tiles").innerHTML = tiles.map(t => `<div class="tile"><span class="lbl">${t[0]}</span><span class="num">${t[1]}</span><span class="cmp">${t[2]}</span></div>`).join("");
+
+  // Unpredictable share: composition of the real 2026 list
+  const ok = M.overlap_2000, newN = R.unpredictable_new_songs, missKnown = 2000 - ok - newN;
+  document.getElementById("unpred-sub").innerHTML =
+    `Van de echte lijst van 2026 had het model <b>${pct(ok / 20)}</b> van de nummers goed (al dan niet op de juiste plek). ` +
+    `<b>${pct(newN / 20)}</b> was onmogelijk: nummers die nooit eerder in de lijst stonden. Nog <b>${pct(missKnown / 20)}</b> waren bekende nummers die het model niet in de lijst verwachtte, ` +
+    `vooral terugkeerders. Ter vergelijking: ${pct(U.dropouts_pct)} van de lijst van 2025 viel eruit en ${pct(U.reentries_pct)} kwam terug na een jaar of langer weg.`;
+  const parts = [[ok, "var(--model)", "Goed voorspeld als lijstnummer"], [missKnown, "var(--miss)", "Bekend nummer, gemist"], [newN, "var(--new)", "Nieuw nummer, niet te voorspellen"]];
+  const stack = document.getElementById("stack");
+  stack.setAttribute("aria-label", parts.map(p => `${p[2]}: ${p[0]}`).join(", "));
+  parts.forEach(p => { const d = document.createElement("div"); d.style.flex = p[0]; d.style.background = p[1]; d.title = `${p[2]}: ${fmt(p[0])} (${pct(p[0] / 20)})`; stack.appendChild(d); });
+  document.getElementById("stack-legend").innerHTML = parts.map(p => `<span><i style="background:${p[1]}"></i>${p[2]}: ${fmt(p[0])} (${pct(p[0] / 20)})</span>`).join("");
+
+  const mv = Object.entries(R.rolling_movement_explained).map(([y, v]) => [+y, v]);
+  const avg = mv.reduce((s, d) => s + d[1], 0) / mv.length;
+  document.getElementById("move-sub").innerHTML =
+    `En voor nummers die blijven staan: welk deel van de jaarlijkse stijgingen en dalingen kan het model verklaren, vergeleken met "positie van vorig jaar"? ` +
+    `Gemiddeld <b>${pct(avg * 100)}</b> over zeven testjaren. Ruim 85% van de beweging is dus ruis voor dit model: smaak, actualiteit, overlijdens, campagnes.`;
+  (function moveChart() {
+    const host = document.getElementById("move-chart");
+    const W = 520, H = 170, m = { l: 44, r: 10, t: 10, b: 24 };
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Verklaard deel van de beweging per jaar: " + mv.map(d => d[0] + " " + pct(d[1] * 100)).join(", ") }, host);
+    svg.style.maxWidth = W + "px";
+    const maxV = 0.25, y = v => m.t + (H - m.t - m.b) * (1 - v / maxV);
+    const bw = (W - m.l - m.r) / mv.length;
+    [0, 0.05, 0.1, 0.15, 0.2, 0.25].forEach(v => {
+      el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: v === 0 ? "var(--axis)" : "var(--grid)" }, svg);
+      el("text", { x: m.l - 6, y: y(v) + 4, "text-anchor": "end" }, svg).textContent = (v * 100) + "%";
+    });
+    mv.forEach((d, i) => {
+      const x = m.l + i * bw + bw * 0.2, w = bw * 0.6, h = Math.max(0, y(0) - y(d[1]));
+      el("path", { d: `M${x},${y(0)} v${-h + 4} q0,-4 4,-4 h${w - 8} q4,0 4,4 v${h - 4} z`, fill: "var(--model)" }, svg);
+      el("text", { x: x + w / 2, y: H - 6, "text-anchor": "middle" }, svg).textContent = d[0];
+      el("text", { x: x + w / 2, y: y(d[1]) - 5, "text-anchor": "middle", class: "lab" }, svg).textContent = pct(d[1] * 100);
+      const hit = el("rect", { x: m.l + i * bw, y: m.t, width: bw, height: H - m.t - m.b, fill: "transparent" }, svg);
+      hit.addEventListener("mousemove", ev => showTip(ev, `<b>${d[0]}</b><br>${pct(d[1] * 100)} van de beweging verklaard<br><span class="m">model getraind op de jaren daarvoor</span>`));
+      hit.addEventListener("mouseleave", hideTip);
+    });
+  })();
+
+  // Backtest scatter
+  (function scatter() {
+    const host = document.getElementById("scatter");
+    const W = 640, H = 460, m = { l: 52, r: 12, t: 10, b: 40 };
+    const pts = D.backtest.filter(d => d.pred != null && d.actual != null);
+    const lg = v => Math.log10(v), sx = v => m.l + (W - m.l - m.r) * lg(v) / lg(2000), sy = v => m.t + (H - m.t - m.b) * lg(v) / lg(2000);
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `Spreidingsdiagram van ${pts.length} nummers, voorspelde tegen echte positie in 2026` }, host);
+    svg.style.maxWidth = W + "px";
+    [1, 10, 100, 1000, 2000].forEach(v => {
+      el("line", { x1: sx(v), x2: sx(v), y1: m.t, y2: H - m.b, stroke: "var(--grid)" }, svg);
+      el("line", { x1: m.l, x2: W - m.r, y1: sy(v), y2: sy(v), stroke: "var(--grid)" }, svg);
+      el("text", { x: sx(v), y: H - m.b + 16, "text-anchor": "middle" }, svg).textContent = fmt(v);
+      el("text", { x: m.l - 6, y: sy(v) + 4, "text-anchor": "end" }, svg).textContent = fmt(v);
+    });
+    el("text", { x: (m.l + W - m.r) / 2, y: H - 4, "text-anchor": "middle", class: "lab" }, svg).textContent = "Voorspelde positie";
+    el("text", { x: 12, y: (m.t + H - m.b) / 2, "text-anchor": "middle", transform: `rotate(-90 12 ${(m.t + H - m.b) / 2})`, class: "lab" }, svg).textContent = "Echte positie 2026";
+    el("line", { x1: sx(1), y1: sy(1), x2: sx(2000), y2: sy(2000), stroke: "var(--axis)", "stroke-width": 2 }, svg);
+    const g = el("g", {}, svg);
+    pts.forEach(d => el("circle", { cx: sx(d.pred), cy: sy(d.actual), r: 2.6, fill: "var(--model)", "fill-opacity": 0.5 }, g));
+    const ring = el("circle", { r: 6, fill: "none", stroke: "var(--text)", "stroke-width": 2, visibility: "hidden" }, svg);
+    svg.addEventListener("mousemove", ev => {
+      const pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY;
+      const p = pt.matrixTransform(svg.getScreenCTM().inverse());
+      let best = null, bd = 144;
+      for (const d of pts) { const dx = sx(d.pred) - p.x, dy = sy(d.actual) - p.y, dd = dx * dx + dy * dy; if (dd < bd) { bd = dd; best = d; } }
+      if (!best) { ring.setAttribute("visibility", "hidden"); hideTip(); return; }
+      ring.setAttribute("cx", sx(best.pred)); ring.setAttribute("cy", sy(best.actual)); ring.setAttribute("visibility", "visible");
+      showTip(ev, `<b>${esc(best.title)}</b><br><span class="m">${esc(best.artist)}</span><br>Voorspeld: ${best.pred} · Echt: ${best.actual}<br><span class="m">2025: ${best.prev ?? "niet in de lijst"}</span>`);
+    });
+    svg.addEventListener("mouseleave", () => { ring.setAttribute("visibility", "hidden"); hideTip(); });
+  })();
+
+  // Comparison table
+  const rows = [
+    ["Juiste nummers in de lijst (van 2000)", "overlap_2000", 1, v => fmt(v)],
+    ["Rangcorrelatie (Spearman)", "spearman", 1, v => v.toLocaleString("nl-NL")],
+    ["Mediane fout (plaatsen)", "median_abs_error", -1, v => fmt(v)],
+    ["Gemiddelde fout (plaatsen)", "mean_abs_error", -1, v => v.toLocaleString("nl-NL")],
+    ["Binnen 10% van de echte positie", "within_10pct", 1, v => pct(v * 100)],
+    ["Juiste nummers in de top 100", "top100_overlap", 1, v => v],
+    ["Juiste nummers in de top 10", "top10_overlap", 1, v => v],
+    ["Nummer 1 goed", "number_one_right", 1, v => v ? "ja" : "nee"],
+  ];
+  const sets = [M, B, A];
+  document.getElementById("cmp").innerHTML = `<thead><tr><th>Maatstaf</th><th class="n">Model</th><th class="n">Vorig jaar</th><th class="n">Gemiddelde 3 jaar</th></tr></thead><tbody>` +
+    rows.map(([lbl, k, dir, f]) => {
+      const vals = sets.map(s => +s[k]), best = dir > 0 ? Math.max(...vals) : Math.min(...vals);
+      return `<tr><td>${lbl}</td>${sets.map(s => `<td class="n${+s[k] === best ? " better" : ""}">${f(s[k])}</td>`).join("")}</tr>`;
+    }).join("") + `</tbody>`;
+  document.getElementById("cov").textContent = pct(M.range80_coverage * 100);
+
+  // Forecast list
+  const change = r => r.prev == null ? `<span class="up">terug</span>` : r.prev === r.rank ? `<span class="muted">=</span>` :
+    r.prev > r.rank ? `<span class="up">▲ ${r.prev - r.rank}</span>` : `<span class="down">▼ ${r.rank - r.prev}</span>`;
+  const range = r => `${fmt(r.lo)}–${r.hi < 0 ? "kan wegvallen" : fmt(r.hi)}`;
+  const head = `<thead><tr><th class="n">2027</th><th>Nummer</th><th class="n">2026</th><th class="n">Verschil</th><th class="n">80%-band</th></tr></thead>`;
+  const row = r => `<tr><td class="n">${r.rank}</td><td>${esc(r.title)}<span class="ar">${esc(r.artist)} · ${r.year}</span></td><td class="n">${r.prev ?? "–"}</td><td class="n">${change(r)}</td><td class="n">${range(r)}</td></tr>`;
+  let limit = 100;
+  const q = document.getElementById("q");
+  function drawList() {
+    const s = q.value.trim().toLowerCase();
+    const rs = s ? D.forecast.filter(r => (r.artist + " " + r.title).toLowerCase().includes(s)) : D.forecast.slice(0, limit);
+    document.getElementById("list").innerHTML = head + `<tbody>${rs.map(row).join("") || `<tr><td colspan="5" class="muted">Niet in de voorspelde lijst.</td></tr>`}</tbody>`;
+  }
+  q.addEventListener("input", drawList);
+  document.getElementById("more").addEventListener("click", e => { limit = limit === 100 ? 2000 : 100; e.target.textContent = limit === 100 ? "Toon alle 2000" : "Toon top 100"; drawList(); });
+  drawList();
+
+  const small = `<thead><tr><th class="n">2027</th><th>Nummer</th><th class="n">2026</th></tr></thead>`;
+  const srow = r => `<tr><td class="n">${r.rank}</td><td>${esc(r.title)}<span class="ar">${esc(r.artist)} · ${r.year}</span></td><td class="n">${r.prev ?? "–"}</td></tr>`;
+  const withPrev = D.forecast.filter(r => r.prev != null);
+  const ups = [...withPrev].sort((a, b) => (b.prev - b.rank) - (a.prev - a.rank)).slice(0, 12);
+  const downs = [...withPrev].sort((a, b) => (a.prev - a.rank) - (b.prev - b.rank)).slice(0, 12);
+  document.getElementById("ups").innerHTML = small + `<tbody>${ups.map(srow).join("")}</tbody>`;
+  document.getElementById("downs").innerHTML = small + `<tbody>${downs.map(srow).join("")}</tbody>`;
+
+  document.getElementById("foot").innerHTML =
+    `Methode: voor elk nummer dat ooit in de lijst stond voorspelt een gradient-boostingmodel (scikit-learn) de verschuiving ten opzichte van vorig jaar, op basis van de posities in de vier jaren ervoor, ` +
+    `het aantal noteringen, de beste positie, de leeftijd van het nummer en hoe de andere nummers van dezelfde artiest bewogen. De 2000 nummers met de beste voorspelde positie vormen de lijst. ` +
+    `Het model ziet vooral twee patronen: een nummer dat in zijn releasejaar binnenkomt stijgt het jaar daarna meestal flink (historisch gemiddeld van rond 950 naar rond 450), en een jaar later zakt het weer. ` +
+    `Nieuwe releases en gebeurtenissen (zoals het overlijden van een artiest) kan het niet zien, dus de werkelijke lijst van 2027 krijgt rond de 80 nummers die hier niet in staan. ` +
+    `Code en data: <code>scripts/predict.py</code> in de repo, op basis van ${D.report.train_targets[0]}–${D.report.forecast.target - 1}.`;
+})();
+</script>
+</body>
+</html>

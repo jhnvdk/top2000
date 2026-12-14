@@ -1,0 +1,2001 @@
+pred_rank,range_lo,range_hi,rank_2026,song_id,artist,title,release_year
+1,1,2,1,1,Queen,Bohemian Rhapsody,1975
+2,2,3,2,5,Billy Joel,Piano Man,1973
+3,2,4,3,3,Eagles,Hotel California,1977
+4,3,6,4,6,Coldplay,Fix You,2005
+5,4,8,5,12,Pearl Jam,Black,1992
+6,5,10,6,10,Boudewijn de Groot,Avond,1997
+7,5,10,7,2,Danny Vera,Roller Coaster,2019
+8,6,11,8,7,Led Zeppelin,Stairway To Heaven,1971
+9,7,14,9,13,Pink Floyd,Wish You Were Here,1975
+10,9,16,11,29,Dire Straits,Brothers In Arms (Albumversie),1985
+11,9,17,12,32,Dire Straits,Sultans Of Swing,1978
+12,10,19,14,20,Metallica,Nothing Else Matters (Albumversie),1992
+13,13,21,16,21,Pink Floyd,Comfortably Numb (Albumversie),1979
+14,12,22,15,27,Guns N' Roses,November Rain,1992
+15,13,28,19,24,Queen,Love Of My Life,1975
+16,12,29,20,14,Golden Earring,Radar Love (Albumversie),1973
+17,14,26,17,40,Dire Straits,Telegraph Road (Albumversie),1982
+18,11,30,13,34,Prince & The Revolution,Purple Rain (Albumversie),1984
+19,14,29,18,31,DI-RECT,Soldier On,2020
+20,17,28,21,46,The Cure,A Forest (Albumversie),1980
+21,16,31,23,42,Racoon,Oceaan,2012
+22,16,36,27,36,The Beach Boys,God Only Knows,1966
+23,20,33,25,19,Pink Floyd,Shine On You Crazy Diamond (Pts. 1-5),1975
+24,18,37,22,47,Fleetwood Mac,The Chain,1977
+25,19,33,24,8,Deep Purple,Child In Time (Albumversie),1970
+26,20,34,26,22,Toto,Africa (Albumversie),1982
+27,22,39,29,54,Fleetwood Mac,Go Your Own Way,1977
+28,24,41,30,39,Metallica,One (Albumversie),1989
+29,26,42,34,64,Radiohead,Creep,1992
+30,8,56,10,28,Dolly Parton,Jolene,1974
+31,26,47,32,53,Nirvana,Smells Like Teen Spirit,1991
+32,22,45,28,18,David Bowie,Heroes (Albumversie),1976
+33,26,45,33,76,Phil Collins,In The Air Tonight (Albumversie),1981
+34,27,45,36,65,Klein Orkest,Over De Muur,1984
+35,27,43,35,63,Linkin Park,In The End,2000
+36,26,44,31,33,Disturbed,The Sound Of Silence,2016
+37,28,51,39,35,AC/DC,Thunderstruck,1990
+38,29,46,37,61,Metallica,Master Of Puppets,1986
+39,30,56,38,93,Nothing But Thieves,Impossible (Orchestral Version Live at Abbey Road),2020
+40,34,63,44,17,Bruce Springsteen,The River,1981
+41,33,53,42,81,Michael Kiwanuka,Cold Little Heart (Albumversie),2016
+42,33,62,41,100,Metallica,Enter Sandman,1991
+43,37,60,47,108,Coldplay,Yellow,2000
+44,35,61,45,25,Coldplay,Viva La Vida,2008
+45,37,57,46,55,Wim Sonneveld,Het Dorp,1974
+46,38,66,49,92,ABBA,Dancing Queen,1976
+47,35,69,43,107,The Killers,Mr. Brightside,2005
+48,39,60,50,80,Rage Against The Machine,Killing In The Name,1992
+49,41,77,51,120,The Cranberries,Zombie,1994
+50,43,67,54,128,The Goo Goo Dolls,Iris,1999
+51,38,62,48,30,Meat Loaf,Paradise By The Dashboard Light (Albumversie),1978
+52,41,64,53,68,Pearl Jam,Just Breathe,2009
+53,32,76,40,69,Queen,Innuendo,1991
+54,43,69,55,73,Guns N' Roses,Sweet Child O' Mine (Albumversie),1987
+55,46,75,59,119,Supertramp,Fool's Overture,1977
+56,45,74,57,115,Eminem,Lose Yourself,2002
+57,42,97,52,122,Queen,Who Wants To Live Forever,1986
+58,48,83,60,104,Amy Winehouse,Back To Black,2007
+59,48,77,61,49,Simon & Garfunkel,The Sound Of Silence,1966
+60,51,78,65,70,Stef Bos,Papa,1991
+61,57,90,73,137,Acda en De Munnik,Het Regent Zonnestralen,1998
+62,49,82,63,89,Lady Gaga & Bradley Cooper,Shallow,2018
+63,55,86,70,129,Tom Odell,Another Love,2012
+64,55,99,68,147,Depeche Mode,Enjoy The Silence,1990
+65,47,95,58,84,Supertramp,School,1974
+66,54,99,67,101,U2,With Or Without You,1987
+67,50,91,66,4,John Lennon,Imagine,1971
+68,60,92,76,165,Journey,Don't Stop Believin',1981
+69,55,97,69,41,Johnny Cash,Hurt,2002
+70,50,101,62,45,The Alan Parsons Project,Old And Wise,1982
+71,52,112,64,113,U2,Sunday Bloody Sunday,1985
+72,59,91,75,136,Volbeat,Lola Montez,2013
+73,62,105,77,125,Kate Bush,Running Up That Hill (Albumversie),1985
+74,56,110,72,157,Queen,The Show Must Go On,1991
+75,62,94,80,172,The Verve,Bitter Sweet Symphony (Albumversie),1997
+76,60,117,74,160,Muse,Uprising,2009
+77,66,115,83,177,Kate Bush,Wuthering Heights,1978
+78,63,120,79,169,Oasis,Don't Look Back In Anger,1996
+79,64,97,81,112,Paolo Nutini,Iron Sky (Albumversie),2014
+80,70,109,88,121,Electric Light Orchestra,Mr. Blue Sky,1978
+81,66,105,84,99,Robbie Williams,Angels,1998
+82,68,107,85,111,George Michael & Queen,Somebody To Love (Live),1993
+83,71,125,92,144,The Beatles,Blackbird,1968
+84,58,139,99,91,Queen,Don't Stop Me Now,1979
+85,68,108,86,48,Guus Meeuwis,Brabant,2003
+86,66,120,82,175,Fleetwood Mac,Landslide,1975
+87,69,144,87,183,Dire Straits,Money For Nothing (Albumversie),1985
+88,62,141,106,97,The Beatles,Let It Be,1970
+89,73,121,93,197,Simple Minds,Belfast Child,1989
+90,71,128,91,194,Muse,Knights Of Cydonia (Albumversie),2006
+91,62,144,78,167,Michael Jackson,Billie Jean,1983
+92,67,149,115,103,The Rolling Stones,Paint It Black,1966
+93,70,159,121,151,Fleetwood Mac,Dreams,1977
+94,74,132,104,66,Coldplay,The Scientist (Albumversie),2002
+95,76,123,95,90,Pearl Jam,Alive,1992
+96,79,133,100,202,Rammstein,Deutschland,2019
+97,80,130,101,114,Dire Straits,Private Investigations (Albumversie),1982
+98,81,149,102,221,George Michael,Careless Whisper,1984
+99,84,144,111,124,The Rolling Stones,Gimme Shelter,1969
+100,76,140,96,205,Creedence Clearwater Revival,Have You Ever Seen The Rain,1971
+101,76,130,94,77,Simon & Garfunkel,Bridge Over Troubled Water,1970
+102,80,135,107,139,Black Sabbath,Paranoid,1970
+103,89,133,110,234,Rammstein,Sonne,2001
+104,78,153,98,211,Oasis,Wonderwall,1995
+105,84,150,105,146,Floor Jansen & Henk Poort,Phantom Of The Opera,2019
+106,83,156,116,23,Coldplay,Clocks,2003
+107,94,149,120,222,U2,I Still Haven't Found What I'm Looking For,1987
+108,94,143,118,220,Sinéad O'Connor,Troy,1987
+109,78,158,97,207,Harry Styles,Sign Of The Times,2017
+110,90,146,114,98,Pink Floyd,Another Brick In The Wall,1979
+111,89,142,113,106,Red Hot Chili Peppers,Under The Bridge,1991
+112,89,145,112,62,Liesbeth List & Ramses Shaffy,Pastorale,1969
+113,86,142,108,117,Snow Patrol,Chasing Cars,2006
+114,93,152,117,126,Golden Earring,When The Lady Smiles (Albumversie),1984
+115,58,191,71,156,Kenny Rogers & Dolly Parton,Islands In The Stream,1983
+116,89,153,109,231,Chris Stapleton,Tennessee Whiskey,2015
+117,103,152,126,210,Rammstein,Du Hast,1997
+118,81,199,103,224,ABBA,The Winner Takes It All,1980
+119,100,169,137,198,Ramses Shaffy,Laat Me,1978
+120,97,183,142,59,The Rolling Stones,Angie,1973
+121,106,169,133,259,Alphaville,Forever Young,1984
+122,97,169,122,105,AC/DC,Highway To Hell,1979
+123,88,194,149,37,U2,One,1992
+124,103,160,125,138,Kensington,Sorry,2016
+125,105,165,130,263,System Of A Down,Chop Suey!,2001
+126,107,163,132,94,Queen & David Bowie,Under Pressure,1981
+127,102,168,128,82,AC/DC,Whole Lotta Rosie (Albumversie),1978
+128,109,170,138,148,R.E.M.,Losing My Religion,1991
+129,109,192,141,289,Fleetwood Mac,Silver Springs,1976
+130,100,166,123,254,Keane,Somewhere Only We Know,2004
+131,110,194,143,143,The Beatles,Here Comes The Sun,1969
+132,107,181,134,50,The Doors,Riders On The Storm (Albumversie),1971
+133,94,194,119,237,Lady Gaga & Bruno Mars,Die With A Smile,2024
+134,101,212,169,203,Golden Earring,Another 45 Miles (Naked),1992
+135,108,223,135,273,Pink Floyd,Time,1973
+136,117,177,144,261,Nick Cave & The Bad Seeds,Into My Arms,1996
+137,97,203,127,85,The Rolling Stones,Sympathy For The Devil (Albumversie),1973
+138,121,181,152,209,Sinéad O'Connor,Nothing Compares 2 U,1990
+139,113,181,140,253,Sting,Fields Of Gold,1993
+140,45,320,56,133,Youp van 't Hek,Flappie,1981
+141,119,223,154,319,Fleetwood Mac,Everywhere,1987
+142,129,195,160,123,Van Dik Hout,Stil In Mij,1994
+143,124,194,155,322,Faithless,Insomnia (Albumversie),1996
+144,127,191,153,145,Coldplay & Avicii,A Sky Full Of Stars,2014
+145,130,190,159,333,Iron Maiden,Fear Of The Dark (Live),1993
+146,116,236,146,299,Dire Straits,Walk Of Life,1985
+147,129,209,163,276,Creedence Clearwater Revival,Fortunate Son,1969
+148,116,219,172,179,Elvis Presley,Suspicious Minds,1969
+149,135,201,167,329,Tracy Chapman,Fast Car,1988
+150,72,255,89,78,Queen,Somebody To Love,1976
+151,116,219,148,95,David Bowie,Space Oddity (Albumversie),1969
+152,130,209,161,56,The Animals,The House Of The Rising Sun,1964
+153,118,206,145,9,Procol Harum,A Whiter Shade Of Pale,1967
+154,132,211,165,238,Golden Earring,Twilight Zone (Albumversie),1982
+155,71,356,90,193,Sam Fender & Olivia Dean,Rein Me In,2025
+156,136,211,168,344,Rob de Nijs,Foto Van Vroeger,1980
+157,132,212,177,229,Bryan Adams,Summer Of '69,1984
+158,115,207,131,44,Miss Montreal,Door De Wind,2020
+159,133,220,178,152,Foo Fighters,The Pretender,2007
+160,133,226,184,240,André Hazes,Kleine Jongen,1990
+161,116,226,150,232,Michael Jackson,Earth Song,1995
+162,131,225,162,11,Claudia de Breij,Mag Ik Dan Bij Jou,2011
+163,141,214,175,275,Aerosmith,Dream On (Albumversie),1973
+164,102,233,124,79,Suzan & Freek,Lichtje Branden,2021
+165,124,244,151,187,Frans Halsema,Voor Haar,1977
+166,108,256,136,52,The Beatles,Hey Jude,1968
+167,128,296,157,331,Phil Collins,Another Day In Paradise,1989
+168,140,245,173,360,The Cranberries,Linger,1993
+169,141,247,179,352,Pink Floyd,Echoes (Albumversie),1971
+170,128,238,158,214,Red Hot Chili Peppers,Californication,1999
+171,145,250,189,287,Bruce Springsteen,Streets Of Philadelphia,1994
+172,135,263,166,71,BLØF ft. Geike,Zoutelande,2017
+173,148,218,182,340,Linkin Park,Numb,2003
+174,149,224,185,389,Lynyrd Skynyrd,Free Bird (Albumversie),1974
+175,136,295,171,251,U2,The Unforgettable Fire,1984
+176,146,258,186,265,Nirvana,Come As You Are,1991
+177,151,230,188,162,Sting,Fragile,1988
+178,140,271,174,215,Radiohead,Street Spirit (Fade Out),1994
+179,156,251,194,401,Frank Boeijen Groep,Kronenburg Park,1985
+180,155,221,187,245,Jason Paige,Gotta Catch 'Em All (Pokemon Theme Song),1997
+181,124,250,156,298,Linkin Park,The Emptiness Machine,2024
+182,158,260,201,155,U2,Where The Streets Have No Name (Albumversie),1987
+183,149,283,212,242,Michael Jackson,Thriller (Albumversie),1983
+184,151,240,193,306,Kayak,Ruthless Queen,1979
+185,143,264,176,174,Son Mieux,Multicolor,2022
+186,152,244,190,271,Elton John,Your Song,1971
+187,164,236,200,431,Paul Elstak,Rainbow In The Sky,1995
+188,160,254,196,419,Underworld,Born Slippy,1996
+189,159,240,197,109,Eric Clapton,Tears In Heaven,1992
+190,169,257,211,436,Tears For Fears,Everybody Wants To Rule The World,1985
+191,158,243,195,110,The Moody Blues,Nights In White Satin,1968
+192,166,288,216,409,Fleetwood Mac,Little Lies,1987
+193,159,237,192,291,De Jeugd Van Tegenwoordig,Sterrenstof,2010
+194,167,248,206,223,Falco,Jeanny,1986
+195,164,259,205,321,De Dijk,Niemand In De Stad,1989
+196,166,250,204,173,The Amazing Stroopwafels,Oude Maasweg,1982
+197,161,250,199,72,Otis Redding,(Sittin' On) The Dock Of The Bay,1968
+198,121,294,147,304,Racoon,Het Is Al Laat Toch,2020
+199,175,282,223,323,U2,Bad,1984
+200,161,274,198,307,Simple Minds,Don't You (Forget About Me),1985
+201,155,281,202,185,Queen,Killer Queen,1974
+202,166,260,209,131,Eagles,The Last Resort (Albumversie),1976
+203,174,256,215,465,Chris Isaak,Wicked Game,1991
+204,163,258,203,422,Scorpions,Wind Of Change,1991
+205,169,268,213,132,André Hazes,"Bloed, Zweet En Tranen",2002
+206,176,253,214,404,Metallica,Fade To Black,1984
+207,174,262,217,470,Evanescence,My Immortal,2003
+208,176,266,218,267,Foo Fighters,Everlong,1997
+209,182,309,249,370,Acda en De Munnik,Lopen Tot De Zon Komt,1997
+210,168,308,208,447,Oasis,Champagne Supernova (Albumversie),1996
+211,161,295,210,102,Marco Borsato,Dochters,2008
+212,150,349,191,274,Michael Jackson,Man In The Mirror,1988
+213,177,308,245,386,Billy Joel,She's Always A Woman,1978
+214,133,317,164,15,Adele,Someone Like You,2011
+215,178,270,221,472,Billy Joel,Vienna,1977
+216,184,288,235,266,Radiohead,Karma Police,1997
+217,183,290,228,452,The Cult,She Sells Sanctuary,1986
+218,184,280,229,497,Wham!,Last Christmas,1984
+219,146,333,183,350,The Beatles,While My Guitar Gently Weeps,1968
+220,182,277,224,241,John Miles,Music,1976
+221,154,304,252,255,Anouk,Nobody's Wife,1997
+222,175,280,219,140,Billy Joel,Goodnight Saigon,1983
+223,187,284,231,243,Kyteman,Sorry,2009
+224,194,289,240,334,Marillion,Kayleigh (Albumversie),1985
+225,179,295,220,477,Lana Del Rey,Video Games,2011
+226,189,291,234,471,Rowwen Hèze,November,2000
+227,187,302,232,438,Nothing But Thieves,Amsterdam,2017
+228,180,327,226,363,Elvis Presley,In The Ghetto,1969
+229,192,293,239,189,Deep Purple,Smoke On The Water (Albumversie),1973
+230,183,339,230,503,Racoon,Tijd Verliezen,2021
+231,195,294,243,356,Slayer,Angel Of Death,1986
+232,180,304,222,256,Bob Marley & The Wailers,Three Little Birds,1977
+233,209,362,271,398,Fleetwood Mac,Sara (Albumversie),1980
+234,200,314,250,332,De Dijk,Dansen Op De Vulkaan,1987
+235,182,357,225,217,Eagles,Desperado,1973
+236,145,459,181,378,Michael Jackson,Beat It,1983
+237,206,328,258,519,Elvis Presley,My Boy,1975
+238,143,434,180,377,RAYE,Where Is My Husband!,2025
+239,200,307,248,83,Lou Reed,Perfect Day,1972
+240,194,352,241,67,Leonard Cohen,Hallelujah,1984
+241,168,339,207,376,Yves Berendse,Terug In De Tijd,2024
+242,206,311,256,305,Within Temptation,Ice Queen (Albumversie),2001
+243,197,340,246,522,Tame Impala,Let It Happen (Albumversie),2015
+244,199,307,244,418,Rammstein,Engel,1997
+245,202,317,251,182,Led Zeppelin,Whole Lotta Love (Albumversie),1969
+246,209,321,259,546,Frank Sinatra,My Way,1969
+247,210,321,260,142,The Scene,Iedereen Is Van De Wereld,1991
+248,186,315,227,379,Live,Lightning Crashes,1995
+249,206,341,277,268,Bon Jovi,Bed Of Roses (Albumversie),1993
+250,226,340,278,154,Neil Diamond,Sweet Caroline,1969
+251,193,374,237,397,Kate Bush,The Man With The Child In His Eyes,1978
+252,210,341,262,327,A-ha,Take On Me,1985
+253,215,344,266,557,The Stranglers,Golden Brown,1982
+254,221,325,273,498,Krezip,I Would Stay,2000
+255,205,323,255,459,Kansas,Dust In The Wind,1978
+256,197,343,238,311,Barbara Pravi,Voila,2021
+257,139,443,170,354,Bonnie Tyler,Total Eclipse Of The Heart,1983
+258,210,365,261,549,Evanescence,Bring Me To Life,2003
+259,224,325,280,574,Faithless,God Is A DJ,1998
+260,192,400,321,258,Guns N' Roses,Paradise City (Albumversie),1989
+261,215,345,267,414,Editors,Papillon,2009
+262,215,398,263,357,Stef Bos,Is Dit Nou Later,1990
+263,189,399,242,430,ABBA,Lay All Your Love On Me,1980
+264,185,373,310,424,The Police,Every Breath You Take,1983
+265,218,412,269,561,André Hazes,Zeg Maar Niets Meer,1982
+266,223,397,291,586,Bruce Springsteen,My Hometown,1986
+267,198,451,340,118,The Beatles,Yesterday,1965
+268,193,348,236,347,Led Zeppelin,Kashmir,1975
+269,233,328,283,580,Bruce Springsteen,Tougher Than The Rest,1987
+270,219,441,332,300,Bruce Springsteen,Dancing In The Dark,1985
+271,229,340,282,270,Herman Brood & His Wild Romance,Saturday Night,1978
+272,224,356,270,383,Lady Gaga,Always Remember Us This Way,2019
+273,190,370,233,186,Son Mieux,Tonight,2023
+274,234,347,290,434,Don McLean,Vincent,1972
+275,215,328,264,510,The Proclaimers,I'm Gonna Be (500 Miles),1988
+276,204,390,253,391,Nothing But Thieves,Overcome,2023
+277,215,380,265,390,Muse,Psycho (Albumversie),2015
+278,207,349,254,512,Green Day,Boulevard Of Broken Dreams,2004
+279,227,345,288,600,Rowwen Hèze,De Peel In Brand,2005
+280,220,371,275,310,De Dijk,Als Ze Er Niet Is,1994
+281,209,405,257,455,Beth Hart,Leave The Light On,2004
+282,229,354,285,399,Eddie Vedder,Society,2007
+283,233,369,298,219,Racoon,Love You More,2005
+284,241,356,297,290,Ike & Tina Turner,Proud Mary,1971
+285,217,367,272,38,Adele,Rolling In The Deep,2010
+286,241,383,306,548,Supertramp,The Logical Song,1979
+287,235,363,293,429,Abel,Onderweg,2000
+288,240,359,301,538,Bon Jovi,Livin' On A Prayer,1986
+289,220,352,276,277,Pearl Jam,Jeremy,1991
+290,247,368,317,656,Bronski Beat,Smalltown Boy,1984
+291,253,360,314,571,Skik,Op Fietse,1997
+292,238,347,286,178,Normaal,Deurdonderen (Live),1982
+293,252,368,312,385,Peter Fox,Haus Am See,2009
+294,196,481,247,458,Bruce Springsteen,I'm On Fire,1985
+295,248,362,307,491,Boston,More Than A Feeling (Albumversie),1976
+296,247,363,304,249,"Earth, Wind & Fire",September,1979
+297,224,405,284,454,BLØF,Omarm,2003
+298,221,444,279,135,R.E.M.,Everybody Hurts,1993
+299,235,393,287,212,The Weeknd,Blinding Lights,2019
+300,241,381,300,373,Peter Maffay,Du,1971
+301,237,387,292,541,Within Temptation,Mother Earth,2002
+302,187,1253,479,950,DI-RECT,Brother (Albumversie),2026
+303,233,477,303,631,George Michael,Father Figure,1988
+304,250,373,318,617,Jim Croce,Time In A Bottle,1972
+305,248,374,309,246,Frank Boeijen Groep,Zeg Me Dat Het Niet Zo Is,1990
+306,241,354,294,326,Motorhead,Ace Of Spades,1980
+307,262,378,324,411,Soundgarden,Black Hole Sun,1994
+308,245,365,302,86,Bette Midler,The Rose,1980
+309,249,379,308,633,Arctic Monkeys,505,2007
+310,113,429,139,285,Dolly Parton,9 To 5,1981
+311,260,376,313,423,Nightwish,Ghost Love Score (Live@Wacken 2013),2013
+312,236,405,325,499,BLØF,Zo Stil,2012
+313,240,432,295,613,Rammstein,Zeit,2022
+314,262,371,320,530,Metallica,Whiskey In The Jar,1998
+315,269,391,331,346,The Mamas & The Papas,California Dreamin',1966
+316,220,452,268,252,Simon & Garfunkel,The Boxer (Albumversie),1969
+317,241,447,299,553,Toto,Hold The Line,1979
+318,250,410,326,677,Acda en De Munnik,Ren Lenny Ren,2002
+319,273,481,383,579,Dire Straits,Romeo And Juliet,1980
+320,268,408,333,674,Radiohead,Exit Music (For A Film),1997
+321,259,400,319,384,Arctic Monkeys,Do I Wanna Know?,2013
+322,277,400,346,441,Metallica,The Unforgiven (Albumversie),1991
+323,274,404,345,614,Michel Fugain,Une Belle Histoire,1972
+324,249,430,344,88,Adele,Skyfall,2012
+325,272,387,336,632,Nirvana,The Man Who Sold The World (Unplugged),1994
+326,256,475,364,196,Fleetwood Mac,Songbird,1977
+327,260,432,329,495,Meat Loaf,Bat Out Of Hell (Albumversie),1977
+328,280,401,348,227,Freddie Mercury & Montserrat Caballé,Barcelona,1987
+329,268,458,343,516,Phil Collins,Against All Odds (Take A Look At Me Now),1984
+330,286,409,355,402,Peter Gabriel & Kate Bush,Don't Give Up,1986
+331,243,452,305,638,Elvis Presley,Can't Help Falling In Love,1961
+332,264,400,328,488,David Bowie,Starman,1972
+333,222,533,281,415,ABBA,Eagle (Albumversie),1978
+334,277,432,335,184,Kensington,Uncharted,2019
+335,257,445,341,200,The Rolling Stones,(I Can't Get No) Satisfaction,1965
+336,253,498,327,309,ABBA,Gimme Gimme Gimme,1979
+337,276,407,337,527,Iron Maiden,Run To The Hills,1982
+338,286,412,356,560,Queensrÿche,Silent Lucidity,1991
+339,265,455,369,599,Doe Maar,De Bom,1982
+340,261,438,375,535,KISS,I Was Made For Lovin' You,1979
+341,277,441,359,605,George Michael,Jesus To A Child,1996
+342,228,538,289,269,ABBA,The Day Before You Came,1982
+343,289,412,357,257,Gary Moore,Still Got The Blues (Albumversie),1990
+344,239,541,311,608,Michael Jackson,Smooth Criminal,1988
+345,266,489,334,686,Muse,Supermassive Black Hole,2006
+346,292,434,363,413,Sting,Englishman In New York,1988
+347,288,409,350,349,Queens Of The Stone Age,No One Knows,2002
+348,218,546,274,575,George Michael,Cowboys And Angels (Albumversie),1991
+349,283,444,347,341,3 Doors Down,Kryptonite,2000
+350,290,457,371,534,Pink Floyd,The Great Gig In The Sky,1972
+351,299,451,382,720,The Smiths,There Is A Light That Never Goes Out,1986
+352,255,496,322,593,Golden Earring,Going To The Run,1991
+353,286,464,367,446,Nirvana,Lithium,1991
+354,277,431,349,264,Boudewijn de Groot,Testament,1967
+355,251,530,418,432,Creedence Clearwater Revival,Bad Moon Rising,1969
+356,294,420,365,412,George Michael & Elton John,Don't Let The Sun Go Down On Me,1991
+357,292,437,361,180,Ramses Shaffy,"Zing, Vecht, Huil, Bid, Lach, Werk En Bewonder",1971
+358,300,428,370,588,Nena,99 Luftballons,1983
+359,287,446,358,308,Mary J. Blige & U2,One,2006
+360,290,482,362,630,The Alan Parsons Project,Eye In The Sky (Albumversie),1982
+361,269,560,342,457,Muse,Plug In Baby,2001
+362,258,538,323,668,Elvis Presley,Always On My Mind,1972
+363,244,524,316,444,ABBA,Chiquitita,1979
+364,289,445,352,698,Green Day,Basket Case,1994
+365,271,508,339,353,André Hazes,Zij Gelooft In Mij (2004),2004
+366,104,693,129,262,Dolly Parton,I Will Always Love You,1983
+367,297,433,366,284,Elbow,One Day Like This,2008
+368,295,433,368,149,Jeff Buckley,Hallelujah (Albumversie),1994
+369,264,554,338,607,BLØF,Dansen Aan Zee,2000
+370,304,440,374,330,Neil Young,Heart Of Gold,1972
+371,296,428,360,407,Helene Fischer,Atemlos Durch Die Nacht (Albumversie),2013
+372,305,459,378,483,Jefferson Airplane,White Rabbit,1967
+373,301,462,380,627,Foreigner,I Want To Know What Love Is,1984
+374,312,526,435,597,Eagles,One Of These Nights,1975
+375,300,522,392,640,ABBA,Mamma Mia,1975
+376,310,448,384,230,Mark & Clark Band,Worn Down Piano,1977
+377,298,524,372,478,André Hazes,De Vlieger,1977
+378,317,476,391,188,Normaal,Oerend Hard,1977
+379,303,509,393,778,Iron Maiden,The Number Of The Beast,1982
+380,253,608,330,683,Lee Towers,Mijn Feyenoord,1998
+381,301,487,396,529,Bee Gees,Tragedy (Albumversie),1979
+382,323,453,389,464,Volbeat,Sad Man's Tongue,2007
+383,264,617,449,279,Queen,We Will Rock You,1977
+384,234,539,296,620,Olivia Dean,Man I Need,2025
+385,286,492,414,570,Rob de Nijs,Banger Hart,1996
+386,292,512,354,365,Taylor Swift,All Too Well (10 Minute Version),2021
+387,307,492,395,293,Radiohead,Paranoid Android,1997
+388,327,449,394,487,Eminem & Dido,Stan (Albumversie),2000
+389,337,528,411,364,Genesis,Mama (Albumversie),1983
+390,310,460,377,437,Diggy Dex ft. JW Roy,Treur Niet (Ode Aan Het Leven),2015
+391,306,486,379,704,Nothing But Thieves,Sorry,2017
+392,328,466,402,158,Mark Ronson ft. Amy Winehouse,Valerie,2007
+393,311,619,388,773,Radiohead,Fake Plastic Trees,1995
+394,282,538,351,166,Creedence Clearwater Revival,I Put A Spell On You,1972
+395,323,485,401,371,Snow Patrol,Run,2004
+396,312,477,385,153,Bob Dylan,Hurricane (Albumversie),1975
+397,316,537,386,484,America,A Horse With No Name,1972
+398,305,536,381,761,Anita Meyer,Why Tell Me Why,1981
+399,317,477,390,281,The Who,Baba O'Riley (Albumversie),1971
+400,325,498,397,547,Avicii,Levels,2011
+401,268,532,353,712,Michael Jackson,They Don't Care About Us,1996
+402,334,510,419,819,Heart,Alone,1987
+403,338,490,408,280,Charles Aznavour,She,1974
+404,328,523,439,374,The Scene,Blauw,1991
+405,327,522,424,709,Eagles,Take It Easy,1972
+406,332,469,406,756,Pearl Jam,Even Flow,1991
+407,334,499,405,208,Jimi Hendrix,All Along The Watchtower,1968
+408,331,505,404,795,The Beach Boys,Tears In The Morning,1970
+409,347,481,412,766,Ede Staal,Het Het Nog Nooit Zo Donker West,1984
+410,329,531,400,703,Elvis Presley,If I Can Dream,1968
+411,337,512,423,317,Boudewijn de Groot,Verdronken Vlinder,1966
+412,354,497,432,669,The Waterboys,The Whole Of The Moon (Albumversie),1986
+413,310,571,399,594,Metallica,Sad But True,1992
+414,323,503,398,294,Adele,When We Were Young,2015
+415,290,676,485,272,Bruce Springsteen,Born To Run,1975
+416,355,500,422,506,Elton John,I'm Still Standing,1983
+417,306,555,376,596,DI-RECT,Through The Looking Glass,2022
+418,347,511,431,199,Jacques Brel,Ne Me Quitte Pas,1959
+419,295,664,387,769,Michael Jackson,Dirty Diana,1987
+420,286,592,470,60,Adele,Set Fire To The Rain,2011
+421,349,516,434,853,Het Goede Doel,Alles Geprobeerd (Albumversie),1986
+422,347,528,430,826,Donna Summer,I Feel Love,1977
+423,366,584,472,206,U2,Beautiful Day,2000
+424,303,586,373,451,Teddy Swims,Lose Control,2023
+425,361,510,443,811,Andrea Bocelli & Giorgia,Vivo Per Lei,1996
+426,329,581,415,43,Adele,Make You Feel My Love,2008
+427,378,561,461,416,Johnny Cash,Ring Of Fire,1963
+428,362,579,466,900,George Michael,A Different Corner,1986
+429,356,572,425,337,Bill Withers,Ain't No Sunshine,1971
+430,247,550,315,655,Bente,Kan Je Me Zien (Beste Zangers),2025
+431,365,517,442,204,Jackson Browne,The Load Out / Stay (Albumversie),1977
+432,377,520,448,338,Paul Simon,Graceland (Albumversie),1986
+433,339,492,409,474,Ozzy Osbourne,No More Tears (Albumversie),1990
+434,317,597,403,428,Guns N' Roses,Knocking On Heaven's Door,1992
+435,365,515,426,225,Hozier,Take Me To Church,2014
+436,338,624,482,163,Coldplay,Paradise,2011
+437,347,618,428,476,Boudewijn de Groot,Welterusten Mijnheer De President,1966
+438,350,557,444,743,Scorpions,Still Loving You (Albumversie),1987
+439,342,694,433,854,The Cure,Lullaby,1989
+440,335,617,420,821,Bryan Adams,Heaven,1985
+441,380,534,457,542,Peter Gabriel,Solsbury Hill,1977
+442,358,522,440,239,Neil Young,Old Man,1972
+443,375,529,453,641,Alice Cooper,Poison,1989
+444,343,581,417,731,Guns N' Roses,Estranged (Albumversie),1994
+445,373,547,462,746,Don McLean,American Pie (Albumversie),1972
+446,346,738,438,486,U2,Pride (In The Name Of Love),1984
+447,327,664,410,312,BLØF,Liefs Uit Londen,1998
+448,352,556,441,247,The Beach Boys,Good Vibrations,1966
+449,372,571,469,915,Radiohead,Let Down,1997
+450,367,541,452,889,Alice In Chains,Would,1992
+451,355,602,494,742,Rob de Nijs,Het Werd Zomer,1977
+452,415,609,519,830,Kate Bush,Cloudbusting,1985
+453,373,586,467,359,Doe Maar,Sinds 1 Dag Of 2 (32 Jaar),1981
+454,380,729,552,501,The Beatles,Eleanor Rigby,1966
+455,382,543,454,218,Avicii ft. Aloe Blacc,Wake Me Up,2013
+456,378,568,503,563,Paul de Leeuw,'k Heb Je Lief,1997
+457,379,554,451,74,Stromae,Formidable,2013
+458,365,587,450,885,Korn,Freak On A Leash,1998
+459,363,635,473,901,Fleetwood Mac,Rhiannon (Will You Ever Win),1976
+460,400,565,476,408,John Denver,"Take Me Home, Country Roads",1971
+461,362,641,468,665,ABBA,Thank You For The Music,1978
+462,401,576,492,695,Eurythmics,Sweet Dreams (Are Made Of This),1983
+463,358,630,437,662,Racoon,De Echte Vent,2020
+464,391,590,496,708,Toto,Stop Loving You,1988
+465,362,631,447,244,The Doors,The End (Albumversie),1967
+466,361,725,455,898,The Cure,Friday I'm In Love,1992
+467,386,635,506,380,David Bowie,Life On Mars,1973
+468,400,568,481,468,Golden Earrings,Just A Little Bit Of Peace In My Heart,1968
+469,368,665,477,456,Pink Floyd,Money (Albumversie),1973
+470,409,650,544,410,Bob Marley & The Wailers,Redemption Song,1980
+471,404,570,488,648,Ultravox,Vienna,1981
+472,387,659,464,521,Aretha Franklin,Respect,1967
+473,381,578,460,914,Spinvis,Kom Terug,2012
+474,392,576,478,812,John Denver,Annie's Song,1976
+475,406,574,497,963,Pink Floyd,High Hopes,1994
+476,394,596,463,481,Billie Eilish,Bad Guy,2019
+477,394,597,475,181,Ed Sheeran,Perfect,2017
+478,391,569,480,320,10cc,I'm Not In Love (Albumversie),1975
+479,371,678,458,911,Jeff Buckley,"Lover, You Should've Come Over",1994
+480,328,707,407,798,Golden Earring,Hold Me Now,1994
+481,426,780,551,1082,DI-RECT,All In Vain,2014
+482,403,585,474,670,Imagine Dragons,Demons,2014
+483,335,766,427,369,The Rolling Stones,You Can't Always Get What You Want (Albumversie),1969
+484,369,640,446,533,The Pogues & Kirsty Maccoll,Fairytale Of New York,1987
+485,405,583,487,216,Mumford & Sons,Little Lion Man,2010
+486,408,626,511,935,Radiohead,No Surprises,1997
+487,409,624,498,784,Linkin Park,Breaking The Habit,2004
+488,384,709,501,797,U2,I Will Follow (Live),1982
+489,388,682,504,168,The Beatles,A Day In The Life,1967
+490,425,598,520,496,Guns N' Roses,Welcome To The Jungle,1987
+491,389,594,489,940,Tame Impala,The Less I Know The Better,2015
+492,388,626,465,844,Red Hot Chili Peppers,Scar Tissue,1999
+493,419,592,499,96,Cuby & The Blizzards,Window Of My Eyes,1968
+494,385,669,490,621,BLØF,Harder Dan Ik Hebben Kan,1999
+495,404,614,491,907,Nirvana,Where Did You Sleep Last Night (Unplugged),1994
+496,426,627,500,585,Charles Aznavour,La Bohème,1966
+497,409,598,512,841,Liquido,Narcotic,1998
+498,412,625,515,714,New Order,Blue Monday (Albumversie),1983
+499,403,646,514,572,Muse,Starlight,2006
+500,359,689,436,417,Harry Styles,As It Was,2022
+501,425,603,505,466,Janis Joplin,Me And Bobby McGee,1971
+502,388,620,483,959,The War On Drugs,Thinking Of A Place (Albumversie),2017
+503,362,681,471,127,Marco Borsato,Rood,2006
+504,411,653,502,832,Talking Heads,Psycho Killer,1978
+505,416,592,495,790,ZZ Top,La Grange,1973
+506,353,694,416,651,Lola Young,Messy,2024
+507,444,614,528,282,The White Stripes,Seven Nation Army,2003
+508,443,613,533,489,BLØF & Counting Crows,Holiday In Spain,2004
+509,433,605,518,861,Gorillaz,Feel Good Inc.,2005
+510,387,632,484,961,Linkin Park,One More Light,2016
+511,328,852,413,646,Ilse DeLange,So Incredible,2008
+512,414,640,524,518,Al Stewart,Year Of The Cat,1977
+513,402,657,531,711,Bee Gees,Stayin' Alive,1978
+514,446,723,616,739,Simple Minds,Alive And Kicking,1985
+515,400,726,525,467,Queen,We Are The Champions,1977
+516,410,626,521,1039,Massive Attack,Teardrop,1998
+517,424,609,510,888,London Grammar,Strong,2014
+518,432,610,523,539,AC/DC,Back In Black,1980
+519,383,653,456,500,Suzan & Freek,Als Het Avond Is,2018
+520,403,795,517,1035,George Michael,Faith,1987
+521,426,693,529,1053,Chris Rea,Driving Home For Christmas,1986
+522,427,789,636,696,U2,New Year's Day,1983
+523,358,663,542,366,Elton John,Rocket Man,1972
+524,448,635,549,966,Het Goede Doel,België,1982
+525,409,664,508,1021,Duran Duran,Ordinary World,1993
+526,439,652,553,1083,Bruce Springsteen,Trapped (Live),1985
+527,420,709,513,1030,Moby,Porcelain (Albumversie),1999
+528,368,802,607,528,Bruce Springsteen,Born In The U.S.A.,1985
+529,445,650,538,843,Green Day,Wake Me Up When September Ends,2005
+530,403,769,580,705,ABBA,Waterloo,1974
+531,415,743,537,685,André Hazes,Geef Mij Je Angst,1983
+532,374,692,459,913,Céline Dion,It's All Coming Back To Me Now,1996
+533,406,689,530,1055,My Chemical Romance,Welcome To The Black Parade,2006
+534,431,734,606,324,BLØF,Aan De Kust (Live),1998
+535,429,638,539,948,Iron Maiden,Wasted Years,1986
+536,453,646,562,1027,Crowded House,Don't Dream It's Over,1987
+537,426,701,572,951,Acda en De Munnik,De Kapitein Deel II,2000
+538,437,633,540,970,Peter Schilling,Major Tom (Völlig Losgelöst),1983
+539,436,666,550,767,Orchestral Manoeuvres In The Dark,Joan Of Arc (Maid Of Orleans),1982
+540,427,733,535,1061,Florence + The Machine,Dog Days Are Over,2009
+541,438,692,556,551,Editors,Smokers Outside The Hospital Doors,2007
+542,459,635,559,856,Novastar,Wrong,1999
+543,412,723,509,977,Sam Fender,Seventeen Going Under,2021
+544,459,636,548,565,Coolio,Gangsta's Paradise,1995
+545,455,659,575,771,Frankie Goes To Hollywood,The Power Of Love,1984
+546,455,633,554,831,Hero,Toen Ik Je Zag,1997
+547,445,687,545,1072,INXS,Never Tear Us Apart,1988
+548,463,669,536,825,Lewis Capaldi,Someone You Loved,2019
+549,462,640,541,813,The Boxer Rebellion,Diamonds,2013
+550,452,650,565,1075,Franz Ferdinand,Take Me Out,2003
+551,440,676,555,776,Tina Turner,The Best,1989
+552,452,650,561,591,Seal,Kiss From A Rose,1995
+553,451,662,573,822,Men At Work,Down Under,1982
+554,331,791,421,824,Dolly Parton,Here You Come Again,1978
+555,372,865,486,969,Fontaines D.C.,In The Modern World,2024
+556,450,677,574,721,Simply Red,Holding Back The Years,1985
+557,437,692,570,884,Phil Collins,You'll Be In My Heart,1999
+558,426,955,534,1060,Sombr,12 To 12,2025
+559,465,688,566,170,Bob Marley & The Wailers,No Woman No Cry (Live),1975
+560,356,832,445,558,De Dijk,Ik Kan Het Niet Alleen,1989
+561,466,684,584,482,Joy Division,Love Will Tear Us Apart,1980
+562,481,681,581,653,Golden Earring,Long Blond Animal,1980
+563,430,709,547,768,Creedence Clearwater Revival,Who'll Stop The Rain,1970
+564,447,709,568,895,Doe Maar,Smoorverliefd,1981
+565,431,765,543,816,Meat Loaf,I'd Do Anything For Love (But I Won't Do That),1993
+566,471,753,611,724,Bee Gees,How Deep Is Your Love,1977
+567,444,700,564,759,White Lies,Time To Give,2018
+568,453,661,560,994,The War On Drugs,Under The Pressure (Albumversie),2014
+569,450,686,585,1142,Tears For Fears,Woman In Chains (Albumversie),1989
+570,440,804,588,1151,The Cure,Boys Don't Cry,1986
+571,500,689,600,562,Neil Young,Rockin' In The Free World,1989
+572,441,693,569,624,Gerry Rafferty,Baker Street (Albumversie),1978
+573,410,832,507,666,De Dijk,Groot Hart,1985
+574,503,713,610,837,Tina Turner,Private Dancer,1984
+575,445,709,557,1001,Iron Maiden,The Trooper,1983
+576,478,675,593,691,Massive Attack,Unfinished Sympathy,1991
+577,470,683,587,213,Kings Of Leon,Sex On Fire,2008
+578,400,939,666,473,Queen,These Are The Days Of Our Lives,1991
+579,507,697,605,442,Alderliefste & Ramses Shaffy & Liesbeth List,Laat Me/Vivre,2005
+580,481,823,558,589,Jaap Reesema,Grijs,2022
+581,501,704,594,817,Buena Vista Social Club,Chan Chan,1997
+582,474,811,597,876,The Beatles,Something,1969
+583,459,732,576,925,Alanis Morissette,Ironic,1996
+584,454,707,582,235,Boudewijn de Groot,De Vondeling Van Ameland,2004
+585,431,904,563,1107,Noah Kahan,Stick Season,2023
+586,502,714,602,967,The Cats,Lea,1968
+587,433,734,526,732,Neil Diamond,I Am...I Said,1971
+588,459,708,609,998,Green Day,American Idiot,2004
+589,416,815,546,920,ABBA,Happy New Year,1980
+590,431,762,527,395,The Police,Roxanne,1979
+591,509,755,618,801,Talking Heads,Slippery People (Live),1985
+592,470,802,567,782,Froukje,Ik Wil Dansen,2021
+593,424,866,625,283,Queen,Radio Ga Ga,1984
+594,518,731,638,902,Don Henley,The Boys Of Summer,1985
+595,513,705,615,520,Amy MacDonald,This Is The Life,2008
+596,450,752,614,1190,Radiohead,Jigsaw Falling Into Place,2007
+597,438,791,532,1057,Joni Mitchell,Both Sides Now,1968
+598,444,743,590,1041,Black Pumas,Colors,2019
+599,498,735,619,393,Eric Clapton,Layla (Unplugged),1992
+600,393,817,516,681,Billie Eilish,Birds Of A Feather,2024
+601,457,798,583,933,R.E.M.,Nightswimming,1992
+602,512,730,629,1032,Derek & The Dominos,Layla (Albumversie),1971
+603,500,731,632,1214,Valensia,Gaia,1993
+604,492,853,577,556,Krezip & Danny Vera,Make It A Memory,2022
+605,520,712,624,634,Vangelis,Conquest Of Paradise,1995
+606,533,720,637,559,Elvis Costello,She,1999
+607,345,772,429,842,Taylor Swift,The Fate Of Ophelia,2025
+608,462,896,578,1133,Phil Collins & Philip Bailey,Easy Lover,1985
+609,470,905,633,1218,Linkin Park,Faint,2003
+610,495,875,628,250,Queen,I Want To Break Free,1984
+611,506,727,603,57,Gotye ft. Kimbra,Somebody That I Used To Know,2011
+612,411,920,522,1044,Michael Jackson,Human Nature,1983
+613,457,707,623,1052,2Pac,Changes,1998
+614,414,778,493,479,Suzan & Freek,Goud,2021
+615,446,1081,589,1154,Ella Langley,Choosin' Texas,2025
+616,430,1044,595,1168,Olivia Dean,So Easy (To Fall In Love),2025
+617,538,742,642,1091,Blue Öyster Cult,Don't Fear The Reaper (Albumversie),1976
+618,502,763,608,550,Red Hot Chili Peppers,Snow (Hey Oh),2006
+619,476,773,648,615,Jay-Z & Alicia Keys,Empire State Of Mind,2009
+620,449,1086,592,1165,Bente & BLØF,Hoe Hou Ik Dit Vast,2025
+621,515,743,617,134,Mumford & Sons,The Cave,2010
+622,474,903,598,783,Fleetwood Mac,Tusk,1979
+623,542,741,644,492,Eva Cassidy,Fields Of Gold,1996
+624,475,743,579,51,Adele,Hello,2015
+625,526,767,669,1284,Sade,Smooth Operator (Albumversie),1984
+626,455,737,620,752,AC/DC,You Shook Me All Night Long,1980
+627,493,770,662,658,Rowwen Hèze,Limburg (Live),1996
+628,549,750,653,688,Daniël Lohues,Hier Kom Ik Weg,2008
+629,496,808,601,1025,Toto,Rosanna (Albumversie),1982
+630,445,854,591,526,Stromae,L'enfer,2022
+631,475,887,599,727,Fleetwood Mac,Don't Stop,1977
+632,515,977,741,755,The Beatles,Penny Lane,1967
+633,467,770,651,979,Adele,Hometown Glory (Albumversie),2009
+634,532,760,635,461,Mumford & Sons,I Will Wait,2012
+635,554,827,672,445,Prince & The Revolution,When Doves Cry (Albumversie),1984
+636,559,803,697,1197,Madonna,Like A Prayer,1989
+637,513,764,621,335,Guus Meeuwis,Geef Mij Je Angst,2005
+638,540,770,647,511,Avicii,Hey Brother,2013
+639,477,752,650,1225,Natasha Bedingfield,Unwritten,2004
+640,455,914,604,894,Hannah Mae,Waterdicht,2023
+641,559,767,659,735,Train,Drops Of Jupiter (Tell Me),2001
+642,537,768,657,678,"Earth, Wind & Fire",Fantasy (Albumversie),1978
+643,480,786,655,1222,Green Day,Good Riddance (Time Of Your Life),1997
+644,531,826,652,1254,Spandau Ballet,Gold,1983
+645,542,761,668,833,Europe,The Final Countdown,1986
+646,490,944,660,1271,Linkin Park,Somewhere I Belong,2003
+647,494,791,674,1121,Sting,Shape Of My Heart,1993
+648,535,829,626,806,Stevie Wonder,Superstition,1973
+649,509,817,676,1002,Red Hot Chili Peppers,Otherside,1999
+650,531,784,643,701,The Police,Message In A Bottle,1979
+651,563,775,675,508,Herbert Grönemeyer,Halt Mich,1988
+652,461,840,627,722,Ozzy Osbourne,Crazy Train,1980
+653,544,788,656,628,Led Zeppelin,Immigrant Song,1971
+654,488,781,665,1140,Pink Floyd,Us And Them (Albumversie),1973
+655,562,768,671,912,Neet Oét Lottum,Hald Mich 's Vas,2004
+656,489,766,667,869,Tenacious D,Tribute,2003
+657,506,927,696,749,ABBA,Does Your Mother Know?,1979
+658,487,903,613,764,The Rolling Stones,Wild Horses,1971
+659,564,812,693,1132,Ennio Morricone,Once Upon A Time In The West,1976
+660,579,791,689,719,De Poema's,Zij Maakt Het Verschil,2001
+661,371,1873,1314,2419,Rutger van Barneveld,Zwoele Zomernachten,2026
+662,491,822,670,942,Genesis,Firth Of Fifth,1973
+663,577,839,699,513,The Doors,L.A. Woman,1971
+664,439,1046,640,1231,Olivia Rodrigo,Vampire,2023
+665,485,785,661,827,De Staat,Witch Doctor,2014
+666,544,925,692,1065,Dire Straits,Tunnel Of Love (Albumversie),1980
+667,486,809,663,1278,Neil Young,Harvest Moon,1991
+668,576,853,723,923,Frank Boeijen Groep,De Verzoening,1987
+669,537,836,712,1350,Donna Summer,State Of Independence,1982
+670,496,878,677,1297,The Gathering,Strange Machines (Albumversie),1996
+671,477,983,649,130,Goldband,Noodgeval,2021
+672,502,785,684,796,Linkin Park & Jay-Z,Numb/Encore,2004
+673,574,810,688,485,Van Morrison,Brown Eyed Girl,1967
+674,594,805,706,873,Paul de Leeuw & Simone Kleinsma,Zonder Jou,1995
+675,389,1946,1382,2544,Sombr,My Body Isn't Ready,2026
+676,378,-1,1430,2629,Olivia Rodrigo,The Cure,2026
+677,573,813,705,1023,Melissa Etheridge,Like The Way I Do (Live),1993
+678,541,996,758,870,The Beatles,Come Together,1969
+679,545,893,757,660,Bon Jovi,It's My Life,2000
+680,564,913,749,343,Robbie Williams,Feel,2002
+681,524,988,641,728,Fleetwood Mac,Albatross,1969
+682,540,921,679,590,Bruce Springsteen,Badlands,1978
+683,540,829,680,532,The Script,The Man Who Can't Be Moved,2008
+684,484,1173,639,1228,Zoë Livay & Snelle,Ik Zing,2025
+685,576,829,691,433,Joe Cocker,With A Little Help From My Friends,1968
+686,553,837,728,1185,Dire Straits,Your Latest Trick,1985
+687,480,829,654,1261,The Cranberries,Dreams,1993
+688,568,802,678,233,Alice Cooper,Halo Of Flies,1973
+689,521,911,631,514,De Dijk,Mag Het Licht Uit,1987
+690,501,962,681,760,Suzan & Freek & Snelle,De Overkant,2020
+691,535,850,730,1038,Pink Floyd,Hey You,1979
+692,524,943,701,1323,Dire Straits,On Every Street,1991
+693,389,1923,1366,2514,Suzan & Freek,Pijnstiller,2026
+694,518,815,707,1307,The Offspring,Self Esteem,1995
+695,533,1156,664,758,David Bowie,China Girl,1983
+696,575,836,711,667,Live,Overcome,2001
+697,506,831,690,405,Imagine Dragons,Radioactive,2012
+698,589,820,700,706,Gerry & The Pacemakers,You'll Never Walk Alone,1963
+699,553,1063,739,1398,Muse,Hysteria,2003
+700,500,841,682,781,Johnny Cash,Folsom Prison Blues (Live),1968
+701,586,914,781,855,Sting,Russians,1985
+702,602,872,766,878,Talk Talk,Such A Shame,1984
+703,597,832,716,762,Whitney Houston,I Will Always Love You,1992
+704,527,823,718,1125,Charly Lownoise & Mental Theo,Wonderfull Days,1995
+705,571,913,769,987,Simple Minds,Waterfront,1983
+706,450,992,612,718,Benson Boone,Beautiful Things,2024
+707,555,1090,812,1533,The Cure,Just Like Heaven,1987
+708,513,995,645,1240,The Opposites,Slapeloze Nachten,2013
+709,504,871,687,1314,Twenty One Pilots,Stressed Out,2016
+710,510,962,634,1219,Racoon,Hee Joh Jip,2021
+711,552,1042,685,387,Amy Winehouse,Rehab,2006
+712,540,855,737,997,Rammstein,Mutter,2001
+713,396,-1,1405,2591,Jamie Miller,Babydoll,2026
+714,602,898,733,236,Leonard Cohen,Suzanne,1968
+715,487,969,646,673,Billie Eilish,What Was I Made For?,2023
+716,499,1207,658,1267,Sienna Spiro,Die On This Hill,2025
+717,597,853,720,820,Bon Jovi,Always (Albumversie),1994
+718,512,916,698,1191,Black Sabbath,Iron Man (Albumversie),1970
+719,554,894,735,687,Imagine Dragons,Believer,2017
+720,558,893,761,982,Eminem,Without Me,2002
+721,536,842,731,1029,Blur,Song 2,1997
+722,579,985,725,1376,The Beatles,In My Life,1965
+723,626,849,744,1092,Fish,A Gentleman's Excuse Me,1990
+724,608,869,726,1122,John Mayer,Slow Dancing In A Burning Room,2006
+725,609,868,727,577,Eric Clapton,Wonderful Tonight,1977
+726,524,917,715,1355,Dire Straits,Lady Writer,1979
+727,550,886,750,1109,Red Hot Chili Peppers,Can't Stop,2002
+728,643,893,776,1063,Spandau Ballet,Through The Barricades,1986
+729,601,873,713,554,Édith Piaf,"Non, Je Ne Regrette Rien",1961
+730,458,1003,571,1119,Alex Warren,Ordinary,2025
+731,626,852,745,815,De Kast,In Nije Dei,1997
+732,572,894,756,1006,George Michael,Freedom! '90,1990
+733,631,881,753,804,The Cats,One Way Wind,1971
+734,537,1122,887,342,David Bowie,Let's Dance,1983
+735,611,881,721,583,Focus,Hocus Pocus,1971
+736,602,872,722,406,Stromae,Papaoutai,2013
+737,516,929,683,1309,Porcupine Tree,Arriving Somewhere But Not Here,2005
+738,511,1040,622,792,Queen,A Kind Of Magic,1986
+739,644,883,768,568,Herbert Grönemeyer,Der Weg,2002
+740,548,898,747,652,Nightwish,Élan (Albumversie),2015
+741,654,911,784,794,Prince,1999,1982
+742,619,878,740,348,Marvin Gaye,What's Going On,1971
+743,494,990,695,87,Marco Borsato,De Waarheid,1996
+744,627,895,771,626,Mike Oldfield,Tubular Bells (Part 1 Albumversie),1974
+745,628,924,759,587,Aerosmith,I Don't Want To Miss A Thing (Albumversie),1997
+746,532,970,704,576,P!nk,What About Us,2017
+747,428,1113,596,1170,Pommelien Thijs,Atlas,2025
+748,544,952,742,1403,AC/DC,Hells Bells,1980
+749,526,881,717,645,Johnny Cash,I Walk The Line,1957
+750,500,1132,702,394,Marco Schuitmaker,Engelbewaarder,2023
+751,515,1239,703,1335,Bente,Hoogtevrees,2025
+752,580,1005,729,517,Bruce Springsteen,Thunder Road,1975
+753,559,917,762,448,Iron Maiden,Can I Play With Madness,1988
+754,574,934,760,1438,Donna Summer,MacArthur Park,1978
+755,631,947,836,715,Prince,Sign 'O' The Times (Albumversie),1987
+756,512,988,719,260,Marco Borsato,Margherita,1996
+757,439,-1,1611,2951,Bruno Mars,I Just Might,2026
+758,537,928,732,1385,Ludovico Einaudi,Una Mattina,2004
+759,561,1001,708,733,Queen,Crazy Little Thing Called Love,1979
+760,630,899,755,877,John Denver,Leaving On A Jet Plane,1969
+761,432,-1,1649,3015,Harry Styles,Coming Up Roses,2026
+762,568,905,774,642,Foo Fighters,Learn To Fly,1999
+763,581,1190,673,777,The Beatles,The Long And Winding Road,1970
+764,621,948,748,1251,Elton John,Nikita,1985
+765,553,884,754,835,The Black Keys,Little Black Submarines,2011
+766,628,944,780,1401,Dexys Midnight Runners,Come On Eileen (Albumversie),1982
+767,622,923,772,1343,Nick Cave & Kylie Minogue,Where The Wild Roses Grow,1995
+768,557,967,736,443,Mark Ronson ft. Bruno Mars,Uptown Funk,2014
+769,667,900,792,672,4 Non Blondes,What's Up,1993
+770,653,934,770,1161,Nickelback,How You Remind Me,2001
+771,510,1033,846,1037,Elton John,Circle Of Life,1994
+772,630,981,777,1324,Enya,Orinoco Flow (Sail Away),1988
+773,619,1024,842,536,Acda en De Munnik,Niet Of Nooit Geweest,1998
+774,623,1035,746,1415,Alanis Morissette,You Oughta Know,1996
+775,561,1037,811,946,Michael Jackson,Heal The World,1992
+776,542,1246,734,1393,Bankzitters,Boevenpad,2024
+777,582,960,793,1469,Linkin Park,One Step Closer,2000
+778,584,1112,775,453,Meau,Dat Heb Jij Gedaan,2021
+779,526,1033,738,201,Marco Borsato,Ik Leef Niet Meer Voor Jou,1996
+780,589,938,803,1374,The Prodigy,Firestarter,1996
+781,562,1053,787,1269,ABBA,One Of Us,1981
+782,661,1020,816,953,Genesis,Land Of Confusion,1986
+783,576,915,786,1408,Portishead,Glory Box,1994
+784,530,1039,743,191,Marco Borsato,De Bestemming,1998
+785,624,1001,822,1268,Frank Boeijen Groep,Zwart Wit,1984
+786,586,934,799,1277,Rowwen Hèze,De Neus Umhoeg,1995
+787,562,975,767,1450,Pixies,Where Is My Mind,1988
+788,548,1093,686,1313,ABBA,"Knowing Me, Knowing You",1977
+789,589,996,710,975,Acda en De Munnik,Als Het Vuur Gedoofd Is,1997
+790,584,932,797,1436,Marillion,Lavender,1985
+791,577,1080,709,635,Anouk,Michel,2000
+792,675,955,813,420,Santana,Samba Pa Ti,1970
+793,676,933,826,787,Mark Knopfler,What It Is,2000
+794,641,941,829,603,Van Halen,Jump,1984
+795,670,966,791,650,Uriah Heep,Easy Livin',1973
+796,673,929,800,195,10cc,Dreadlock Holiday,1978
+797,594,931,810,1114,Gorillaz,Clint Eastwood,2001
+798,582,923,794,1288,Guns N' Roses,Don't Cry,1991
+799,585,927,798,1448,Tori Amos,Winter,1992
+800,685,934,818,676,Tina Turner & David Bowie,Tonight (Live),1988
+801,579,951,789,1303,Bökkers,Iederene Hef Een Reden,2016
+802,571,962,779,1433,David Guetta & Sia,Titanium,2011
+803,680,979,802,1117,Carly Simon,You're So Vain,1973
+804,574,947,783,772,Lex Uiting,Nao 't Zuuje,2017
+805,629,967,751,991,Status Quo,Whatever You Want,1979
+806,579,954,790,1484,Robert Miles,Children,1996
+807,552,1095,694,1325,Olivia Rodrigo,Drivers License,2021
+808,656,994,834,1016,Boudewijn de Groot,Jimmy,1973
+809,643,1050,879,618,Guus Meeuwis,Dat Komt Door Jou,2009
+810,681,978,837,921,Gilbert O'Sullivan,Nothing Rhymed,1971
+811,590,969,805,1279,Simple Minds,New Gold Dream (81-82-83-84) (Albumversie),1982
+812,616,957,840,834,Guns N' Roses,Patience,1989
+813,599,952,817,1504,Oasis,Live Forever,1994
+814,670,1065,893,421,The Doors,Light My Fire (Albumversie),1967
+815,637,1057,869,1093,Rob de Nijs,Malle Babbe,1975
+816,711,957,845,507,Henk Westbroek,Zelfs Je Naam Is Mooi,1998
+817,536,1060,714,864,DI-RECT,How My Heart Was Won,2023
+818,685,987,851,1184,Enya,Only Time,2000
+819,662,971,831,301,Neil Young,Like A Hurricane (Albumversie),1977
+820,591,990,806,1209,David Bowie,Wild Is The Wind,1976
+821,608,1187,752,1426,The Cranberries,Ode To My Family,1994
+822,612,1021,828,740,Billy Joel,Leningrad,1989
+823,678,975,809,647,Herman van Veen,Liefde Van Later,1969
+824,672,987,844,616,Madness,One Step Beyond,1979
+825,648,969,807,1358,Skunk Anansie,Weak,1995
+826,654,1001,861,1176,De Dijk,Onderuit,1987
+827,683,967,860,531,Andrea Bocelli & Sarah Brightman,Time To Say Goodbye,1997
+828,682,1000,856,629,Aretha Franklin,I Say A Little Prayer,1968
+829,695,983,838,936,Rowwen Hèze,Auto Vliegtuug,1999
+830,524,1342,630,1211,Michael Jackson,Bad,1987
+831,674,1158,804,910,André Hazes,'n Beetje Verliefd,1981
+832,653,1050,820,381,Aretha Franklin,(You Make Me Feel Like A) Natural Woman,1967
+833,626,1001,854,1604,The Smiths,Bigmouth Strikes Again,1986
+834,658,1014,862,427,Bryan Adams,(Everything I Do) I Do It For You,1991
+835,593,984,808,1522,Simple Minds,Someone Somewhere In Summertime,1982
+836,723,1001,867,564,Santana,She's Not There (Albumversie),1977
+837,713,1033,841,671,The Band,The Weight,1968
+838,712,1016,850,1596,Bryan Adams,Run To You,1984
+839,634,1018,864,1422,Muse,Unintended,2009
+840,727,986,865,984,Nits,In The Dutch Mountains,1987
+841,612,1020,835,1559,Linkin Park,What I've Done,2007
+842,633,1010,763,995,Guus Meeuwis,Tranen Gelachen,2007
+843,587,1240,795,1494,Slipknot,Duality,2004
+844,731,984,868,788,Eros Ramazzotti,Musica E (Albumversie),1989
+845,686,1057,827,1245,Elvis Presley,Burning Love,1972
+846,745,1071,900,753,The Alan Parsons Project,The Turn Of A Friendly Card Part 1,1980
+847,745,1013,889,729,Yes,Owner Of A Lonely Heart,1983
+848,683,1046,903,757,Muse,Bliss,2001
+849,684,1018,871,692,Krezip,Sweet Goodbyes,2009
+850,515,-1,1940,3497,DI-RECT,My Friend,2026
+851,711,1048,858,928,Joe Jackson,Be My Number Two,1984
+852,517,1004,586,789,Suzan & Freek,Niemand,2025
+853,672,1140,943,899,Doe Maar,Belle Hélène,1982
+854,694,1019,895,1256,Mike Oldfield & Maggie Reilly,Moonlight Shadow,1983
+855,741,1036,911,1077,The Blue Nile,Tinseltown In The Rain,1984
+856,530,1294,765,1449,DI-RECT,My Blood,2024
+857,641,1127,899,1500,Bruce Springsteen,Jersey Girl (Live),1986
+858,719,1022,884,592,Art Garfunkel,Bright Eyes,1979
+859,698,1013,833,786,Keane,Sovereign Light Cafe,2012
+860,659,999,830,164,John Legend,All Of Me,2013
+861,618,1008,843,1203,AC/DC,Let There Be Rock,1977
+862,657,1045,896,1498,Amy Winehouse,Tears Dry On Their Own,2007
+863,673,1120,785,1476,Earth & Fire,Storm And Thunder,1971
+864,734,1004,891,1483,Toontje Lager,Stiekem Gedanst,1983
+865,596,1280,975,924,ABBA,Voulez-Vous,1979
+866,645,1025,880,1383,Within Temptation,Stand My Ground,2004
+867,573,1176,782,1047,Teddy Swims,The Door,2023
+868,734,1006,901,848,K's Choice,Not An Addict,1996
+869,767,1099,927,1686,Tears For Fears,Shout,1985
+870,584,1389,825,1561,Chappell Roan,Pink Pony Club,2023
+871,748,1072,923,748,Genesis,Follow You Follow Me,1978
+872,622,1042,848,1104,Elton John,Goodbye Yellow Brick Road,1973
+873,736,1026,875,602,Cat Stevens,Father And Son,1971
+874,626,1050,853,567,Maroon 5,Memories,2019
+875,697,1035,866,1456,No Doubt,Don't Speak,1996
+876,651,1155,815,1328,ABBA,Fernando,1975
+877,706,1037,873,426,One Direction,Story Of My Life,2013
+878,680,1216,931,1174,ABBA,Take A Chance On Me,1977
+879,644,1096,852,1600,Alanis Morissette,Uninvited,1999
+880,768,1054,917,355,Cockney Rebel,Sebastian (Albumversie),1973
+881,737,1365,1016,1895,The Cure,Pictures Of You,1989
+882,760,1058,918,1012,Talking Heads,Once In A Lifetime,1981
+883,623,1058,849,1593,Heart,Barracuda,1977
+884,648,1123,883,493,Eddie Vedder,Guaranteed,2007
+885,705,1362,839,937,David Bowie,Sound And Vision,1977
+886,726,1029,922,770,De Poema's,Mijn Houten Hart,1999
+887,716,1152,938,892,Supertramp,Dreamer,1974
+888,642,1010,876,537,Prince & The Revolution,Sometimes It Snows In April,1986
+889,704,1167,949,947,Golden Earring,She Flies On Strange Wings (Albumversie),1971
+890,755,1036,897,702,Louis Armstrong,What A Wonderful World,1968
+891,641,1068,874,1556,Smashing Pumpkins,Disarm,1993
+892,584,1194,796,1149,Miley Cyrus,Flowers,2023
+893,665,1146,907,1662,K3,Oya Lélé,2003
+894,739,1041,882,775,"Crosby, Stills, Nash & Young",Our House,1970
+895,712,1048,919,1242,Gloria Gaynor,I Will Survive,1979
+896,673,1078,863,1329,BLØF,Hou Vol Hou Vast,2011
+897,638,1037,870,396,Chef'Special,In Your Arms,2014
+898,646,1049,881,1550,Within Temptation,Faster,2011
+899,706,1052,877,1492,Rufus Wainwright,Going To A Town,2007
+900,664,1116,905,1359,Guns N' Roses,Civil War,1990
+901,752,1030,894,345,Cat Stevens,Morning Has Broken,1972
+902,694,1099,832,726,Ike & Tina Turner,River Deep Mountain High,1966
+903,711,1314,878,738,U2,All I Want Is You (Albumversie),1988
+904,657,1249,824,1232,Queen,You're My Best Friend,1976
+905,625,1308,724,598,The Beatles,Norwegian Wood (This Bird Has Flown),1965
+906,697,1076,950,1413,The Prodigy,Smack My Bitch Up,1997
+907,669,1048,912,1076,Beastie Boys,Sabotage,1994
+908,764,1048,908,1066,Righteous Brothers,Unchained Melody,1965
+909,667,1039,909,1680,DJ Paul Elstak,Luv U More,1995
+910,745,1067,944,1152,Ten Sharp,You,1991
+911,749,1041,914,659,Van Halen,Runnin' With The Devil,1978
+912,633,1153,773,838,Adele,Easy On Me,2021
+913,741,1103,982,1069,UB40,Red Red Wine,1983
+914,670,1484,1098,566,The Beatles,Strawberry Fields Forever,1967
+915,661,1052,902,1545,The War On Drugs,Red Eyes (Albumversie),2013
+916,659,1196,898,1101,Bruce Springsteen,Jungleland,1975
+917,663,1160,904,905,Foo Fighters,My Hero (Live),2006
+918,651,1164,888,1124,Billie Eilish,Happier Than Ever (Albumversie),2021
+919,793,1061,942,584,Venice,The Family Tree,1999
+920,811,1103,973,1633,Killing Joke,Love Like Blood,1985
+921,667,1059,910,1703,Smashing Pumpkins,1979,1996
+922,684,1078,933,1062,Arctic Monkeys,I Bet You Look Good On The Dancefloor,2005
+923,745,1086,928,1580,Backstreet Boys,I Want It That Way,1999
+924,779,1070,930,292,Van Morrison,Have I Told You Lately,1989
+925,679,1142,936,1608,U2,Running To Stand Still,1987
+926,809,1128,977,865,Joe Jackson,Is She Really Going Out With Him? (Live),1988
+927,798,1086,952,625,The Temptations,Papa Was A Rolling Stone (Albumversie),1972
+928,689,1082,939,1583,Queens Of The Stone Age,Go With The Flow,2003
+929,783,1130,946,1157,Joe Jackson,Real Men,1982
+930,794,1153,960,1558,Talk Talk,It's My Life,1984
+931,694,1095,947,1502,Depeche Mode,Personal Jesus,1990
+932,742,1094,885,682,John Mayer,Gravity,2006
+933,670,1104,913,1111,Stromae,Alors On Danse,2010
+934,785,1101,965,1003,Fischer-Z,So Long,1980
+935,790,1082,970,1411,Fools Garden,Lemon Tree,1996
+936,778,1086,929,190,Passenger,Let Her Go,2012
+937,783,1148,983,595,Lynyrd Skynyrd,Sweet Home Alabama,1974
+938,801,1102,956,747,Status Quo,Roll Over Lay Down (Live),1975
+939,697,1093,951,1294,Metallica,The Unforgiven II (Albumversie),1997
+940,700,1217,954,1780,Gorillaz,On Melancholy Hill,2010
+941,786,1105,984,737,Guus Meeuwis & Vagant,Het Is Een Nacht (Levensecht),1995
+942,654,1200,892,805,Silk Sonic (Bruno Mars & Anderson .Paak),Leave The Door Open,2021
+943,697,1278,814,1334,Supertramp,Give A Little Bit,1977
+944,689,1065,940,974,The Kinks,Lola (Live),1980
+945,725,1119,989,1363,Nirvana,Heart-Shaped Box,1993
+946,675,1075,921,1235,Iggy Pop,The Passenger,1976
+947,578,1384,823,1555,Son Mieux,Have A Little Faith,2024
+948,727,1308,859,1613,Duran Duran,Save A Prayer,1982
+949,696,1296,857,689,Michael Jackson,Ben,1972
+950,703,1089,959,1787,Gigi D'agostino,L'amour Toujours,2001
+951,777,1102,957,679,Daniël Lohues,Prachtig Mooie Dag,2011
+952,787,1270,920,1022,Eagles,New Kid In Town,1977
+953,774,1246,1043,744,Simon & Garfunkel,Mrs. Robinson,1968
+954,686,1105,935,857,Chef'Special,Amigo,2016
+955,820,1145,978,1128,Paul Simon,You Can Call Me Al,1986
+956,812,1101,966,1230,Jeff Wayne & Justin Hayward,The Eve Of The War (Albumversie),1978
+957,695,1116,948,985,Foo Fighters,Walk,2011
+958,713,1106,972,1515,Limp Bizkit,Behind Blue Eyes,2004
+959,709,1101,967,1742,Stone Temple Pilots,Plush,1993
+960,749,1107,953,887,P!nk,Try,2012
+961,701,1321,855,988,P!nk ft. Nate Ruess,Just Give Me A Reason,2012
+962,804,1196,999,875,The Beach Boys,Sloop John B,1966
+963,602,1225,821,1175,Acda en De Munnik,Morgen Wordt Fantastisch,2023
+964,659,1404,924,296,Bankzitters,Je Blik Richting Mij,2022
+965,679,1176,926,1511,Oôs Joôs,Bloemkôle,2015
+966,705,1173,961,1791,The Smiths,How Soon Is Now?,1984
+967,575,1450,778,1468,Dolly Parton,You Are,1984
+968,813,1223,1058,1167,Live,I Alone,1995
+969,703,1141,958,1489,Lady Gaga,Born This Way,2011
+970,792,1109,941,302,Armin van Buuren ft. Trevor Guthrie,This Is What It Feels Like,2013
+971,820,1187,1044,996,Kane,Rain Down On Me,2002
+972,764,1137,995,636,John Mayer,Daughters,2005
+973,779,1164,1009,1857,Michel Sardou,Les Lacs Du Connemara,1982
+974,831,1127,987,1224,Survivor,Eye Of The Tiger,1982
+975,693,1145,945,1764,MGMT,Kids,2007
+976,621,1429,819,1544,Tame Impala,Dracula,2025
+977,723,1143,986,779,Sia,Chandelier,2013
+978,684,1324,1109,313,Anouk,Lost,2005
+979,836,1137,1006,1367,Mariah Carey,All I Want For Christmas Is You,1994
+980,815,1220,1037,1936,Alphaville,Big In Japan,1984
+981,679,1513,764,606,The Beatles,The Fool On The Hill,1967
+982,722,1173,985,1519,Coldplay,Christmas Lights,2010
+983,811,1218,1054,1437,Genesis,Jesus He Knows Me,1992
+984,707,1209,890,1675,Stevie Nicks,Edge Of Seventeen,1982
+985,812,1197,979,460,Anouk,Birds,2013
+986,705,1163,962,909,Imagine Dragons,Thunder,2017
+987,743,1450,872,1599,Michael Jackson,Don't Stop 'Til You Get Enough (Albumversie),1979
+988,849,1218,1045,1540,Talk Talk,Life's What You Make It,1985
+989,706,1159,963,1257,Daft Punk,One More Time,2000
+990,678,1289,925,1735,S10,De Diepte,2022
+991,788,1216,969,1806,America,Ventura Highway,1972
+992,727,1229,991,1851,Billy Idol,Eyes Without A Face,1984
+993,787,1178,1002,1296,Lady Gaga,Bad Romance,2009
+994,729,1193,981,1578,Madness,Night Boat To Cairo,1980
+995,734,1155,1001,1495,Paul Simon,Diamonds On The Soles Of Her Shoes (Albumversie),1986
+996,656,1384,801,449,Adele,Chasing Pavements,2008
+997,872,1159,1036,1434,Spice Girls,Wannabe,1996
+998,727,1190,992,1853,Alice In Chains,Rooster (Albumversie),1992
+999,773,1279,932,1252,Elton John,Candle In The Wind 1997,1997
+1000,848,1185,1012,1700,Whitney Houston,I Wanna Dance With Somebody (Who Loves Me) (Albumversie),1987
+1001,729,1228,994,1740,Herman Brood,My Way,2001
+1002,712,1271,971,1691,Khruangbin & Leon Bridges,Texas Sun,2019
+1003,700,1181,955,336,Duncan Laurence,Arcade,2019
+1004,716,1140,976,1817,Billy Joel,Scenes From An Italian Restaurant,1977
+1005,806,1330,1082,525,De Dijk,Bloedend Hart,1982
+1006,849,1336,1021,1333,Prince,Let's Go Crazy,1984
+1007,817,1169,1015,1169,Clouseau,Daar Gaat Ze,1990
+1008,800,1202,1035,1282,Dusty Springfield,Son Of A Preacher Man,1968
+1009,707,1223,964,1797,Pink Floyd,Breathe (In The Air),1973
+1010,858,1265,1034,1064,Eagles,Lyin' Eyes,1975
+1011,748,1274,1020,1768,One Direction,Night Changes,2014
+1012,642,1528,847,1590,Sombr,Undressed,2025
+1013,749,1227,990,1847,Skunk Anansie,Hedonism (Just Because You Feel Good),1997
+1014,706,1250,934,1749,Kanye West & Chris Martin,Homecoming,2009
+1015,738,1185,1007,1707,Supertramp,Crime Of The Century,1974
+1016,830,1206,1051,400,The Black Eyed Peas,I Gotta Feeling,2009
+1017,838,1204,1055,859,Beyoncé,Halo,2009
+1018,753,1220,1027,1920,Scorpions,Send Me An Angel,1991
+1019,690,1321,968,176,Marco Borsato,Afscheid Nemen Bestaat Niet,2003
+1020,841,1371,937,836,BLØF,Blauwe Ruis,2002
+1021,758,1181,1033,1520,De Jeugd Van Tegenwoordig,Watskeburt?!,2005
+1022,831,1168,1014,938,Bob Dylan,Knockin' On Heaven's Door,1973
+1023,822,1451,1030,1516,The Cure,Close To Me,1985
+1024,806,1412,1025,989,Pink Floyd,One Of These Days,1971
+1025,730,1186,996,1070,Elton John,Tiny Dancer,1971
+1026,854,1205,1050,1095,Shocking Blue,Venus,1969
+1027,784,1252,916,1404,Bon Jovi,You Give Love A Bad Name,1986
+1028,756,1250,1031,1330,Leonard Cohen,You Want It Darker,2016
+1029,865,1223,1061,1138,The Fray,How To Save A Life,2007
+1030,827,1226,1010,929,Bee Gees,Massachusetts,1967
+1031,772,1353,1059,1977,Paolo Nutini,Candy,2009
+1032,865,1255,1032,469,Johnny Cash,A Boy Named Sue (Live),1969
+1033,845,1188,1008,552,Bob Dylan,Blowin' In The Wind,1963
+1034,892,1192,1060,809,Air,All I Need,1998
+1035,842,1272,1005,866,Bob Marley & The Wailers,Could You Be Loved,1980
+1036,851,1231,1038,361,Bob Dylan,Like A Rolling Stone (Albumversie),1965
+1037,803,1263,1095,1015,Eminem,The Real Slim Shady,2000
+1038,725,1339,988,1784,Froukje,Een Teken,2021
+1039,865,1194,1028,524,Bastille,Pompeii,2013
+1040,796,1246,1052,872,Queen,Hammer To Fall (Albumversie),1984
+1041,896,1211,1065,573,Damien Rice,9 Crimes,2006
+1042,885,1277,1068,699,The Killers,Human,2008
+1043,732,1244,998,1088,Red Hot Chili Peppers,Dark Necessities,2016
+1044,685,1468,1120,1026,ABBA,I Have A Dream,1979
+1045,895,1219,1064,1348,The Black Eyed Peas,Where Is The Love,2003
+1046,797,1265,1087,1984,Editors,Munich,2005
+1047,842,1306,1113,1564,Muse,Time Is Running Out,2003
+1048,634,1523,788,828,Queen,I Want It All,1989
+1049,877,1249,1078,754,BAP,Kristallnaach,1983
+1050,787,1245,1073,823,Rowwen Hèze,Vlinder,2003
+1051,889,1203,1057,880,Rod Stewart,Sailing,1975
+1052,707,1442,1162,1195,Supertramp,Take The Long Way Home (Albumversie),1979
+1053,752,1576,1018,1899,Djo,End Of Beginning,2022
+1054,736,1460,997,1863,Mazzy Star,Fade Into You,1993
+1055,912,1237,1088,1207,Cyndi Lauper,True Colors,1986
+1056,809,1539,1213,1418,Michael Jackson,The Way You Make Me Feel,1987
+1057,752,1262,1026,314,Kensington,Streets,2014
+1058,746,1218,1017,297,Ed Sheeran,I See Fire,2014
+1059,786,1242,1072,1842,Tracy Chapman,Baby Can I Hold You,1988
+1060,779,1275,1062,1748,Doe Maar,Nederwiet (Albumversie),1983
+1061,879,1635,1206,425,Queen,Another One Bites The Dust,1980
+1062,885,1305,1067,1969,Toto,Mushanga,1988
+1063,741,1375,980,1825,Lynyrd Skynyrd,Simple Man,1973
+1064,769,1223,1049,908,Typhoon,Zandloper,2014
+1065,796,1277,1086,1264,Robbie Williams,Let Me Entertain You,1998
+1066,816,1503,993,903,The Beatles,Sgt. Pepper's Lonely Hearts Club Band,1967
+1067,866,1230,1102,1094,Andrea Bocelli,Con Te Partiro,1996
+1068,848,1298,1075,846,ZZ Top,Sharp Dressed Man (Albumversie),1985
+1069,841,1418,1039,1939,The Cure,Lovesong,1989
+1070,790,1312,1077,1373,Coldplay,Everglow (Albumversie),2015
+1071,906,1220,1076,1734,Soft Cell,Tainted Love,1981
+1072,921,1250,1099,893,Barbra Streisand,Woman In Love,1980
+1073,904,1221,1074,723,Chi Coltrane,Go Like Elijah,1973
+1074,751,1262,1024,295,Davina Michelle,Duurt Te Lang,2018
+1075,800,1240,1091,1051,Whitesnake,Here I Go Again,1987
+1076,785,1353,1071,1979,Kate Bush,Army Dreamers,1980
+1077,884,1403,1106,1332,The Rolling Stones,She's A Rainbow,1967
+1078,785,1394,1070,879,Billie Eilish,Everything I Wanted,2019
+1079,672,1627,886,1668,ROSALÍA ft. Björk & Yves Tumor,Berghain,2025
+1080,840,1456,1144,1571,Dire Straits,Why Worry (Albumversie),1985
+1081,931,1265,1111,941,Crowded House,Four Seasons In One Day,1992
+1082,837,1274,1101,1560,Little River Band,It's A Long Way There (Albumversie),1975
+1083,848,1302,1053,1236,Kansas,Carry On Wayward Son (Albumversie),1976
+1084,890,1498,1115,886,The Beatles,Get Back,1969
+1085,804,1256,1096,1898,Yann Tiersen,"Comptine D'un Autre Ete, L'Apres Midi (Amelie)",2001
+1086,893,1272,1066,339,Jimi Hendrix,Hey Joe,1967
+1087,867,1446,1019,1901,George Michael,One More Try,1988
+1088,868,1280,1100,785,Neil Diamond,Beautiful Noise,1976
+1089,846,1299,1134,1601,The The,Uncertain Smile (Albumversie),1984
+1090,767,1405,1122,315,Racoon,Don't Give Up The Fight,2011
+1091,824,1297,1123,1477,Bee Gees,More Than A Woman,1977
+1092,868,1418,1046,1085,Elvis Presley,Jailhouse Rock,1957
+1093,887,1312,1127,1526,Heart,Crazy On You,1976
+1094,792,1318,1080,1910,R.E.M.,Find The River,1992
+1095,937,1277,1132,1377,John Farnham,You're The Voice,1987
+1096,851,1385,1116,1718,Supertramp,Goodbye Stranger (Albumversie),1979
+1097,772,1593,1268,1155,BLØF,Wat Zou Je Doen?,1998
+1098,883,1457,1048,1761,BLØF,Later Als Ik Groter Ben,2012
+1099,768,1283,1047,1951,Rush,The Spirit Of Radio (Albumversie),1980
+1100,884,1473,1118,2091,Madonna,Live To Tell,1986
+1101,912,1318,1175,1656,Roxette,Listen To Your Heart  (Albumversie),1989
+1102,961,1314,1160,1405,Midnight Oil,Beds Are Burning,1988
+1103,934,1282,1128,780,Chris de Burgh,The Lady In Red,1986
+1104,813,1258,1108,1838,Claw Boys Claw,Rosie,1992
+1105,864,1410,1041,992,Creedence Clearwater Revival,I Heard It Through The Grapevine,1973
+1106,876,1295,1126,1182,Carole King,You've Got A Friend,1971
+1107,799,1279,1089,2040,The Temper Trap,Sweet Disposition,2010
+1108,899,1353,1083,1389,Rowwen Hèze,Bestel Mar,1992
+1109,886,1629,1251,1010,Bruce Springsteen,Glory Days,1985
+1110,967,1336,1180,1611,Snowy White,Bird Of Paradise,1984
+1111,894,1402,1165,1650,Talking Heads,Road To Nowhere,1985
+1112,755,1496,1029,1353,Sophie Straat,"Vrijheid, Gelijkheid, Zusterschap",2023
+1113,813,1416,1023,1143,Harry Styles,Golden,2020
+1114,825,1269,1125,1414,2Pac ft. Dr. Dre,California Love,1996
+1115,924,1307,1150,1444,Veldhuis & Kemper,Ik Wou Dat Ik Jou Was,2003
+1116,799,1273,1090,1612,Etta James,At Last,1960
+1117,804,1399,1063,1988,Pulp,Common People,1995
+1118,829,1337,1130,1193,David Bowie,The Man Who Sold The World,1970
+1119,835,1448,1138,2130,Sef,De Leven,2011
+1120,798,1646,1079,2025,Eefje de Visser,Bitterzoet,2020
+1121,764,1384,1042,1129,Coldplay,Adventure Of A Lifetime,2015
+1122,810,1334,1105,1453,Diggy Dex,De Zon Op,2018
+1123,810,1293,1104,1427,Temple Of The Dog,Hunger Strike,1991
+1124,878,1437,1197,1308,Doe Maar,Is Dit Alles,1982
+1125,837,1332,1141,1298,Arctic Monkeys,When The Sun Goes Down,2006
+1126,940,1306,1135,814,Cream,White Room (Albumversie),1969
+1127,814,1341,1110,2065,The War On Drugs,Pain,2017
+1128,804,1320,1097,2057,Paul Kalkbrenner,Sky And Sand,2008
+1129,917,1334,1107,917,Iron Butterfly,In A Gadda Da Vida (Albumversie),1970
+1130,744,1520,1022,1087,Chappell Roan,"Good Luck, Babe!",2024
+1131,857,1391,1168,1645,Muse,Undisclosed Desires,2009
+1132,822,1328,1121,1273,Madness,Our House,1982
+1133,953,1314,1152,637,Paul McCartney & Wings,Band On The Run,1974
+1134,857,1439,1169,1760,Pearl Jam,Better Man,1994
+1135,721,1324,1011,983,Suzan & Freek,Blauwe Dag,2019
+1136,990,1441,1112,1056,3 Doors Down,Here Without You,2004
+1137,885,1347,1170,1815,George Michael,Killer/Papa Was A Rollin' Stone (Live),1993
+1138,902,1470,1211,1227,De Dijk,Als Het Golft,2000
+1139,875,1456,1193,1745,Acda en De Munnik,De Stad Amsterdam,1997
+1140,802,1376,1093,2048,Wildstylez ft. Niels Geusebroek,Year Of Summer,2012
+1141,856,1351,1167,1670,Frank Sinatra,That's Life,1966
+1142,795,1478,1084,850,Måneskin,The Loneliest,2022
+1143,844,1349,1151,1666,Leonard Cohen,Dance Me To The End Of Love,1984
+1144,831,1401,1133,2047,Tiësto,Adagio For Strings,2005
+1145,959,1334,1154,1255,Herman Brood & His Wild Romance,Never Be Clever,1979
+1146,956,1312,1155,693,Ram Jam,Black Betty (Albumversie),1978
+1147,869,1327,1164,2171,Laura Pausini,La Solitudine,1993
+1148,986,1367,1176,1488,The Cats,Marian,1969
+1149,848,1406,1157,1379,Acda en De Munnik,Mooi Liedje,1997
+1150,750,1491,906,1299,The Rolling Stones,Waiting On A Friend,1981
+1151,983,1334,1187,1217,Zucchero,Il Volo,1996
+1152,740,1696,1013,16,Dermot Kennedy,Better Days,2021
+1153,859,1503,1004,1136,Supertramp,Breakfast In America,1979
+1154,931,1355,1172,1004,Nazareth,Love Hurts,1976
+1155,943,1502,1269,540,Amy Winehouse,You Know I'm No Good,2007
+1156,948,1357,1203,1654,Herman van Veen,Hilversum 3,1984
+1157,975,1346,1177,368,Gé Reinders,Blaosmuziek,1999
+1158,990,1476,1258,1557,Depeche Mode,Just Can't Get Enough (Live),1985
+1159,868,1385,1184,2202,Nirvana,In Bloom,1991
+1160,928,1404,1226,1786,George Michael,Praying For Time,1990
+1161,865,1404,1179,1881,Live,The Dolphin's Cry,1999
+1162,834,1438,1103,2066,Placebo,Pure Morning,1998
+1163,922,1427,1192,1137,Boudewijn de Groot,Het Land Van Maas En Waal,1967
+1164,794,1523,1114,248,Marco Borsato,Zij,2002
+1165,919,1520,1166,1150,Michael Jackson,Black Or White,1991
+1166,827,1375,1094,1643,Nina Simone,Feeling Good,1965
+1167,829,1371,1131,578,First Aid Kit,My Silver Lining,2014
+1168,821,1414,1119,1567,Niall Horan,This Town,2016
+1169,841,1381,1147,439,Rag'n'Bone Man,Human,2016
+1170,994,1396,1200,581,Santana,Black Magic Woman,1970
+1171,953,1596,1217,972,Fleetwood Mac,Oh Well (Albumversie),1969
+1172,868,1344,1183,1202,Manic Street Preachers,If You Tolerate This Your Children Will Be Next,1998
+1173,830,1540,1124,2105,Limp Bizkit,Nookie,1999
+1174,914,1474,1207,1503,Meat Loaf,You Took The Words Right Out Of My Mouth (Hot Summer Night)  (Albumversie),1979
+1175,989,1431,1194,1105,Clannad & Bono,In A Lifetime,1986
+1176,972,1367,1210,2039,Mecano,Hijo De La Luna,1990
+1177,872,1376,1189,2213,Whitney Houston,I Have Nothing,1993
+1178,821,1458,1159,2169,André Hazes,Ik Meen 't,1985
+1179,865,1795,1243,2289,RAYE,Oscar Winning Tears,2023
+1180,792,1405,974,896,Anouk,Girl,2004
+1181,822,1420,1145,1007,Adele,Million Years Ago,2016
+1182,836,1565,1140,1459,Dean Lewis,How Do I Say Goodbye,2022
+1183,962,1604,1310,504,David Bowie,Rebel Rebel,1974
+1184,898,1371,1204,1671,Drs. P,Dodenrit,1974
+1185,870,1374,1186,2206,Darude,Sandstorm,2000
+1186,887,1370,1209,1772,Moby,Why Does My Heart Feel So Bad,1999
+1187,888,1443,1202,2233,Pet Shop Boys,West End Girls,1986
+1188,823,1602,1158,303,Bankzitters,Stapelgek,2021
+1189,833,1465,1136,2125,Kenny Rogers,The Gambler,1978
+1190,872,1455,1153,2154,George Michael,You Have Been Loved,1997
+1191,730,1562,1000,286,Joost,Europapa (Albumversie),2024
+1192,1002,1396,1233,918,Iggy Pop,Lust For Life,1977
+1193,912,1603,1069,1326,Golden Earring,Back Home,1970
+1194,978,1394,1228,1126,Status Quo,Down Down,1975
+1195,920,1460,1040,1809,Earth & Fire,Memories,1972
+1196,796,1530,1085,810,Taylor Swift,Cardigan,2020
+1197,986,1374,1220,1501,Roxy Music,Avalon,1982
+1198,976,1400,1242,1280,Nena & Kim Wilde,"Anyplace, Anywhere, Anytime",2003
+1199,1015,1451,1277,717,ZZ Top,Gimme All Your Lovin',1984
+1200,1005,1395,1239,949,Mark Knopfler & James Taylor,Sailing To Philadelphia (Albumversie),2000
+1201,866,1405,1181,1810,Beth Hart & Joe Bonamassa,I'll Take Care Of You (Albumversie),2011
+1202,897,1408,1223,2255,The Killers,Somebody Told Me,2004
+1203,842,1391,1003,1067,David Bowie,Changes,1971
+1204,978,1410,1231,611,Nina Simone,Ain't Got No I Got Life (Original),1968
+1205,1016,1543,1149,1729,Stevie Wonder,Sir Duke,1977
+1206,902,1519,1230,1991,Rammstein,Amerika,2004
+1207,920,1469,1254,1510,Muse,Resistance (Albumversie),2009
+1208,1004,1471,1208,555,Lou Reed,Walk On The Wild Side,1973
+1209,1028,1518,1274,1974,Tears For Fears,Sowing The Seeds Of Love,1989
+1210,903,1435,1232,2185,Green Day,Holiday,2005
+1211,957,1617,1199,1417,The Rolling Stones,Miss You,1978
+1212,898,1398,1225,2261,Jamiroquai,Virtual Insanity,1996
+1213,1026,1446,1224,1103,Keane,Bedshaped,2004
+1214,948,1419,1182,228,Maaike Ouboter,Dat Ik Je Mis,2013
+1215,992,1480,1190,502,Kings Of Leon,Use Somebody,2008
+1216,864,1557,1178,2196,Outfield,Your Love,1986
+1217,887,1682,1218,1683,Dire Straits,So Far Away (Albumversie),1985
+1218,905,1434,1234,1732,Arctic Monkeys,Fluorescent Adolescent,2007
+1219,1022,1430,1259,1521,John Denver & Placido Domingo,Perhaps Love,1981
+1220,944,1436,1248,904,Elbow,Lippy Kids (Albumversie),2011
+1221,969,1494,1246,1860,Doe Maar,Pa,1983
+1222,946,1654,1390,808,R.E.M.,Man On The Moon,1992
+1223,1008,1532,1229,367,Leonard Cohen,So Long Marianne,1968
+1224,923,1541,1139,1171,Céline Dion,My Heart Will Go On,1998
+1225,877,1434,1196,2072,Blink-182,All The Small Things,2000
+1226,871,1517,1188,1892,Rammstein,Radio,2019
+1227,900,1487,1227,1865,Rob de Nijs,Niet Voor Het Laatst,2017
+1228,922,1448,1257,2315,Spinvis,Bagagedrager,2002
+1229,982,1505,1250,955,Bee Gees,Words,1968
+1230,955,1447,1205,849,Blondie,Denis,1978
+1231,1018,1464,1215,700,The Moody Blues,Question (Albumversie),1970
+1232,971,1694,1219,1291,The Rolling Stones,Jumpin' Jack Flash,1968
+1233,925,1514,1092,2045,Earth & Fire,Weekend,1979
+1234,1063,1627,1281,623,Coldplay,Trouble,2000
+1235,989,1506,1264,1292,Band Aid,Do They Know It's Christmas,1984
+1236,840,1594,1146,1514,Froukje,Als Ik God Was,2023
+1237,922,1586,1265,2328,Empire Of The Sun,We Are The People,2008
+1238,794,1453,915,1719,Lee Towers,You'll Never Walk Alone,1976
+1239,1060,1443,1280,1310,Paul Weller,You Do Something To Me,1995
+1240,885,1597,1081,2030,Olivia Rodrigo,Good 4 U,2021
+1241,892,1462,1216,2249,Gorki,Mia,1992
+1242,1046,1503,1331,2067,Simply Red,Stars,1991
+1243,996,1514,1266,1884,Bee Gees,Night Fever,1978
+1244,958,1447,1275,1375,Barbra Streisand & Barry Gibb,Guilty,1980
+1245,976,1600,1156,1848,Duran Duran,The Reflex,1984
+1246,1036,1566,1333,1336,Lady Gaga,Poker Face,2009
+1247,939,1630,1262,1431,Meat Loaf,Two Out Of Three Ain't Bad (Albumversie),1977
+1248,873,1825,1438,1054,De Dijk,Binnen Zonder Kloppen,1985
+1249,942,1481,1284,1008,Eddie Vedder,Hard Sun,2007
+1250,1050,1537,1240,1460,UB40,Kingston Town,1990
+1251,830,1631,1323,1529,André Hazes,Ik Leef Mijn Eigen Leven,1994
+1252,913,1511,1245,1563,Muse,Madness,2012
+1253,916,1600,1212,2244,Kings Of Leon,Pyro,2010
+1254,975,1448,1261,2186,Alannah Myles,Black Velvet (Albumversie),1990
+1255,1045,1655,1391,1097,Eagles,Tequila Sunrise,1973
+1256,890,1458,1214,316,André Hazes Jr.,Leef,2016
+1257,1056,1712,1396,1241,Elvis Presley,I Just Can't Help Believin',1971
+1258,944,1502,1287,2369,Frank Boeijen Groep,Hier Komt De Storm,1988
+1259,1051,1482,1301,1551,Doobie Brothers,Listen To The Music,1972
+1260,1085,1481,1312,1270,Split Enz,Message To My Girl,1984
+1261,880,1790,1235,382,"Marco Borsato, Armin van Buuren & Davina Michelle",Hoe Het Danst,2019
+1262,1007,1707,1378,1034,Red Hot Chili Peppers,Dani California,2006
+1263,997,1739,1357,1723,ABBA,S.O.S.,1975
+1264,906,1528,1236,2110,Wham!,Club Tropicana,1983
+1265,920,1494,1255,1747,Eminem & Rihanna,Love The Way You Lie,2010
+1266,919,1637,1137,1566,Harry Styles,Kiwi,2017
+1267,896,1727,1222,372,Maan x Goldband,Stiekem,2022
+1268,986,1521,1344,1074,The Bangles,Eternal Flame,1989
+1269,1029,1612,1330,1798,Phil Collins,I Wish It Would Rain Down,1990
+1270,950,1506,1296,2131,Bush,Glycerine,1994
+1271,995,1524,1347,2395,Pet Shop Boys,It's A Sin,1987
+1272,1039,1576,1286,944,Madonna,Frozen,1998
+1273,1101,1621,1338,1144,Prince & The Revolution,Raspberry Beret,1985
+1274,947,1586,1270,2335,Golden Earring,I Can't Sleep Without You (Naked),1992
+1275,1082,1490,1294,1811,Het Goede Doel,Vriendschap,1983
+1276,1044,1466,1272,932,Bob Dylan,The Times They Are A-Changin',1964
+1277,965,1499,1303,1844,Patti Smith Group,Because The Night,1978
+1278,1034,1711,1306,791,Fleetwood Mac,Need Your Love So Bad,1968
+1279,881,1520,1201,1640,Bruno Mars,Locked Out Of Heaven,2012
+1280,1038,1874,1417,2611,Daft Punk ft. Julian Casablancas,Instant Crush,2013
+1281,926,1472,1263,1876,Bee Gees,To Love Somebody,1967
+1282,1088,1493,1298,675,"Crosby, Stills, Nash & Young",Teach Your Children,1970
+1283,849,1795,1163,1020,Roxy Dekker,Sugardaddy,2024
+1284,1044,1526,1283,993,The Clash,London Calling,1979
+1285,964,1556,1315,1360,Spinvis,Voor Ik Vergeet,2002
+1286,1018,1531,1339,1188,Madness,Baggy Trousers,1980
+1287,964,1618,1191,1572,Bruno Mars,When I Was Your Man,2013
+1288,973,1644,1327,1891,Dr. Dre ft. Snoop Dogg,Still D.R.E.,2001
+1289,971,1924,1173,1696,Fleetwood Mac,Big Love,1987
+1290,1077,1475,1302,1751,REO Speedwagon,Keep On Loving You,1981
+1291,945,1631,1288,2373,Creed,With Arms Wide Open,2000
+1292,966,1534,1317,2423,The Prodigy,No Good (Start The Dance),1994
+1293,959,1601,1308,1131,Taylor Swift,Shake It Off (Taylor's Version),2014
+1294,1080,1474,1304,890,Kraftwerk,Autobahn,1975
+1295,1035,1567,1364,1921,BLØF,Zaterdag,1999
+1296,947,1583,1291,2378,Genesis,Home By The Sea,1983
+1297,1024,1726,1413,774,BLØF,Mooie Dag,2002
+1298,1035,1771,1449,919,David Bowie,Ziggy Stardust,1972
+1299,907,1654,1237,1737,S10,Adem Je In,2021
+1300,1010,1609,1399,1766,Wham!,Wake Me Up Before You Go-Go,1984
+1301,1047,1896,1429,2626,Zara Larsson,Lush Life,2015
+1302,837,1654,1142,1816,Teddy Swims,Bad Dreams,2024
+1303,936,1494,1276,1954,Xavier Rudd,Follow The Sun,2015
+1304,1029,1624,1371,1192,Simon & Garfunkel,El Condor Pasa (If I Could),1970
+1305,961,1591,1311,1975,White Lies,Farewell To The Fairground,2009
+1306,938,1481,1279,1523,Macklemore & Ryan Lewis ft. Ray Dalton,Can't Hold Us,2012
+1307,1034,1656,1282,2358,Backstreet Boys,Everybody (Backstreet's Back),1997
+1308,1052,1538,1293,999,Jethro Tull,Locomotive Breath (Albumversie),1972
+1309,994,1566,1249,1312,George Harrison,My Sweet Lord,1970
+1310,1115,1535,1328,622,Elvis Costello,I Want You,1986
+1311,963,1798,1316,2422,Enya,Caribbean Blue,1991
+1312,921,1619,1256,1258,The Weeknd,Save Your Tears,2020
+1313,1058,1751,1380,1108,R.E.M.,The One I Love,1987
+1314,1085,1519,1313,897,Jimi Hendrix,Little Wing,1967
+1315,1008,1554,1374,1972,Cock Robin,The Promise You Made,1986
+1316,989,1520,1348,2093,Matthias Reim,Verdammt Ich Lieb' Dich,1990
+1317,1012,1557,1309,2082,Is Ook Schitterend,Voltooid Verleden Tijd,1997
+1318,972,1491,1325,1589,Sam Cooke,A Change Is Gonna Come,1964
+1319,882,1825,1241,818,Bankzitters,Cupido,2023
+1320,961,1655,1195,1679,Metallica,The Unforgiven III,2008
+1321,972,1488,1326,916,Tavares,Heaven Must Be Missing An Angel,1976
+1322,947,1690,1292,609,Maan,Ze Huilt Maar Ze Lacht,2019
+1323,955,1688,1056,1009,The Beatles,Michelle,1966
+1324,966,1738,1260,2320,Charles Aznavour,Hier Encore,1964
+1325,968,1510,1320,2106,Kim Wilde,Cambodia,1981
+1326,997,1644,1318,2427,The Prodigy,Breathe,1996
+1327,929,1492,1267,1058,Jimi Hendrix,Voodoo Child (Slight Return),1968
+1328,919,1688,1253,2305,S10 & BLØF,Laat Me Los,2022
+1329,951,1623,1297,2333,The Smiths,Heaven Knows I'm Miserable Now,1984
+1330,994,1520,1356,954,Rick Astley,Never Gonna Give You Up,1987
+1331,895,1695,1221,883,Taylor Swift,Love Story (Taylor's Version),2021
+1332,979,1639,1335,2389,Empire Of The Sun,Walking On A Dream,2008
+1333,913,1690,1148,2142,Michael Jackson,Wanna Be Startin' Somethin',1983
+1334,1127,1571,1346,1400,The Cats,Scarlet Ribbons,1969
+1335,997,1532,1359,1286,Ben E. King,Stand By Me,1987
+1336,980,1574,1336,1681,Foo Fighters,Times Like These,2003
+1337,890,1748,1463,1388,ABBA,Super Trouper,1980
+1338,975,1679,1329,2077,Golden Earring,The Devil Made Me Do It,1982
+1339,1026,1600,1289,1897,Dido,White Flag,2003
+1340,1007,1648,1373,1970,Rob de Nijs,Alles Wat Ademt,1985
+1341,978,1503,1334,1924,Gladys Knight & The Pips,Midnight Train To Georgia,1973
+1342,1043,1731,1422,1365,DI-RECT,Times Are Changing,2009
+1343,1043,1724,1466,2021,Toto,Pamela (Albumversie),1988
+1344,980,1542,1337,2390,Talk Talk,Living In Another World,1986
+1345,967,1573,1319,1305,Lenny Kravitz,Let Love Rule,1989
+1346,996,1595,1358,2198,Faithless,We Come 1,2001
+1347,989,1600,1349,1684,Mike & The Mechanics,The Living Years,1989
+1348,1039,1602,1278,171,Triggerfinger,I Follow Rivers,2012
+1349,977,1508,1332,1289,Carpenters,Top Of The World,1973
+1350,984,1542,1342,2467,Delerium ft. Sarah McLachlan,Silence (Tiësto Mix),2000
+1351,999,1633,1363,1591,André Hazes,'n Vriend,1980
+1352,1015,1555,1384,1173,André Hazes & Paul de Leeuw,Droomland,1993
+1353,994,1559,1355,1528,Red Hot Chili Peppers,Road Trippin',1999
+1354,1075,1749,1273,2339,Madonna,La Isla Bonita,1987
+1355,957,1620,1305,2401,Wheatus,Teenage Dirtbag,2001
+1356,932,1824,1271,463,Taylor Swift,Anti-Hero,2022
+1357,869,1726,1185,2205,Chris Stapleton & Dua Lipa,Think I'm In Love with You (Live),2024
+1358,971,1550,1324,1626,Justin Timberlake,Mirrors,2013
+1359,953,1576,1300,392,Ed Sheeran,Castle On The Hill,2017
+1360,1061,1897,1448,867,Queen,'39,1975
+1361,990,1607,1350,1782,Beth Hart,L.A. Song (Albumversie),1999
+1362,1006,1547,1372,964,Counting Crows,Mr. Jones,1994
+1363,1159,1600,1402,868,Barbra Streisand,Memory,1982
+1364,1085,1730,1285,1908,Tina Turner,What's Love Got To Do With It,1984
+1365,997,1536,1360,1220,Les Poppys,Non Non Rien n'a Changé,1971
+1366,986,1551,1345,1714,The Black Keys,Lonely Boy,2011
+1367,1155,1565,1379,710,"Crosby, Stills, Nash & Young",Almost Cut My Hair,1970
+1368,987,1827,1143,926,The Rolling Stones,Brown Sugar,1971
+1369,958,1759,1307,2407,Mark Knopfler,Going Home: Theme Of The Local Hero,1983
+1370,898,1619,1129,1547,Marco Borsato,Dromen Zijn Bedrog,1994
+1371,1062,1610,1375,1439,Keane,Everybody's Changing,2004
+1372,874,1762,1198,2229,Beyoncé,Texas Hold 'Em,2024
+1373,1135,1544,1354,1316,Jeff Wayne & Justin Hayward,Forever Autumn,1978
+1374,1123,-1,1640,1147,David Bowie,Absolute Beginners,1986
+1375,1079,-1,1557,2861,Bonnie Tyler,Holding Out For A Hero,1984
+1376,1090,1588,1367,1925,Neil Diamond,September Morn,1979
+1377,1021,1757,1392,2565,Sia,Unstoppable,2016
+1378,1054,1722,1247,2264,Bruno Mars,Just The Way You Are,2010
+1379,1017,1580,1387,2485,The Offspring,Pretty Fly (For A White Guy),1999
+1380,1033,1595,1409,800,Michael Andrews ft. Gary Jules,Mad World,2003
+1381,987,1860,1341,2466,Daryl Hall & John Oates,Out Of Touch,1984
+1382,1003,1703,1368,161,Kensington,War,2014
+1383,1027,1571,1400,765,Chicago,If You Leave Me Now,1976
+1384,1054,1882,1238,2129,Michael Jackson,Off The Wall,1979
+1385,1070,1982,1461,2679,Papa Roach,Last Resort,2000
+1386,858,1748,1117,2090,Taylor Swift,Opalite,2025
+1387,1113,1628,1343,2061,Bee Gees,Nights On Broadway,1975
+1388,1032,1580,1407,793,Barry White,"You're The First, The Last, My Everything",1974
+1389,1072,-1,1464,2689,Zach Bryan,Something In The Orange,2022
+1390,1146,1616,1369,1153,Frank Sinatra,Fly Me To The Moon,1964
+1391,1005,1607,1370,1162,John Mayer,In The Blood,2017
+1392,1116,1964,1523,2794,Michael Jackson,You Rock My World,2001
+1393,1037,1731,1365,2487,Sade,No Ordinary Love,1992
+1394,1060,1661,1426,2457,André Hazes,Het Laatste Rondje,1984
+1395,1146,1715,1495,2410,Madonna,Vogue,1990
+1396,1018,1717,1388,2060,Nick Cave & The Bad Seeds,Red Right Hand,1994
+1397,992,1733,1353,1893,Billie Eilish,When The Party's Over,2018
+1398,1120,1735,1484,1080,The Police,Every Little Thing She Does Is Magic,1981
+1399,1038,1584,1415,1458,Robert Long,Flink Zijn,1977
+1400,1033,1615,1408,1048,Christina Aguilera,Hurt,2006
+1401,991,1638,1351,75,Dotan,Home,2014
+1402,859,1669,1171,1713,Suzan & Freek,Dromen In Kleur,2021
+1403,1206,1812,1608,751,Aretha Franklin,Think (Blues Brothers Version),1980
+1404,1145,1983,1573,450,Racoon,Liverpool Rain,2012
+1405,1115,1796,1383,1341,Chris Rea,Josephine,1985
+1406,1154,1636,1403,543,Ilse DeLange,I Still Cry,2000
+1407,1038,1618,1416,1148,Manic Street Preachers,Motorcycle Emptiness,1992
+1408,1019,1795,1397,1976,Michael Jackson,Stranger In Moscow,1996
+1409,1051,1611,1433,1866,Brian May,Too Much Love Will Kill You,1992
+1410,1057,1730,1441,1767,Kate Bush,Babooshka,1980
+1411,1165,1864,1509,649,David Bowie,Ashes To Ashes,1980
+1412,1054,1618,1437,2085,Mr. Mister,Broken Wings,1986
+1413,1108,-1,1525,2796,Talking Heads,This Must Be The Place (Naive Melody),1983
+1414,1037,1965,1412,2602,Taylor Swift,Champagne Problems,2020
+1415,939,1985,1544,1499,Bruce Springsteen,The Rising,2002
+1416,1037,1602,1414,1451,Janis Ian,At Seventeen,1975
+1417,1091,1777,1290,663,Bruno Mars,Grenade,2010
+1418,1013,1755,1161,1878,Queen,Friends Will Be Friends,1986
+1419,1027,1639,1401,1607,Led Zeppelin,Since I've Been Loving You,1970
+1420,1016,1663,1386,1945,Pearl Jam,Daughter,1993
+1421,996,1779,1174,1208,Ilse DeLange,I'm Not So Tough,1998
+1422,1071,1644,1460,619,Lisa Lois,Hallelujah,2009
+1423,999,-1,1631,1281,Bruce Springsteen,Waitin' On A Sunny Day,2003
+1424,1129,1792,1539,1534,Keane,Bend And Break,2005
+1425,1030,1659,1404,1746,Iggy Pop & Kate Pierson,Candy,1990
+1426,1100,1990,1389,1127,David Bowie,Golden Years (Albumversie),1976
+1427,1225,1764,1478,730,The Doors,People Are Strange,1967
+1428,1052,1607,1434,1932,Marianne Rosenberg,Ich Bin Wie Du,1976
+1429,1066,1671,1453,2592,Spider Murphy Gang,Skandal Im Sperrbezirk,1982
+1430,1034,1612,1410,2344,Fugees,Killing Me Softly,1996
+1431,1083,1691,1477,1704,Pat Benatar,Love Is A Battlefield,1984
+1432,1053,1658,1436,1574,Lucifer,House For Sale,1975
+1433,1247,1675,1486,1532,Seal,Crazy,1991
+1434,1022,1646,1394,763,Armin van Buuren ft. Kensington,Heading Up High,2015
+1435,1169,-1,1635,2994,Dire Straits,Down To The Waterline (Albumversie),1978
+1436,1155,1910,1479,1435,Fleetwood Mac,You Make Lovin' Fun,1978
+1437,1089,1780,1377,1399,Stevie Wonder,I Wish,1977
+1438,1049,1819,1431,2632,Jeff Buckley,Grace,1994
+1439,1063,1668,1450,2011,Led Zeppelin,Dazed And Confused,1969
+1440,983,1847,1340,1883,Taylor Swift,August,2020
+1441,969,1968,1598,799,Creedence Clearwater Revival,Suzie Q (Part 1),1968
+1442,1107,1766,1362,1929,Roxette,It Must Have Been Love,1990
+1443,998,1679,1361,2059,The Doors,Roadhouse Blues,1970
+1444,1080,1671,1473,2238,Blondie,Heart Of Glass,1979
+1445,1089,1667,1485,980,David Bowie & Pat Metheny Group,This Is Not America,1985
+1446,1232,1763,1529,1722,Peter Gabriel,Sledgehammer (Albumversie),1986
+1447,1040,1821,1418,2088,Kendrick Lamar,King Kunta,2015
+1448,1022,1667,1393,1609,Céline Dion & Barbra Streisand,Tell Him,1997
+1449,1081,1701,1474,2463,Queens Of The Stone Age,Make It Wit Chu,2008
+1450,1060,1838,1445,2652,Twenty One Pilots,Ride,2016
+1451,1070,1637,1459,1773,Eros Ramazzotti & Tina Turner,Cose Della Vita,1998
+1452,1176,1750,1420,1223,Simon & Garfunkel,Scarborough Fair,1966
+1453,1090,1669,1487,1952,Level 42,Lessons In Love,1986
+1454,991,-1,1632,1163,Queen,Breakthru,1989
+1455,1184,1695,1492,2103,Doobie Brothers,What A Fool Believes,1978
+1456,1093,1740,1490,1135,Leonard Cohen,Take This Waltz,1988
+1457,1038,1808,1252,1351,Creedence Clearwater Revival,Proud Mary,1969
+1458,1047,1769,1428,1005,David Bowie,Lazarus,2016
+1459,1066,1804,1454,2005,Amy Winehouse,Love Is A Losing Game,2007
+1460,1052,1677,1435,2013,Kaleo,Way Down We Go,2016
+1461,1164,-1,1589,2912,Glen Hansard & Marketa Irglova,Falling Slowly,2008
+1462,1271,1720,1516,1956,Paul de Leeuw,Vlieg Met Me Mee (Live),1992
+1463,1097,1692,1496,1733,Owl City,Fireflies,2009
+1464,1110,1768,1299,1465,Bon Jovi,Wanted Dead Or Alive,1987
+1465,1025,1860,1398,1693,Froukje,Niets Tussen,2021
+1466,1061,1683,1447,1575,Faith No More,Epic,1990
+1467,1034,1741,1440,1803,Adele,All I Ask,2015
+1468,1191,1728,1446,1156,Eva Cassidy,Songbird,1997
+1469,1072,1813,1462,1043,Coldplay,Hymn For The Weekend,2015
+1470,1059,1749,1444,2651,Smashing Pumpkins,Bullet With Butterfly Wings,1995
+1471,1189,-1,1656,3025,Electric Light Orchestra,Last Train To London,1979
+1472,1107,1697,1510,2377,The Communards & Sarah Jane Morris,Don't Leave Me This Way,1986
+1473,1250,1702,1494,1531,John Denver,Calypso,1975
+1474,1089,-1,1593,358,Racoon,No Mercy,2011
+1475,1248,-1,1754,3195,The Opposites,Licht Uit,2010
+1476,1253,1705,1497,741,Alice Cooper,How You Gonna See Me Now,1979
+1477,1086,1680,1481,2258,George Michael & Mary J. Blige,As,1999
+1478,1069,1976,1423,1619,R.E.M.,Shiny Happy People,1991
+1479,1104,1733,1505,1658,Green Day,21 Guns,2009
+1480,1102,1732,1503,1397,Nirvana,About A Girl (Unplugged),1993
+1481,1252,1741,1499,1102,Joe Cocker,Unchain My Heart,1987
+1482,1099,1703,1498,1017,Dave Brubeck Quartet,Take Five,1962
+1483,1069,1903,1458,1512,Lewis Capaldi,Before You Go,2019
+1484,1035,1709,1411,150,Ed Sheeran,Thinking Out Loud,2014
+1485,1151,1733,1534,1716,Bill Withers,Lovely Day,1978
+1486,1202,1832,1352,1871,Jean Michel Jarre,Oxygène Pt. 4,1977
+1487,1105,1700,1507,1801,Manu Chao,Me Gustas Tu,2001
+1488,1025,1790,1442,226,Ed Sheeran,Shape Of You,2017
+1489,1191,1919,1629,1106,Phil Collins,Can't Stop Loving You,2002
+1490,1325,1870,1653,829,Joe Cocker,You Are So Beautiful,1974
+1491,969,1739,1322,26,Normaal,De Boer Dat Is De Keerl,1982
+1492,1180,-1,1719,1447,The Rolling Stones,Start Me Up,1981
+1493,1119,1712,1526,1046,John Hiatt,Have A Little Faith In Me,1989
+1494,1158,1784,1579,2638,Black,Wonderful Life,1987
+1495,1221,-1,1772,3234,Coldplay,Sparks,2000
+1496,1068,1715,1457,1914,Kodaline,All I Want,2012
+1497,1076,1742,1467,2693,Clouseau,Domino,1990
+1498,1118,1798,1524,1736,Michael Kiwanuka,Love And Hate (Albumversie),2016
+1499,1135,1734,1548,1850,Alderliefste & Paul de Leeuw,Une Belle Histoire / Een Mooi Verhaal,2006
+1500,1077,1719,1469,2357,Elbow,Magnificent (She Says),2016
+1501,1079,1737,1471,725,Imagine Dragons,Whatever It Takes,2017
+1502,1127,1872,1547,1311,R.E.M.,Drive,1992
+1503,1101,1696,1502,1687,Sniff 'n The Tears,Driver's Seat,1980
+1504,1268,1722,1514,1428,Paul Simon,50 Ways To Leave Your Lover,1976
+1505,1077,1800,1424,1986,Stevie Wonder,As (Albumversie),1976
+1506,1101,1703,1501,1644,Tiësto,Traffic,2003
+1507,1104,1745,1506,2304,Guus Meeuwis,'t Dondert En 't Bliksemt,1998
+1508,1181,1748,1425,1320,The Police,So Lonely,1979
+1509,969,1817,1321,2430,DI-RECT,90s Kid,2022
+1510,1138,1807,1552,2708,The Verve,The Drugs Don't Work,1997
+1511,929,1959,1295,2387,Olivia Dean,Nice To Each Other,2025
+1512,1074,1762,1465,1585,Lauren Daigle,You Say,2019
+1513,1141,-1,1565,2874,Sia,Snowman,2018
+1514,938,1911,1244,2291,Sabrina Carpenter,Manchild,2025
+1515,1145,1757,1561,1827,Bruce Hornsby & The Range,The Way It Is,1986
+1516,1031,1961,1406,2117,Olivia Dean,Dive,2023
+1517,1260,1751,1508,1018,Herman van Veen,Suzanne,1969
+1518,1103,1714,1504,860,Chuck Berry,Johnny B. Goode,1958
+1519,1186,1865,1528,1196,De Dijk,Nergens Goed Voor,1989
+1520,1147,1764,1475,403,Ed Sheeran,The A Team,2011
+1521,1282,1929,1713,2044,Whitney Houston,One Moment In Time,1988
+1522,1162,1845,1470,1543,Stevie Wonder,Isn't She Lovely (Albumversie),1976
+1523,1181,1815,1610,930,Paolo Conte,Max,1988
+1524,1082,1905,1476,2609,The Smiths,This Charming Man,1983
+1525,1156,1782,1576,1019,The Blues Brothers,Everybody Needs Somebody To Love,1989
+1526,1126,1735,1535,2126,2Pac,Dear Mama,1998
+1527,1133,1753,1545,2303,Tina Turner,We Don't Need Another Hero (Thunderdome),1985
+1528,1320,1800,1580,906,Herman van Veen,Anne,1986
+1529,1130,1770,1541,462,Katie Melua,Nine Million Bicycles,2005
+1530,1235,1923,1569,1636,Creedence Clearwater Revival,Born On The Bayou,1972
+1531,1152,1765,1571,1708,Robert Plant,Big Log,1983
+1532,1137,1964,1550,863,Coldplay,Magic,2014
+1533,1091,1757,1488,362,Daft Punk ft. Pharrell Williams,Get Lucky,2013
+1534,1207,1788,1543,2641,Orchestral Manoeuvres In The Dark,Enola Gay,1980
+1535,1128,-1,1854,1394,The Rolling Stones,Ruby Tuesday,1967
+1536,1343,1811,1607,2490,Cyndi Lauper,Time After Time,1984
+1537,1120,1918,1527,2748,Volbeat ft. Sarah Blackwood,Lonesome Rider,2013
+1538,1205,1868,1588,2614,Dire Straits,Calling Elvis,1991
+1539,1274,1775,1522,509,Jimi Hendrix,The Wind Cries Mary,1967
+1540,1143,1936,1558,2833,Rowwen Hèze,'T Roeie Klied,1995
+1541,1139,1768,1553,1259,Melanie,Beautiful People,1969
+1542,1216,1822,1602,1856,Fleetwood Mac,Seven Wonders,1987
+1543,1126,1729,1536,1616,Ralph McTell,Streets Of London,1972
+1544,1092,1871,1489,2730,Tears For Fears,Head Over Heels,1985
+1545,1127,1886,1491,1800,Clannad,Theme From 'Harry's Game',1983
+1546,1227,1829,1480,1759,Bee Gees,I Started A Joke,1969
+1547,1189,-1,1617,2961,Hermes House Band,I Will Survive,1994
+1548,1321,1832,1581,1031,Joe Cocker,N'Oubliez Jamais,1997
+1549,1087,1926,1482,931,Måneskin,Zitti E Buoni,2021
+1550,1312,-1,1648,1011,The Beatles,I Am The Walrus,1967
+1551,1267,1964,1530,2572,Bee Gees,You Win Again,1987
+1552,1310,-1,1664,2476,André Hazes,Het Is Koud Zonder Jou,1980
+1553,1148,1765,1566,1013,Thin Lizzy,Whisky In The Jar,1973
+1554,1123,1929,1531,2486,Kanye West & Jay-Z,..In Paris,2011
+1555,1131,1758,1542,1445,Tom Petty,Free Fallin',1989
+1556,1150,1788,1568,2297,Nena,Nur Geträumt,1983
+1557,1187,1912,1637,1049,Anouk,One Word,2005
+1558,1115,1806,1520,2041,Twarres,Wêr Bisto,2000
+1559,1330,1812,1592,1774,Crowded House,Weather With You,1991
+1560,1101,-1,1549,440,Bankzitters,Is Dat Nou Echt?,2022
+1561,1123,1837,1532,1321,One Direction,Best Song Ever,2013
+1562,1154,1865,1574,569,B.B. King,The Thrill Is Gone,1969
+1563,1296,-1,1851,3360,Oasis,Stop Crying Your Heart Out,2002
+1564,1238,-1,1690,3085,Robyn,Dancing On My Own,2010
+1565,1149,1910,1567,2343,Billy Joel,We Didn't Start The Fire,1989
+1566,1149,1906,1519,2788,Whitesnake,Is This Love,1987
+1567,1305,-1,1702,1554,The Alan Parsons Project,Don't Answer Me,1984
+1568,1154,1854,1578,1651,Queen,Spread Your Wings,1978
+1569,1350,1832,1616,1300,Yes,Roundabout (Albumversie),1972
+1570,1233,-1,1672,3053,Lenny Kravitz,It Ain't Over Till It's Over,1991
+1571,1349,1853,1615,1078,Yes,Close To The Edge (Albumversie),1972
+1572,1140,1927,1554,2627,Florence + The Machine,You've Got The Love,2009
+1573,1195,-1,1630,2162,K3,Heyah Mama,2000
+1574,1113,1841,1518,1830,George Michael & Aretha Franklin,I Knew You Were Waiting (For Me),1987
+1575,1162,1786,1584,1473,Roberta Flack,The First Time Ever I Saw Your Face,1972
+1576,1058,1971,1443,2177,Nothing But Thieves,Welcome To The DCC,2023
+1577,1182,1833,1612,2396,Metallica,Memory Remains,1997
+1578,1162,1866,1585,2677,Tracy Chapman,Talkin' Bout A Revolution,1988
+1579,1190,1836,1623,475,Nick & Simon,Pak Maar Mijn Hand,2007
+1580,1137,1793,1551,1537,The Hollies,The Air That I Breathe,1974
+1581,1375,1939,1697,1200,Charles Aznavour,Yesterday When I Was Young,1970
+1582,1109,1821,1512,288,The Common Linnets,Calm After The Storm,2014
+1583,1173,1804,1599,664,Tom Waits,Tom Traubert's Blues (Waltzing Mathilda),1976
+1584,1204,1997,1515,2778,Smashing Pumpkins,"Tonight, Tonight",1995
+1585,1240,1932,1421,515,Ilse DeLange,Miracle,2009
+1586,1129,1887,1540,2622,Twenty One Pilots,Heathens,2016
+1587,1127,1773,1537,1896,Janis Joplin,Cry Baby,1971
+1588,1322,1927,1597,1318,Guus Meeuwis,De Weg,2005
+1589,1046,1897,1427,1688,The Pogues,Dirty Old Town,1985
+1590,1333,1827,1591,643,Cuby & The Blizzards,Somebody Will Know Someday,1967
+1591,1338,1858,1642,1096,Paul McCartney & Wings,Mull Of Kintyre,1977
+1592,1110,1831,1513,58,Pharrell Williams,Happy,2013
+1593,1205,1929,1643,2581,Editors,An End Has A Start,2007
+1594,1279,-1,1742,661,Snow Patrol,Just Say Yes,2009
+1595,1079,-1,1472,2703,Hiigo,Tankstation,2023
+1596,1150,1857,1572,1992,Queen,Save Me,1980
+1597,1143,1942,1559,2857,Cher,Believe,1998
+1598,1315,-1,1651,2270,Bruce Springsteen,Secret Garden,1995
+1599,1312,-1,1770,3226,AC/DC,T.N.T.,1976
+1600,1307,-1,1722,2026,Phil Collins,You Can't Hurry Love,1982
+1601,1052,-1,1452,612,U2,Ordinary Love,2013
+1602,1192,1815,1626,1345,The Trammps,Disco Inferno,1977
+1603,1162,-1,1456,2670,Michael Jackson,Liberian Girl,1989
+1604,1146,-1,1563,2808,Drukwerk,Schijn 'n Lichtje Op Mij,1982
+1605,1189,1926,1621,2053,The Weather Girls,It's Raining Men,1983
+1606,1077,1963,1468,1690,Racoon,Geef Je Hart Niet Zomaar Weg,2021
+1607,1178,1930,1606,2531,Tom Odell,Grow Old With Me,2013
+1608,1160,1864,1582,2884,Peter Gabriel,In Your Eyes (Albumversie),1986
+1609,1145,-1,1562,2598,Meat Loaf,Heaven Can Wait,1979
+1610,1213,1862,1654,1834,Tanita Tikaram,Twist In My Sobriety,1988
+1611,1228,1955,1675,2502,Radiohead,High And Dry,1995
+1612,1272,-1,1701,610,BLØF,Alles Is Liefde,2007
+1613,1183,1932,1564,2299,Natalie Imbruglia,Torn,1997
+1614,1134,1994,1546,1965,Pommelien Thijs & Jaap Reesema,Nu Wij Niet Meer Praten,2020
+1615,1090,-1,1385,159,Alicia Keys,Empire State Of Mind (Part 2),2009
+1616,1143,1960,1511,1480,Lenny Kravitz,Are You Gonna Go My Way?,1993
+1617,1164,1815,1587,2564,The Human League,Don't You Want Me,1982
+1618,1352,1857,1618,713,Alice Cooper,School's Out,1972
+1619,1163,1831,1586,2178,Stevie Ray Vaughan,Pride And Joy,1983
+1620,1206,1877,1645,1287,The Hollies,"He Ain't Heavy, He's My Brother",1969
+1621,1188,1986,1620,2491,Green Day,Jesus Of Suburbia,2004
+1622,1318,-1,1613,2952,Wham!,Everything She Wants,1984
+1623,1161,1877,1583,2880,Meat Loaf,For Crying Out Loud (Albumversie),1978
+1624,1083,-1,1432,1781,Harry Styles,Treat People With Kindness,2021
+1625,1073,-1,1439,2645,Alex Warren,Eternity,2025
+1626,1176,-1,1604,2619,Fleetwood Mac,Gypsy,1982
+1627,1239,-1,1689,2164,Frank Boeijen Groep,Winter In Hamburg,1987
+1628,1238,-1,1555,927,The Beatles,Help!,1965
+1629,1368,1881,1636,1260,Janis Joplin,Mercedes Benz,1970
+1630,1389,1926,1662,2367,Whitney Houston,Greatest Love Of All,1986
+1631,1095,1983,1493,2742,Henk Wijngaard,Met De Vlam In De Pijp,1978
+1632,1192,-1,1959,1295,The Rolling Stones,Fool To Cry,1976
+1633,1233,1887,1681,1990,Extreme,More Than Words,1991
+1634,1191,-1,1624,2843,2 Brothers On The 4th Floor,Come Take My Hand,1995
+1635,1073,-1,1451,2659,Lady Gaga,Abracadabra,2025
+1636,1387,1946,1706,1134,Peter Gabriel,Biko (Albumversie),1980
+1637,1189,1989,1622,2947,Toto,Home Of The Brave,1988
+1638,1167,-1,1601,2932,Shania Twain,You're Still The One,1998
+1639,1342,-1,1752,1089,Simon & Garfunkel,Homeward Bound,1966
+1640,1134,-1,1500,1183,Bruno Mars,24K Magic,2016
+1641,1260,-1,1521,1659,Elvis Presley,An American Trilogy (Live),1972
+1642,1235,1913,1684,1490,Japan,Nightporter (Albumversie),1980
+1643,1244,1898,1696,1973,Marc Cohn,Walking In Memphis,1991
+1644,1164,-1,1870,1416,Golden Earring,Weekend Love,1979
+1645,1177,1858,1605,2336,Walk The Moon,Shut Up And Dance,2014
+1646,1378,-1,1900,3432,Florence + The Machine,Shake It Out,2011
+1647,1190,-1,1395,986,Billy Joel,New York State Of Mind,1976
+1648,1203,1875,1641,1807,Stereophonics,Maybe Tomorrow,2003
+1649,1211,1898,1652,1663,Dr. Dre ft. Snoop Dogg,The Next Episode,2000
+1650,1234,1986,1683,2568,Bon Jovi,In These Arms,1993
+1651,1238,1920,1688,1672,Steve Harley & Cockney Rebel,Make Me Smile (Come Up And See Me),1975
+1652,1176,1879,1603,544,Normaal,Alie,1977
+1653,1398,1967,1673,1946,Ramses Shaffy,Wij Zullen Doorgaan,1975
+1654,1423,-1,1831,1565,Simply Red,If You Don't Know Me By Now,1989
+1655,1274,-1,1700,3103,Gerry Rafferty,Right Down The Line,1978
+1656,1206,1885,1644,2888,Cyndi Lauper,Girls Just Want To Have Fun,1984
+1657,1173,-1,1600,2929,Eagles,Take It To The Limit,1975
+1658,1223,1899,1668,2168,Tom Jones,Green Green Grass Of Home,1966
+1659,1229,1945,1676,2348,Mumford & Sons,Hopeless Wanderer,2013
+1660,1329,-1,1981,3556,The Beach Boys,Kokomo,1989
+1661,1222,-1,1666,2755,Lana Del Rey,Radio,2011
+1662,1267,-1,1633,862,De Dijk,Kan Ik Iets Voor Je Doen?,2011
+1663,1414,-1,1691,1960,Michael Kiwanuka,Home Again,2012
+1664,1165,-1,1419,1882,Bruce Springsteen,Hungry Heart,1980
+1665,1184,-1,1538,2302,Céline Dion,Pour Que Tu M'Aimes Encore,1995
+1666,1228,1915,1674,2084,Outkast,Hey Ya!,2004
+1667,1233,-1,1682,2412,Michael Jackson,Rock With You,1979
+1668,1241,1997,1692,2027,Eminem,Cleanin' Out My Closet,2002
+1669,1201,1942,1638,2538,LP,Lost On You,2016
+1670,1366,-1,1962,3527,Eminem,8 Mile,2002
+1671,1220,-1,1663,1832,R.E.M.,It's The End Of The World As We Know It,1987
+1672,1323,-1,1807,3289,M83,Midnight City,2011
+1673,1419,1960,1695,802,The Who,Pinball Wizard,1969
+1674,1141,-1,1556,1627,Paolo Nutini,Through The Echoes,2022
+1675,1289,1950,1665,1079,The Script,If You Could See Me Now,2013
+1676,1311,-1,1790,3264,The Strokes,Someday,2001
+1677,1184,1892,1614,2537,Etta James,I'd Rather Go Blind,1967
+1678,1236,1963,1685,1507,Robbie Williams,Mr. Bojangles,2001
+1679,1277,1956,1741,2584,Suzanne Vega,Luka,1987
+1680,1208,1923,1647,1362,Of Monsters And Men,Little Talks,2012
+1681,1378,-1,1749,1875,Creedence Clearwater Revival,Long As I Can See The Light,1970
+1682,1256,-1,1667,3043,Roxy Dekker,Loser,2025
+1683,1242,1938,1694,1840,John Mayer,Free Fallin' (Live),2008
+1684,1217,-1,1660,1402,Normaal,Ik Bun Moar Een Eenvoudige Boerenlul,1978
+1685,1302,-1,1771,3230,Boh Foi Toch,Nen Amerikaan,1992
+1686,1282,1979,1748,1442,James Blunt,Goodbye My Lover,2005
+1687,1240,-1,1483,2719,Robin S,Show Me Love,1992
+1688,1254,1925,1710,1112,Steppenwolf,Born To Be Wild,1968
+1689,1224,1900,1669,1698,The Dubliners,The Wild Rover (Live),1964
+1690,1215,-1,1657,1369,Foo Fighters,Best Of You,2005
+1691,1250,-1,1705,2415,Eminem,Like Toy Soldiers,2005
+1692,1345,-1,1806,1315,The Beatles,All You Need Is Love,1967
+1693,1266,1934,1727,1068,"Earth, Wind & Fire & The Emotions",Boogie Wonderland,1979
+1694,1350,-1,1796,1752,Foreigner,Cold As Ice,1977
+1695,1253,-1,1709,1849,Red Hot Chili Peppers,By The Way,2002
+1696,1230,-1,1677,2727,Haevn,Where The Heart Is,2016
+1697,1303,-1,1789,1390,Boudewijn de Groot,Een Meisje Van 16,1965
+1698,1272,1977,1734,1337,Youssou N'Dour & Neneh Cherry,7 Seconds,1994
+1699,1266,1998,1726,2634,The Prodigy,Out Of Space,1993
+1700,1362,-1,1811,2069,Don Henley,New York Minute,1989
+1701,1198,1862,1634,2009,Thin Lizzy,The Boys Are Back In Town,1976
+1702,1258,1963,1715,1204,Red Hot Chili Peppers,Give It Away,1992
+1703,1246,1935,1699,2324,House Of Pain,Jump Around,1992
+1704,1231,-1,1678,2494,Rob de Nijs,Zondag,1980
+1705,1260,-1,1718,3137,OutKast,Ms. Jackson,2001
+1706,1216,1949,1658,1166,The Chainsmokers & Coldplay,Something Just Like This,2017
+1707,1210,-1,1650,2397,Julio Iglesias,Quiero,1976
+1708,1345,-1,1837,3329,The Opposites ft. Mr. Probz,Sukkel Voor De Liefde,2013
+1709,1449,-1,1823,1867,Electric Light Orchestra,Don't Bring Me Down,1979
+1710,1166,-1,1590,1598,Danny Vera,Pressure Makes Diamonds (2020),2020
+1711,1300,-1,1773,1962,Norah Jones,Sunrise,2004
+1712,1255,1934,1711,1669,Robert Long,Kalverliefde,1974
+1713,1321,-1,1802,2116,Eminem,Sing For The Moment,2003
+1714,1170,-1,1596,1272,Harry Styles,Watermelon Sugar,2020
+1715,1207,-1,1646,1726,Post Malone,Circles,2019
+1716,1259,-1,1717,2035,Steely Dan,Do It Again (Albumversie),1972
+1717,1369,-1,1655,435,Anouk,For Bitter Or Worse,2009
+1718,1239,-1,1639,1210,Jenny Arean & Frans Halsema,Vluchten Kan Niet Meer,1977
+1719,1356,-1,1877,3403,Michael Jackson,Remember The Time,1992
+1720,1352,-1,1843,1553,A-ha,Hunting High And Low,1986
+1721,1281,1979,1747,2464,Reinhard Mey,Gute Nacht Freunde,1974
+1722,1395,-1,1774,1674,The Police,Walking On The Moon,1979
+1723,1313,1996,1791,657,Karin Bloemen,Geen Kind Meer,1996
+1724,1257,1995,1714,1454,Jonathan Jeremiah,Happiness,2011
+1725,1402,-1,1833,1462,De Kast,Hart Van Mijn Gevoel,1999
+1726,1236,-1,1686,2990,Guano Apes,Open Your Eyes,1997
+1727,1454,-1,1804,2379,UB40,Food For Thought (Live),1983
+1728,1180,-1,1560,2864,Christopher Cross,Sailing,1981
+1729,1303,-1,1575,1113,Coldplay,Talk,2005
+1730,1450,-1,1856,1366,Prince & The Revolution,Kiss,1986
+1731,1249,-1,1381,1621,The Beatles,When I'm Sixty-Four,1967
+1732,1273,-1,1736,2520,Creedence Clearwater Revival,Up Around The Bend,1970
+1733,1275,1961,1739,1750,Stealers Wheel,Stuck In The Middle With You,1973
+1734,1308,-1,1783,1812,Editors,The Racing Rats,2008
+1735,1271,1982,1733,601,Cuby & the Blizzards,Appleknockers Flophouse,1969
+1736,1411,-1,1908,545,Coldplay,Every Teardrop Is A Waterfall,2011
+1737,1156,-1,1577,1396,The Rolling Stones ft. Lady Gaga & Stevie Wonder,Sweet Sounds Of Heaven (Albumversie),2023
+1738,1217,-1,1659,2987,The Hollies,Long Cool Woman (In A Black Dress),1971
+1739,1255,-1,1712,2811,The Beach Boys,Surfin' U.S.A.,1963
+1740,1291,1992,1760,1073,"Emerson, Lake & Palmer",Peter Gunn Theme,1980
+1741,1261,1993,1720,1497,Maarten van Roozendaal,Red Mij Niet,2001
+1742,1503,-1,1793,1349,Nits,Nescio,1983
+1743,1327,-1,1809,1306,Lionel Richie,Hello,1984
+1744,1207,-1,1517,1783,Marco Borsato,Waarom Nou Jij,1994
+1745,1461,-1,1930,1864,Elvis Presley,Love Me Tender,1956
+1746,1421,-1,1848,1229,Prince & The Revolution,I Would Die 4 U,1984
+1747,1210,-1,1951,1386,Queen,Tie Your Mother Down (Albumversie),1976
+1748,1242,1974,1693,1652,Lukas Graham,7 Years,2015
+1749,1002,-1,1376,2532,Chappell Roan,The Subway,2025
+1750,1250,-1,1704,1538,Imagine Dragons,Bad Liar,2018
+1751,1187,-1,1619,2079,Guns N' Roses,Live And Let Die,1991
+1752,1264,-1,1723,494,Kensington,Riddles,2015
+1753,1194,-1,1680,1579,Queen,One Vision,1985
+1754,1264,-1,1724,2753,ABBA,Summer Night City,1978
+1755,1292,-1,1762,328,Alain Clark,Father & Friend,2008
+1756,1360,-1,1849,1966,Nina Simone,My Baby Just Cares For Me,1987
+1757,1310,-1,1787,2768,Bill Medley & Jennifer Warnes,(I've Had) The Time Of My Life,1987
+1758,1500,-1,1813,2262,Toto,I'll Be Over You,1986
+1759,1306,-1,1781,978,The Babys,Everytime I Think Of You,1979
+1760,1338,-1,1825,1595,Paul McCartney & Frog Chorus,We All Stand Together,1985
+1761,1270,-1,1732,934,Imagine Dragons,Natural,2018
+1762,1454,-1,1740,1466,Ramses Shaffy,Sammy,1966
+1763,1268,-1,1729,2429,Alanis Morissette,Thank U,1998
+1764,1293,-1,1763,2935,Phil Collins,Take Me Home,1985
+1765,1237,-1,1687,1285,Chef'Special,Afraid Of The Dark,2021
+1766,1274,-1,1737,871,Brainbox,Summertime,1969
+1767,1155,-1,1533,2815,ROSALÍA,La Perla,2025
+1768,1304,-1,1778,3049,Spinvis,Ik Wil Alleen Maar Zwemmen,2006
+1769,1394,-1,1953,3516,Nena,Irgendwie Irgendwo Irgendwann,1984
+1770,1291,-1,1761,2533,Johan,Tumble And Fall,2001
+1771,1275,-1,1738,847,Snelle,Reünie,2019
+1772,1262,-1,1721,1639,The Teskey Brothers,Pain And Misery,2019
+1773,1245,-1,1698,2087,The Teskey Brothers,Hold Me,2019
+1774,1289,-1,1758,1250,Lorde,Royals,2013
+1775,1326,-1,1808,2493,The Cats,Times Were When,1968
+1776,1491,-1,1785,1352,The Moody Blues,Tuesday Afternoon,1968
+1777,1288,-1,1757,2308,P!nk,Raise Your Glass,2010
+1778,1449,-1,1751,1594,Supertramp,Hide In Your Shell,1974
+1779,1319,-1,1799,1301,Typhoon,Hemel Valt,2015
+1780,1316,-1,1795,845,Ed Sheeran,Photograph,2015
+1781,1252,2000,1707,3002,Van Morrison,Into The Mystic,1970
+1782,1314,-1,1792,2181,Sugarhill Gang,Rapper's Delight,1979
+1783,1225,-1,1671,2981,Cutting Crew,I Just Died In Your Arms Tonight,1986
+1784,1522,-1,1897,1913,Ike & Tina Turner,Nutbush City Limits,1974
+1785,1169,-1,1594,2120,Billie Eilish,Lunch,2024
+1786,1296,-1,1767,2879,U.S.A. For Africa,We Are The World,1985
+1787,1354,-1,1847,1045,David Bowie & Mick Jagger,Dancing In The Street,1985
+1788,1389,-1,1609,1743,DI-RECT,Devil Don't Care,2019
+1789,1283,-1,1750,1820,2 Unlimited,No Limit,1993
+1790,1170,-1,1595,2368,Racoon,Nickel For Goodbye,2023
+1791,1462,-1,1986,3560,Elton John,The Bitch Is Back,1974
+1792,1302,-1,1776,2934,Stereophonics,Dakota,2005
+1793,1278,1998,1743,1368,The Script ft. Will.I.Am,Hall Of Fame,2012
+1794,1416,-1,1933,3489,Blink-182,What's My Age Again,1999
+1795,1280,-1,1745,851,Kensington,Do I Ever,2016
+1796,1280,-1,1746,388,Racoon,Shoes Of Lightning,2013
+1797,1303,-1,1777,1685,Roy Orbison,In Dreams,1963
+1798,1428,-1,1899,2391,Frankie Goes To Hollywood,Relax,1984
+1799,1335,-1,1821,2587,Tröckener Kecks,Met Hart en Ziel,1990
+1800,1264,-1,1779,3205,George Michael,I Can't Make You Love Me,1997
+1801,1269,-1,1735,1238,Queen,It's A Beautiful Day,1995
+1802,1360,-1,1872,2380,Bruce Springsteen,No Surrender,1984
+1803,1346,-1,1835,3325,Rage Against The Machine,Bombtrack,1994
+1804,1302,-1,1775,3241,Dire Straits,Once Upon A Time In The West,1979
+1805,1360,-1,1820,3308,Britney Spears,Toxic,2004
+1806,1332,-1,1817,1833,Barbra Streisand,The Way We Were,1973
+1807,1183,-1,1570,2883,Roxy Dekker,Ga Dan!,2025
+1808,1297,-1,1769,2541,Eminem & Rihanna,The Monster,2013
+1809,1341,-1,1829,962,Loreen,Euphoria,2012
+1810,1324,-1,1805,1861,The Black Crowes,Remedy,1992
+1811,1582,-1,1888,2203,Chris Isaak,Blue Hotel,1987
+1812,1522,-1,1935,1482,Bee Gees,Spicks And Specks,1967
+1813,1295,-1,1766,2726,Daryl Hall & John Oates,Maneater,1982
+1814,1424,-1,1944,3502,Diggy Dex & Eva De Roovere,Slaap Lekker (Fantastig Toch),2009
+1815,1330,-1,1814,1597,Roger Glover & Guests,Love Is All,1975
+1816,1310,-1,1786,1602,Arctic Monkeys,Why'd You Only Call Me When You're High?,2013
+1817,1193,-1,1627,1987,Gracie Abrams,That's So True,2024
+1818,1288,-1,1756,1673,Chicago,25 Or 6 To 4 (Albumversie),1970
+1819,1384,-1,1759,1907,Marco Borsato & Trijntje Oosterhuis,Wereld Zonder Jou,1997
+1820,1531,-1,1832,680,Jimi Hendrix,Purple Haze,1967
+1821,1365,-1,1861,1646,Hans de Booij,Annabel,1983
+1822,1341,-1,1828,1524,The Buoys,Give Up Your Guns,1972
+1823,1371,-1,1869,2188,Ph.D.,I Won't Let You Down,1981
+1824,1358,-1,1852,2657,Guns N' Roses,You Could Be Mine,1991
+1825,1297,-1,1628,1253,The Rolling Stones,As Tears Go By,1966
+1826,1473,-1,1858,2683,Doobie Brothers,Long Train Runnin',1973
+1827,1379,-1,1880,1370,Willie Nelson,Always On My Mind,1984
+1828,1336,-1,1827,1180,Queen,Fat Bottomed Girls (Albumversie),1978
+1829,1349,-1,1840,2848,Patrick Hernandez,Born To Be Alive,1979
+1830,1366,-1,1863,2190,Ronan Keating,When You Say Nothing At All,1999
+1831,1332,-1,1768,3218,Mumford & Sons & Hozier,Rubber Band Man,2025
+1832,1467,-1,1871,2371,Elton John,Can You Feel The Love Tonight,1994
+1833,1338,-1,1824,192,Armand,Ben Ik Te Min,1967
+1834,1287,-1,1755,2157,Ozzy Osbourne,Dreamer,2001
+1835,1318,-1,1797,3141,Tears For Fears,Mad World,1983
+1836,1562,-1,1868,1841,Status Quo,Rockin' All Over The World,1977
+1837,1441,-1,1968,3539,Lady A,Need You Now,2010
+1838,1327,-1,1810,2571,Therapy?,Diane,1995
+1839,1192,-1,1625,2260,Hozier,Too Sweet,2024
+1840,1374,-1,1874,1198,Bonnie Raitt,I Can't Make You Love Me,1991
+1841,1345,-1,1834,3194,Frank Ocean,Pink + White,2016
+1842,1218,-1,1661,2151,Meau,Stukje Van Mij,2024
+1843,1333,-1,1818,2032,Vandenberg,Burning Heart,1983
+1844,1510,-1,1801,1776,Rod Stewart,Maggie May,1971
+1845,1570,-1,1920,1826,Simply Red,Fairground,1995
+1846,1339,-1,1826,3314,André Hazes & Gerard Joling,Blijf Bij Mij,2007
+1847,1286,-1,1753,3191,Luke Combs,Fast Car,2023
+1848,1222,-1,1679,1879,Alex Warren,Carry You Home,2024
+1849,1433,-1,1956,3519,Harrie Jekkers,Ik Hou Van Mij,1997
+1850,1265,-1,1725,2137,The War On Drugs ft. Lucius,I Don't Live Here Anymore,2021
+1851,1407,-1,1788,2225,Michael Jackson,P.Y.T. (Pretty Young Thing),1984
+1852,1512,-1,1898,981,The Who,Won't Get Fooled Again (Albumversie),1971
+1853,1445,-1,1973,3542,Avril Lavigne,Sk8er Boi,2002
+1854,1359,-1,1853,3367,Pink Floyd,Run Like Hell,1979
+1855,1355,-1,1798,3275,Emma Heesters,Alles Wordt Beter,2025
+1856,1390,-1,1896,2281,Crash Test Dummies,Mmm Mmm Mmm Mmm,1993
+1857,1375,-1,1892,3312,Bruce Springsteen,Bobby Jean,1984
+1858,1467,-1,2000,1319,The Doors,Touch Me,1969
+1859,1243,-1,1744,2662,Marco Borsato,Vrij Zijn,1995
+1860,1505,-1,1988,2287,Queen,You Don't Fool Me,1996
+1861,1332,-1,1816,3006,Within Temptation,Memories,2004
+1862,1346,-1,1836,2488,Nirvana,Something In The Way,1991
+1863,1401,-1,1911,2337,Live,Run To The Water,2000
+1864,1441,-1,1932,3394,Madonna,Hung Up,2005
+1865,1424,-1,1803,2713,Cars,Drive,1984
+1866,1561,-1,1862,1110,Jacques Brel,Mijn Vlakke Land,1965
+1867,1349,-1,1839,2163,Tom Petty & The Heartbreakers,Mary Jane's Last Dance,1993
+1868,1578,-1,1889,2253,Neil Diamond,Love On The Rocks,1980
+1869,1354,-1,1846,2231,Amanda Marshall,Beautiful Goodbye,1996
+1870,1584,-1,1928,973,Marvin Gaye,I Heard It Through The Grapevine,1969
+1871,1461,-1,1784,2421,The Rolling Stones,Time Is On My Side,1965
+1872,1368,-1,1866,2351,Tom Petty & The Heartbreakers,Learning To Fly,1991
+1873,1598,-1,1927,2218,KISS,Sure Know Something,1979
+1874,1369,-1,1867,2210,Foo Fighters,All My Life,2002
+1875,1544,-1,1842,1709,The Kinks,Waterloo Sunset,1967
+1876,1356,-1,1703,2012,Bruce Springsteen,Human Touch,1992
+1877,1334,-1,1819,2062,Duncan Browne,The Wild Places,1979
+1878,1368,-1,1815,3299,Kingfishr,Man On The Moon,2025
+1879,1092,-1,1455,2669,HUNTR/X,Golden,2025
+1880,1383,-1,1886,3416,Sade,Is It A Crime?,1985
+1881,1625,-1,1939,2803,Ultravox,Dancing With Tears In My Eyes,1984
+1882,1405,-1,1916,3414,Gorillaz,Dare,2005
+1883,1360,-1,1728,2295,Plain White T's,Hey There Delilah,2007
+1884,1310,-1,1794,318,René Karst,Atje Voor De Sfeer,2019
+1885,1424,-1,1942,2259,Robert Cray Band,Right Next Door (Because Of Me),1987
+1886,1368,-1,1865,1581,Stromae,Tous les mêmes,2013
+1887,1253,-1,1708,2383,Bee Gees,You Should Be Dancing,1976
+1888,1364,-1,1860,2754,Dua Lipa,Be The One,2016
+1889,1479,-1,1979,3546,Rihanna,Love On The Brain,2016
+1890,1353,-1,1845,1541,Krezip,Lost Without You,2019
+1891,1396,-1,1904,2576,Fatboy Slim,Praise You,1998
+1892,1389,-1,1894,2518,Herman van Veen,Toveren,1987
+1893,1459,-1,1989,1181,James Taylor,You've Got A Friend,1971
+1894,1320,-1,1800,1799,Boney M.,Rasputin,1978
+1895,1363,-1,1859,1432,Taylor Swift,Blank Space (Taylor's Version),2015
+1896,1360,-1,1855,990,Arcade Fire,Everything Now,2017
+1897,1419,-1,1938,351,Adele,Turning Tables,2011
+1898,1638,-1,1961,1212,Herbert Grönemeyer,Mensch,2003
+1899,1440,-1,1670,1727,Doe Maar,1 Nacht Alleen,1983
+1900,1396,-1,1903,2647,Rob de Nijs,Jan Klaassen De Trompetter,1973
+1901,1384,-1,1887,1653,Boudewijn de Groot & Elly Nieman,Prikkebeen,1968
+1902,1329,-1,1812,2915,The National,Bloodbuzz Ohio,2010
+1903,1463,-1,1995,1573,David Bowie,Blackstar,2015
+1904,1460,-1,1991,3001,Bruce Springsteen,Racing In The Street,1975
+1905,1294,-1,1764,1160,Taylor Swift,Willow,2021
+1906,1336,-1,1822,2967,Chris Stapleton,White Horse,2023
+1907,1472,-1,1925,1186,Céline Dion,The Power Of Love,1994
+1908,1431,-1,1844,2189,The Police,Can't Stand Losing You,1979
+1909,1407,-1,1918,1430,James Taylor,Fire And Rain,1970
+1910,1602,-1,1917,2147,Electric Light Orchestra,Livin' Thing,1976
+1911,1398,-1,1906,2583,Mika,Grace Kelly,2007
+1912,1250,-1,1716,1421,Sabrina Carpenter,Espresso,2024
+1913,1591,-1,1879,3017,Pearl Jam,Rearviewmirror,1993
+1914,1398,-1,1907,278,Ben Howard,Keep Your Head Up,2011
+1915,1411,-1,1924,3471,Lady Gaga ft. Beyoncé,Telephone,2009
+1916,1445,-1,1970,2764,Fleetwood Mac,Never Going Back Again,1977
+1917,1631,-1,1952,1903,Robbie Williams,She's The One,1999
+1918,1449,-1,1976,1139,George Baker Selection,Little Green Bag,1969
+1919,1416,-1,1931,736,Barry Ryan,Eloise,1968
+1920,1398,-1,1909,3447,Dua Lipa,Training Season,2024
+1921,1466,-1,1999,1496,Gilbert Bécaud,Nathalie,1964
+1922,1379,-1,1881,2594,Swedish House Mafia ft. John Martin,Don't You Worry Child,2012
+1923,1387,-1,1891,2654,Bökkers,Kold Bloed,2019
+1924,1391,-1,1958,3364,George Michael,Kissing A Fool,1988
+1925,1407,-1,1919,1339,Rihanna ft. Mikky Ekko,Stay,2013
+1926,1410,-1,1923,2099,Johnny Cash,San Quentin (Live),1969
+1927,1404,-1,1915,3147,Drukwerk,Je Loog Tegen Mij,1981
+1928,1459,-1,1990,1517,Avicii,Addicted To You,2014
+1929,1440,-1,1963,2382,Herman Brood & Henny Vrienten,Als Je Wint,1984
+1930,1357,-1,1850,2029,Ed Sheeran,Supermarket Flowers,2017
+1931,1420,-1,1936,2515,Prince,The Cross,1987
+1932,1375,-1,1875,3399,Rainbow,Catch The Rainbow,1975
+1933,1625,-1,1945,1024,Van Morrison,Moondance,1970
+1934,1386,-1,1890,2958,André van Duin,Als De Zon Schijnt,1983
+1935,1501,-1,1992,3569,YUNGBLUD,Zombie,2025
+1936,1404,-1,1914,2700,Van Halen,Panama,1984
+1937,1348,-1,1838,2699,Frank Ocean,Lost,2012
+1938,1395,-1,1902,2002,Elton John & Kiki Dee,Don't Go Breaking My Heart,1976
+1939,1382,-1,1885,1793,Martin Garrix,Animals,2013
+1940,1294,-1,1765,2876,Froukje,Kwijt,2024
+1941,1445,-1,1971,3075,Elvis Presley,Return To Sender,1962
+1942,1550,-1,1830,1461,Harry Styles,Adore You,2019
+1943,1462,-1,1993,2134,Foster The People,Pumped Up Kicks,2011
+1944,1377,-1,1878,3105,Vance Joy,Riptide,2014
+1945,1437,-1,1960,1216,Jan Smit,Als De Morgen Is Gekomen,2006
+1946,1450,-1,1977,1177,Scott McKenzie,San Francisco (Be Sure To Wear Flowers In Your Hair),1967
+1947,1401,-1,1910,3423,Bloem,Even Aan M'n Moeder Vragen,1980
+1948,1612,-1,1782,2068,The Beatles,Yellow Submarine,1966
+1949,1418,-1,1934,1568,Leonard Cohen,Famous Blue Raincoat,1971
+1950,1427,-1,1946,2882,De Jeugd Van Tegenwoordig,Hollereer,2008
+1951,1635,-1,1957,858,The Who,Overture (Tommy),1969
+1952,1382,-1,1884,2519,The Weeknd ft. Daft Punk,Starboy,2016
+1953,1464,-1,1996,2964,Diesel,Sausolito Summernight,1980
+1954,1573,-1,1997,3362,Spandau Ballet,True,1983
+1955,1462,-1,1994,3261,Donna Summer,Last Dance,1978
+1956,1441,-1,1965,2172,Grace Jones,La Vie En Rose,1977
+1957,1608,-1,1955,1509,The Script,Breakeven,2009
+1958,1305,-1,1780,2575,Pommelien Thijs & Meau,Het Midden,2024
+1959,1357,-1,1730,945,Marco Borsato,Mooi,2015
+1960,1598,-1,1883,1071,Ilse DeLange,World Of Hurt,1998
+1961,1430,-1,1950,2705,Led Zeppelin,Black Dog,1971
+1962,1558,-1,1983,2782,Clouseau,Passie,1995
+1963,1457,-1,1987,1381,OneRepublic,Counting Stars,2013
+1964,1534,-1,1949,2362,Beyoncé,Run The World (Girls),2011
+1965,1442,-1,1966,2741,Queens Of The Stone Age,I Sat By The Ocean,2013
+1966,1415,-1,1929,2731,Chris Stapleton,Cold,2020
+1967,1778,-1,1972,1605,The Doors,Love Her Madly,1971
+1968,1501,-1,1893,2182,Nina Hagen,Unbeschreiblich Weiblich,1979
+1969,1466,-1,1731,2686,Guus Meeuwis,Proosten,2007
+1970,1546,-1,1969,956,Imagine Dragons,On Top Of The World,2013
+1971,1451,-1,1978,2824,Elvis Presley,Blue Suede Shoes,1956
+1972,1465,-1,1998,2014,Danny Vera,The Devil's Son,2013
+1973,1374,-1,1876,3401,Suzan & Freek,Ken Je Dat Gevoel,2025
+1974,1825,-1,,1249,The Rolling Stones,Honky Tonk Women,1969
+1975,1380,-1,1882,3042,Floor Jansen,Fire,2022
+1976,1873,-1,,1792,David Bowie,Fame,1975
+1977,1638,-1,1864,2284,Elvis Presley,(You're The) Devil In Disguise,1963
+1978,1403,-1,1913,2109,Roxy Dekker,Satisfyer,2023
+1979,1442,-1,1967,3272,Doe Maar,Tijd Genoeg,1982
+1980,1866,-1,,1912,The Rolling Stones,Little Red Rooster,1965
+1981,1718,-1,1985,3082,Gary Moore & Phil Lynott,Out In The Fields,1985
+1982,1453,-1,1982,3322,Bob Dylan,Don't Think Twice It's All Right,1963
+1983,1494,-1,1905,1130,Marco Borsato,Binnen,1999
+1984,1350,-1,1841,1919,Taylor Swift,Cowboy Like Me,2020
+1985,1657,-1,1922,2995,Nick & Simon,De Soldaat,2006
+1986,1875,-1,,2293,The Rolling Stones,Under My Thumb,1966
+1987,2025,-1,,2760,Frankie Goes To Hollywood,Two Tribes,1984
+1988,1353,-1,1857,1036,Taylor Swift,Cruel Summer,2023
+1989,1448,-1,1974,2121,Alan Walker,Faded,2016
+1990,1440,-1,1964,3163,AC/DC,It's A Long Way To The Top (If You Wanna Rock 'N Roll),1976
+1991,1834,-1,,968,Queen,Bicycle Race,1978
+1992,1838,-1,,3078,Genesis,Invisible Touch,1986
+1993,1402,-1,1912,2221,Suzan & Freek & Claude,Vas-y (Ga Maar),2023
+1994,2084,-1,,2428,Boston,Don't Look Back,1978
+1995,1920,-1,,1505,Stef Bos,Ik Heb Je Lief,1992
+1996,1423,-1,1941,2972,Diggy Dex & Vali,La Vie Est Belle,2018
+1997,2098,-1,,1189,Deep Purple,Black Night,1970
+1998,1580,-1,1984,2465,Billy Joel,Honesty,1978
+1999,1957,-1,,697,Snow Patrol,Shut Your Eyes,2007
+2000,1649,-1,1901,3154,Roxy Music,More Than This,1982
