@@ -1,6 +1,6 @@
-# NPO Radio 2 Top 2000, 2011–2025
+# NPO Radio 2 Top 2000, 2011–2026
 
-Clean chart data for fifteen editions of the NPO Radio 2 Top 2000 and an interactive visualization of it.
+Clean chart data for sixteen editions of the NPO Radio 2 Top 2000 and an interactive visualization of it.
 
 Open `docs/index.html` in a browser (it has the data inlined; it loads d3 from jsDelivr).
 
@@ -8,8 +8,8 @@ Open `docs/index.html` in a browser (it has the data inlined; it loads d3 from j
 
 | File | What it holds |
 |---|---|
-| `songs.csv` | One row per distinct song: `song_id, artist, title, release_year` (3,495 songs) |
-| `positions.csv` | Long format: `edition, position, song_id` (15 × 2,000 rows) |
+| `songs.csv` | One row per distinct song: `song_id, artist, title, release_year` (3,577 songs) |
+| `positions.csv` | Long format: `edition, position, song_id` (16 × 2,000 rows) |
 | `top2000_wide.csv` | One row per song with a column per edition (empty = not in that list) |
 | `top2000.json` | Compact form of the wide table used for quick loading |
 
@@ -18,11 +18,11 @@ Songs are numbered by their best-ever position. Artist and title use the most re
 ### Sources and checks
 
 - **2011–2023**: the linked song database in the public repo [Konker123/Top2000](https://github.com/Konker123/Top2000) (`Top2000_API/Scripts/PopulateDB*.sql`), where each song keeps one id across years.
-- **2014–2025**: saved NPO Radio 2 API responses in the public repo [jelmervdl/top2000](https://github.com/jelmervdl/top2000).
+- **2014–2026**: saved NPO Radio 2 API responses in the public repo [jelmervdl/top2000](https://github.com/jelmervdl/top2000).
 
 For every overlapping year (2014–2023) the two sources were compared position by position: at least 1,992 of 2,000 positions agree each year (the differences are spelling variants). 2024 and 2025 are taken from the NPO responses and linked to earlier songs through the official "previous position" field, with a normalized artist + title match as fallback (2024: 1,894 by previous position, 43 by name, 63 new; 2025: 1,873 / 51 / 76).
 
-For 2026 only the top 10 is known so far (`top2000_2026_top10.csv`, announced 7 December 2026). NPO publishes the full list on 14 December 2026.
+The 2026 list (published 14 December 2026) comes from the NPO API response and the official NPO Excel file saved in the public repo [gsleraar-hue/top2000genres](https://github.com/gsleraar-hue/top2000genres) (`data/chart26.json`, `data/top2000-2026.xlsx`); its top 10 matches what NPO announced on 7 December. 2026: 1,870 linked by previous position, 50 by name, 80 new.
 
 ### Rebuild
 

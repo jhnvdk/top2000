@@ -9,14 +9,13 @@ root = Path(__file__).resolve().parent.parent
 page = (root / "site/page.html").read_text(encoding="utf-8")
 shim = (root / "site/dash-shim.js").read_text(encoding="utf-8")
 csv = (root / "data/top2000_wide.csv").read_text(encoding="utf-8")
-top10 = (root / "data/top2000_2026_top10.csv").read_text(encoding="utf-8")
 
 head = """<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fifteen years of the NPO Radio 2 Top 2000</title>
+<title>Sixteen years of the NPO Radio 2 Top 2000</title>
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <style>
   :root {
@@ -36,11 +35,11 @@ head = """<!DOCTYPE html>
   body { margin: 0; padding: 24px 16px 48px; background: var(--color-bg); color: var(--color-fg); }
   .dash-skeleton { opacity: .4; }
 </style>
-<script>window.T2K_CSV = %s; window.T2K_TOP10 = %s;</script>
+<script>window.T2K_CSV = %s;</script>
 <script>%s</script>
 </head>
 <body>
-""" % (json.dumps(csv, ensure_ascii=False).replace("</", "<\\/"), json.dumps(top10, ensure_ascii=False), shim)
+""" % (json.dumps(csv, ensure_ascii=False).replace("</", "<\\/"), shim)
 
 out = root / "docs/index.html"
 out.parent.mkdir(exist_ok=True)

@@ -53,28 +53,19 @@
 </style>
 
 <div class="t2k">
-  <h1 id="title">Fifteen years of the NPO Radio 2 Top 2000</h1>
+  <h1 id="title">Sixteen years of the NPO Radio 2 Top 2000</h1>
   <p class="lede" id="takeaway">
-    Across the 2011–2025 editions, <span data-draw="topsong" data-source="stats" data-field="top_song" data-row="0">—</span> was number one
-    <b data-draw="topwins" data-source="stats" data-field="top_wins" data-row="0">—</b> of 15 times, and
+    Across the 2011–2026 editions, <span data-draw="topsong" data-source="stats" data-field="top_song" data-row="0">—</span> was number one
+    <b data-draw="topwins" data-source="stats" data-field="top_wins" data-row="0">—</b> of 16 times, and
     <b data-draw="evergreens" data-source="stats" data-field="evergreens" data-row="0">—</b> songs made every single list.
   </p>
 
   <div class="tiles" id="tiles">
     <div class="tile"><span class="lbl">Editions covered</span><span class="num" data-draw="editions" data-source="stats" data-field="editions" data-row="0">—</span></div>
     <div class="tile"><span class="lbl">Different songs charted</span><span class="num" data-draw="songs" data-source="stats" data-field="songs" data-row="0">—</span></div>
-    <div class="tile"><span class="lbl">Songs in all 15 lists</span><span class="num" data-draw="evergreens2" data-source="stats" data-field="evergreens" data-row="0">—</span></div>
-    <div class="tile"><span class="lbl">New entries in 2025</span><span class="num" data-draw="new2025" data-source="stats" data-field="new_2025" data-row="0">—</span></div>
+    <div class="tile"><span class="lbl">Songs in all 16 lists</span><span class="num" data-draw="evergreens2" data-source="stats" data-field="evergreens" data-row="0">—</span></div>
+    <div class="tile"><span class="lbl">New entries in 2026</span><span class="num" data-draw="new2026" data-source="stats" data-field="new_2026" data-row="0">—</span></div>
   </div>
-
-  <section class="card" id="top10-2026">
-    <h2>2026 so far: the top 10</h2>
-    <p class="sub">NPO Radio 2 announced the 2026 top 10 on 7 December. The full list of 2,000 comes out on Monday 14 December and will be added to every chart here then.</p>
-    <table data-source="top10_2026" data-row-key="position">
-      <thead><tr><th class="n" data-field="position">2026</th><th data-field="title">Song</th><th data-field="artist">Artist</th><th class="n" data-field="position_2025">2025</th></tr></thead>
-      <tbody data-draw="top10"></tbody>
-    </table>
-  </section>
 
   <section class="card" id="number-ones">
     <h2>Who was number one</h2>
@@ -96,35 +87,35 @@
 
   <section class="card" id="artists">
     <h2>The artists with the most songs</h2>
-    <p class="sub">Number of songs per edition for the 15 artists with the most entries over all 15 years.</p>
+    <p class="sub">Number of songs per edition for the 15 artists with the most entries over all 16 years.</p>
     <div data-draw="artists" data-source="artists" class="chart"></div>
   </section>
 
   <div class="twocol">
     <section class="card" id="climbers">
-      <h2>Biggest climbers in 2025</h2>
-      <p class="sub">Songs in both the 2024 and 2025 lists, by places gained.</p>
-      <table data-source="climbers_2025" data-row-key="title,artist">
-        <thead><tr><th data-field="title">Song</th><th data-field="artist">Artist</th><th class="n" data-field="pos_2024">2024</th><th class="n" data-field="pos_2025">2025</th><th class="n" data-field="gain">Gain</th></tr></thead>
+      <h2>Biggest climbers in 2026</h2>
+      <p class="sub">Songs in both the 2025 and 2026 lists, by places gained.</p>
+      <table data-source="climbers_2026" data-row-key="title,artist">
+        <thead><tr><th data-field="title">Song</th><th data-field="artist">Artist</th><th class="n" data-field="pos_2025">2025</th><th class="n" data-field="pos_2026">2026</th><th class="n" data-field="gain">Gain</th></tr></thead>
         <tbody data-draw="climbers"></tbody>
       </table>
     </section>
     <section class="card" id="new-entries">
-      <h2>Highest new entries in 2025</h2>
-      <p class="sub">Songs that were not in the 2024 list.</p>
-      <table data-source="new_2025" data-row-key="title,artist">
-        <thead><tr><th class="n" data-field="pos_2025">Pos</th><th data-field="title">Song</th><th data-field="artist">Artist</th><th class="n" data-field="release_year">Year</th></tr></thead>
+      <h2>Highest new entries in 2026</h2>
+      <p class="sub">Songs that were not in the 2025 list.</p>
+      <table data-source="new_2026" data-row-key="title,artist">
+        <thead><tr><th class="n" data-field="pos_2026">Pos</th><th data-field="title">Song</th><th data-field="artist">Artist</th><th class="n" data-field="release_year">Year</th></tr></thead>
         <tbody data-draw="newentries"></tbody>
       </table>
     </section>
   </div>
 
-  <p class="foot" id="notes">Data: official NPO Radio 2 Top 2000 lists for 2011–2025, combined from public archives of the NPO API responses and a linked song database, and checked against each other (over 99.7% of positions agree for every overlapping year). For 2026 only the top 10 is known so far (NPO Radio 2, 7 December 2026); the full list is published on 14 December.</p>
+  <p class="foot" id="notes">Data: official NPO Radio 2 Top 2000 lists for 2011–2026, combined from public archives of the NPO API responses and a linked song database, and checked against each other (over 99.7% of positions agree for every overlapping year). The 2026 list was published by NPO Radio 2 on 14 December 2026 and airs 25–31 December.</p>
 </div>
 
 <script>
 (() => {
-  const YEARS = d3.range(2011, 2026);
+  const YEARS = d3.range(2011, 2027);
   const num = (v) => (v === null || v === undefined || v === '' ? 0 : +v);
   window.T2K = { YEARS, num };
 
@@ -133,7 +124,7 @@
     description: 'Counts worked out from the full chart history.',
     inputs: ['top2000'],
     fn: (songs) => {
-      const ys = d3.range(2011, 2026);
+      const ys = d3.range(2011, 2027);
       const n = (v) => (v === null || v === undefined || v === '' ? 0 : +v);
       const wins = new Map();
       for (const s of songs) {
@@ -145,7 +136,7 @@
         editions: ys.length,
         songs: songs.length,
         evergreens: songs.filter((s) => ys.every((y) => n(s[y]) > 0)).length,
-        new_2025: songs.filter((s) => n(s['2025']) > 0 && !n(s['2024'])).length,
+        new_2026: songs.filter((s) => n(s['2026']) > 0 && !n(s['2025'])).length,
         top_song: top[0],
         top_wins: top[1],
       }];
@@ -156,7 +147,7 @@
     title: 'Number one per edition',
     description: 'The song at position 1 in each edition.',
     inputs: ['top2000'],
-    fn: (songs) => d3.range(2011, 2026).map((y) => {
+    fn: (songs) => d3.range(2011, 2027).map((y) => {
       const s = songs.find((r) => +r[y] === 1) || {};
       return { edition: y, title: s.title, artist: s.artist };
     }),
@@ -169,7 +160,7 @@
     fn: (songs) => {
       const out = [];
       const dec = (yr) => { const d = Math.floor(+yr / 10) * 10; return d <= 1960 ? '1950s–60s' : d + 's'; };
-      for (const y of d3.range(2011, 2026)) {
+      for (const y of d3.range(2011, 2027)) {
         const c = d3.rollup(songs.filter((s) => +s[y] > 0), (v) => v.length, (s) => dec(s.release_year));
         for (const [decade, n] of c) out.push({ edition: y, decade, songs: n });
       }
@@ -182,7 +173,7 @@
     description: 'The 15 artists with the most entries summed over all editions, and how many songs each had in every edition.',
     inputs: ['top2000'],
     fn: (songs) => {
-      const ys = d3.range(2011, 2026);
+      const ys = d3.range(2011, 2027);
       const total = d3.rollup(songs, (v) => d3.sum(v, (s) => ys.filter((y) => +s[y] > 0).length), (s) => s.artist);
       const top = [...total].sort((a, b) => b[1] - a[1] || d3.ascending(a[0], b[0])).slice(0, 15).map((d) => d[0]);
       const out = [];
@@ -194,24 +185,24 @@
     },
   });
 
-  dash.calc('climbers_2025', {
-    title: 'Biggest climbers 2024 → 2025',
+  dash.calc('climbers_2026', {
+    title: 'Biggest climbers 2025 → 2026',
     description: 'Songs in both lists, sorted by places gained.',
     inputs: ['top2000'],
     fn: (songs) => songs
-      .filter((s) => +s['2024'] > 0 && +s['2025'] > 0)
-      .map((s) => ({ title: s.title, artist: s.artist, pos_2024: +s['2024'], pos_2025: +s['2025'], gain: +s['2024'] - +s['2025'] }))
+      .filter((s) => +s['2025'] > 0 && +s['2026'] > 0)
+      .map((s) => ({ title: s.title, artist: s.artist, pos_2025: +s['2025'], pos_2026: +s['2026'], gain: +s['2025'] - +s['2026'] }))
       .sort((a, b) => b.gain - a.gain).slice(0, 10),
   });
 
-  dash.calc('new_2025', {
-    title: 'New entries 2025',
-    description: 'Songs in the 2025 list that were not in the 2024 list, highest first.',
+  dash.calc('new_2026', {
+    title: 'New entries 2026',
+    description: 'Songs in the 2026 list that were not in the 2025 list, highest first.',
     inputs: ['top2000'],
     fn: (songs) => songs
-      .filter((s) => +s['2025'] > 0 && !(+s['2024'] > 0))
-      .map((s) => ({ pos_2025: +s['2025'], title: s.title, artist: s.artist, release_year: s.release_year }))
-      .sort((a, b) => a.pos_2025 - b.pos_2025).slice(0, 10),
+      .filter((s) => +s['2026'] > 0 && !(+s['2025'] > 0))
+      .map((s) => ({ pos_2026: +s['2026'], title: s.title, artist: s.artist, release_year: s.release_year }))
+      .sort((a, b) => a.pos_2026 - b.pos_2026).slice(0, 10),
   });
 })();
 </script>
@@ -230,7 +221,7 @@
   dash.draw('evergreens2', stat('evergreens', fmt));
   dash.draw('editions', stat('editions'));
   dash.draw('songs', stat('songs', fmt));
-  dash.draw('new2025', stat('new_2025', fmt));
+  dash.draw('new2026', stat('new_2026', fmt));
 
   const failed = (el, r) => {
     el.classList.toggle('dash-skeleton', r.status === 'loading');
@@ -277,24 +268,8 @@
       return tr;
     }));
   };
-  dash.draw('climbers', table('climbers_2025', [['title'], ['artist'], ['pos_2024', 'n', fmt], ['pos_2025', 'n', fmt], ['gain', 'n up', (v) => '+' + fmt(v)]]));
-  dash.draw('newentries', table('new_2025', [['pos_2025', 'n', fmt], ['title'], ['artist'], ['release_year', 'n']]));
-  dash.draw('top10', (el) => {
-    const r = dash.data('top10_2026');
-    el.classList.toggle('dash-skeleton', r.status === 'loading');
-    if (r.status !== 'ok') { el.replaceChildren(); return; }
-    el.replaceChildren(...r.data.map((d) => {
-      const tr = document.createElement('tr');
-      tr.dataset.key = encodeURIComponent(d.position);
-      for (const [k, cls] of [['position', 'n'], ['title'], ['artist'], ['position_2025', 'n']]) {
-        const td = document.createElement('td');
-        if (cls) td.className = cls;
-        td.textContent = d[k];
-        tr.append(td);
-      }
-      return tr;
-    }));
-  });
+  dash.draw('climbers', table('climbers_2026', [['title'], ['artist'], ['pos_2025', 'n', fmt], ['pos_2026', 'n', fmt], ['gain', 'n up', (v) => '+' + fmt(v)]]));
+  dash.draw('newentries', table('new_2026', [['pos_2026', 'n', fmt], ['title'], ['artist'], ['release_year', 'n']]));
 
   // Shared tooltip helper (lives inside each chart's drawing)
   window.T2K.tip = (box) => {
@@ -343,13 +318,13 @@
       const YEARS = window.T2K.YEARS, n = window.T2K.num;
       const songs = r.data;
       const byKey = new Map(songs.map((s) => [key(s), s]));
-      const top2025 = songs.filter((s) => n(s['2025']) > 0).sort((a, b) => n(a['2025']) - n(b['2025']));
+      const top2026 = songs.filter((s) => n(s['2026']) > 0).sort((a, b) => n(a['2026']) - n(b['2026']));
       const sets = {
-        'Top 8 of 2025': () => top2025.slice(0, 8).map(key),
+        'Top 8 of 2026': () => top2026.slice(0, 8).map(key),
         'Dutch classics': () => ['Boudewijn de Groot – Avond', 'Claudia de Breij – Mag Ik Dan Bij Jou', 'Danny Vera – Roller Coaster', 'Golden Earring – Radar Love (Albumversie)', 'Doe Maar – Is Dit Alles', 'Racoon – Oceaan', 'Marco Borsato – Afscheid Nemen Bestaat Niet', 'Snollebollekes – Links Rechts', 'Ramses Shaffy – Laat Me'].filter((k) => byKey.has(k)),
-        'Biggest risers': () => songs.filter((s) => n(s['2011']) > 0 && n(s['2025']) > 0).sort((a, b) => (n(b['2011']) / n(b['2025'])) - (n(a['2011']) / n(a['2025']))).slice(0, 6).map(key),
+        'Biggest risers': () => songs.filter((s) => n(s['2011']) > 0 && n(s['2026']) > 0).sort((a, b) => (n(b['2011']) / n(b['2026'])) - (n(a['2011']) / n(a['2026']))).slice(0, 6).map(key),
       };
-      if (!state.picked) state.picked = sets['Top 8 of 2025']();
+      if (!state.picked) state.picked = sets['Top 8 of 2026']();
       const rerender = () => dash.draw('traj');
 
       m.presets.replaceChildren(...Object.keys(sets).map((name) => {
@@ -360,7 +335,7 @@
       m.input.oninput = () => {
         const q = m.input.value.trim().toLowerCase();
         if (q.length < 2) { m.results.replaceChildren(); return; }
-        const hits = songs.filter((s) => key(s).toLowerCase().includes(q)).sort((a, b) => (n(a['2025']) || 9999) - (n(b['2025']) || 9999)).slice(0, 8);
+        const hits = songs.filter((s) => key(s).toLowerCase().includes(q)).sort((a, b) => (n(a['2026']) || 9999) - (n(b['2026']) || 9999)).slice(0, 8);
         m.results.replaceChildren(...hits.map((s) => {
           const li = document.createElement('li'); const b = document.createElement('button'); b.type = 'button';
           b.textContent = key(s) + ' (' + (s.release_year || '?') + ')';
@@ -412,11 +387,11 @@
         const labs = picked.map((s, i) => {
           const last = [...YEARS].reverse().find((yr) => n(s[yr]) > 0);
           return { i, s, yr: last, y0: y(n(s[last])), y: y(n(s[last])) };
-        }).filter((d) => d.yr === 2025).sort((a, b) => a.y0 - b.y0);
+        }).filter((d) => d.yr === 2026).sort((a, b) => a.y0 - b.y0);
         for (let k = 1; k < labs.length; k++) labs[k].y = Math.max(labs[k].y, labs[k - 1].y + 13);
         const g = svg.append('g');
         labs.forEach((d) => {
-          const t = g.append('text').attr('class', 'lab').attr('x', x(2025) + 8).attr('y', d.y).attr('dy', '0.32em').text(d.s.title);
+          const t = g.append('text').attr('class', 'lab').attr('x', x(2026) + 8).attr('y', d.y).attr('dy', '0.32em').text(d.s.title);
           const maxW = mg.r - 12;
           let txt = d.s.title;
           while (t.node().getComputedTextLength && t.node().getComputedTextLength() > maxW && txt.length > 4) { txt = txt.slice(0, -2); t.text(txt + '…'); }
@@ -465,7 +440,7 @@
       const x = d3.scaleBand(YEARS, [mg.l, W - mg.r]).padding(0.18);
       const y = d3.scaleLinear([0, 2000], [H - mg.b, mg.t]);
       const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img')
-        .attr('aria-label', 'Stacked bar chart: songs per release decade in each Top 2000 edition, 2011 to 2025');
+        .attr('aria-label', 'Stacked bar chart: songs per release decade in each Top 2000 edition, 2011 to 2026');
       svg.append('g').attr('class', 'grid').attr('transform', `translate(${mg.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - mg.l - mg.r)).tickFormat(''));
       svg.append('g').attr('class', 'axis').attr('transform', `translate(${mg.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(fmt)).call((g) => g.select('.domain').remove());
       svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - mg.b})`).call(d3.axisBottom(x).tickValues(narrow ? YEARS.filter((d, i) => i % 2 === 0) : YEARS).tickFormat((d) => narrow ? "'" + String(d).slice(2) : d).tickSizeOuter(0));

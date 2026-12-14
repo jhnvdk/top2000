@@ -13,7 +13,7 @@ import argparse, csv, json, re, sys, unicodedata
 from collections import defaultdict
 from pathlib import Path
 
-FIRST, LAST = 2011, 2025
+FIRST, LAST = 2011, 2026
 
 
 def norm(s):
