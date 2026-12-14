@@ -18,7 +18,7 @@ Songs are numbered by their best-ever position. Artist and title use the most re
 ### Sources and checks
 
 - **2011–2023**: the linked song database in the public repo [Konker123/Top2000](https://github.com/Konker123/Top2000) (`Top2000_API/Scripts/PopulateDB*.sql`), where each song keeps one id across years.
-- **2014–2026**: saved NPO Radio 2 API responses in the public repo [jelmervdl/top2000](https://github.com/jelmervdl/top2000).
+- **2014–2025**: saved NPO Radio 2 API responses in the public repo [jelmervdl/top2000](https://github.com/jelmervdl/top2000).
 
 For every overlapping year (2014–2023) the two sources were compared position by position: at least 1,992 of 2,000 positions agree each year (the differences are spelling variants). 2024 and 2025 are taken from the NPO responses and linked to earlier songs through the official "previous position" field, with a normalized artist + title match as fallback (2024: 1,894 by previous position, 43 by name, 63 new; 2025: 1,873 / 51 / 76).
 
@@ -29,6 +29,8 @@ The 2026 list (published 14 December 2026) comes from the NPO API response and t
 ```sh
 git clone --depth 1 https://github.com/Konker123/Top2000 /tmp/konker
 git clone --depth 1 https://github.com/jelmervdl/top2000 /tmp/jelmervdl
+git clone --depth 1 https://github.com/gsleraar-hue/top2000genres /tmp/gsleraar
+python3 scripts/import_2026.py /tmp/gsleraar/data /tmp/jelmervdl/2026.json
 python3 scripts/build_data.py --konker "/tmp/konker/Top2000_API/Scripts/PopulateDB (1) (2) 1.sql" --npo /tmp/jelmervdl --out data
 python3 site/build_standalone.py
 ```
